@@ -1,3 +1,11 @@
+---
+title: development
+github: https://github.com/bitfactory-software/alex/
+merge: `Merge`
+---
+
+{{page.merge}}
+
 > [!NOTE]
 > Useful information that users should know, even when skimming content.
 
