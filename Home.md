@@ -1,4 +1,4 @@
-[a relative link](/issues/#1)
+[a relative link](../../issues/#1)
 
 markdown-playground
 ===================
