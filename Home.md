@@ -1,24 +1,5 @@
-[a relative link](../issues/1)
+[#1](../issues/1)
 
-markdown-playground
-===================
-First Header  | Second Header | Third Header
-------------- | ------------- | -----------
-[oneone][11] | [12] | [13]
-[21] | [twotwo][22] | [23]
-[31] | [32] | [three trees][33]
-
-[11]: http://www.a-big-long-big-big-long-hyperlink/more-long-stuff?id=11
-[12]: http://www.a-big-long-big-big-long-hyperlink/more-long-stuff?id=12
-[13]: http://www.a-big-long-big-big-long-hyperlink/more-long-stuff?id=13
-[21]: http://www.a-big-long-big-big-long-hyperlink/more-long-stuff?id=21
-[22]: http://www.a-big-long-big-big-long-hyperlink/more-long-stuff?id=22
-[23]: http://www.a-big-long-big-big-long-hyperlink/more-long-stuff?id=23
-[31]: http://www.a-big-long-big-big-long-hyperlink/more-long-stuff?id=31
-[32]: http://www.a-big-long-big-big-long-hyperlink/more-long-stuff?id=32
-[33]: http://www.a-big-long-big-big-long-hyperlink/more-long-stuff?id=33
-
-[100]: https://github.com/bitfactory-software/alex/issues/
 
 ## in Entwicklung
 ### [2025.16]({{page.github}}milestone/122)
@@ -42,7 +23,7 @@ First Header  | Second Header | Third Header
 ----
 
 2025.13.99.5 **04.06.2025**
-> neu [#11516][100]11516 ÖAMTC Wien: Selbstbediener Stempeluhr
+> neu [#11516](../issues/1) ÖAMTC Wien: Selbstbediener Stempeluhr
 
 2025.13.99.4 **04.06.2025** `merge` 2025.12.0.3
 
