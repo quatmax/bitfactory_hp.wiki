@@ -1,1771 +1,3922 @@
-[#1](../issues/1)
-
-
-## in Entwicklung
-### [2025.16]({{page.github}}milestone/122)
-----
-
-2025.15.90.5 **04.06.2025**  `merge` 2025.13.99.5
-
-2025.15.90.4 **04.06.2025**  `merge` 2025.13.99.4
-
-2025.15.90.3 **03.06.2025**  `merge` 2025.13.99.3
-
-2025.15.90.2 **03.06.2025**  `merge` 2025.13.99.2
-
-2025.15.90.1 **02.06.2025**  `merge` 2025.13.99.1
-
-2025.15.90.0 **02.06.2025**
-> Init
-
-## wird stabilisiert
-### [2025.14]({{page.github}}milestone/117) RefExports auch für #RefDB
-----
-
-2025.13.99.5 **04.06.2025**
-> neu [#1](../issues/1) ÖAMTC Wien: Selbstbediener Stempeluhr
-
-2025.13.99.4 **04.06.2025** `merge` 2025.12.0.3
-
-2025.13.99.3 **03.06.2025**
-> fix [#11379]({{page.github}}issues/11379) Hanusch Ärzte: Soll am Feiertag (7Up)
-
-2025.13.99.2 **03.06.2025** `merge` 2025.12.0.2
-
-2025.13.99.1 **02.06.2025**
-> fix [#11555]({{page.github}}issues/11555) Folgeissue zu Parkresidenz Döbling / FDWK, BMD Schwerarbeitsverordnung (SAV)
-
-2025.13.99.0 **02.06.2025**
-> Stabilisieren
-
-2025.13.90.40 **02.06.2025**
-> neu [#11379]({{page.github}}issues/11379) Hanusch Ärzte: Soll am Feiertag (7Up)
-
-2025.13.90.39 **28.05.2025** `merge` 2025.11.99.19
-
-2025.13.90.38 **28.05.2025**
-> fix [#11546]({{page.github}}issues/11546) Keine Bezeichnung bei Erweiterungen von Inaktivzeiten
-
-2025.13.90.37 **27.05.2025**
-> fix [#11116]({{page.github}}issues/11116) Konten aus Extra-Spezifikation - Bug bei Property-Abfrage?
-
-2025.13.90.36 **27.05.2025** `merge` 2025.11.99.18
-
-2025.13.90.35 **27.05.2025**
-> fix [#11544]({{page.github}}issues/11544) ÖAMTC Wien: Absturz bei Dienstplan öffnen
-
-2025.13.90.34 **27.05.2025** `merge` 2025.11.99.17
-
-2025.13.90.33 **27.05.2025**
-> fix [#9779]({{page.github}}issues/9779) Hanusch Pflege: Überstundenmarkierung Vorwoche
-
-2025.13.90.32 **26.05.2025** `merge` 2025.11.99.16
-
-2025.13.90.31 **26.05.2025** `merge` 2025.11.99.15
-
-2025.13.90.30 **26.05.2025** `merge` 2025.11.99.14
-
-2025.13.90.29 **23.05.2025**
-> Cockpit App v0.0.232
->> fix [#11525]({{page.github}}issues/11525) Logindaten wurden nicht mehr gespeichert
-
-2025.13.90.28 **23.05.2025** `merge` 2025.11.99.13
-
-2025.13.90.27 **23.05.2025** `merge` 2025.11.99.12
-
-2025.13.90.26 **22.05.2025**
-> fix [#11521]({{page.github}}issues/11521) Deploy: /GL /dynamicdeopt nicht kompatibel
-
-2025.13.90.25 **21.05.2025**
-> fix [#11522]({{page.github}}issues/11522) QML - Breite Parameter Dienst / Zeitbereiche / Berechnung im vereinfachten UI
-
-2025.13.90.24 **21.05.2025**
-> fix [#11518]({{page.github}}issues/11518) Rechengang anzeigen, komprimiert, Anspruchsberechnung: KEIN Beschäftigungsausmaß in "Objekt und sich ändernde Eigenschaften ..."
-
-2025.13.90.23 **21.05.2025** `merge` 2025.11.99.11
-
-2025.13.90.22 **21.05.2025**
-> fix [#11521]({{page.github}}issues/11521) /GL /dynamicdeopt nicht kompatibel
-
-2025.13.90.21 **21.05.2025**
-> fix [#11519]({{page.github}}issues/11519) AlexLogin: Nach aktivieren von WASM Instanz in der Nacht neu starten
-
-2025.13.90.20 **20.05.2025**
->> fix [#11500]({{page.github}}issues/11500) Dynamic Debugging aktivieren
->> fix [#11491]({{page.github}}issues/11491) Dresden: Dienstplan öffnen mit QA
->> fix [#11256]({{page.github}}issues/11256) ÖAMTC Wien: QML Performance
-
-2025.13.90.19 **19.05.2025**  `merge` 2025.11.99.10
-
-2025.13.90.18 **19.05.2025**  `merge` 2025.11.99.9
-
-2025.13.90.17 **14.05.2025**  `merge` 2025.11.99.8
-
-2025.13.90.16 **14.05.2025**
-> Cockpit App v0.0.230
->> fix [#10975]({{page.github}}issues/10975) Support Transport-Encoding Chunked + OAuth2 redirect_uri uses always <code>127.0.0.1</code>
->> fix [#11346]({{page.github}}issues/11346) Labcon OAuth2 Parameter waren falsch gesetzt
-
-2025.13.90.15 **14.05.2025**  `merge` 2025.11.99.7
-
-2025.13.90.14 **13.05.2025**
-> fix WASM build
-
-2025.13.90.13 **13.05.2025**
-> fix WASM build
-
-2025.13.90.12 **13.05.2025**
-> try fix [#10975]({{page.github}}issues/10975) SHV Perg - Personal Cockpit anmeldung schlägt fehl
-
-2025.13.90.11 **12.05.2025**  `merge` 2025.11.99.6
-
-2025.13.90.10 **09.05.2025**
-> neu [#11446]({{page.github}}issues/11446) Saldospezifikation: neue Umbuchung "Verfallen lassen"
-
-2025.13.90.9 **09.05.2025**  `merge` 2025.11.99.5
-
-2025.13.90.8 **08.05.2025**
-> fix [#11484]({{page.github}}issues/11484) QA kein Fehler bei "nur" RefExports
-> fix [#11480]({{page.github}}issues/11480) RefExports: bei RefDBs noch mittesten
-
-2025.13.90.7 **08.05.2025**  `merge` 2025.11.99.4
-
-2025.13.90.6 **07.05.2025**
-> fix [#11391]({{page.github}}issues/11391) Objekte kopieren nur für "Constructable" erlauben
-> fix [#11479]({{page.github}}issues/11479#issuecomment-2858675451) KUK, RB-Einsatz Haustechnik: Label geändert
-
-2025.13.90.5 **07.05.2025**
-> fix [#11476]({{page.github}}issues/11476) IRequestKind::OnRootChanged in "Definition" von BasicRequest anwerfen
-
-2025.13.90.4 **07.05.2025**  `merge` 2025.11.99.3
-
-2025.13.90.3 **06.05.2025**
-> fix [#11473]({{page.github}}issues/11473) SHV-GM: Absturz bei Dienstplan öffnen
-
-2025.13.90.2 **06.05.2025**  `merge` 2025.11.99.2
-
-2025.13.90.1 **05.05.2025**  `merge` 2025.11.99.1
-
-2025.13.90.0 **05.05.2025**
-> Init
-
 ## stabil
-### [2025.12]({{page.github}}milestone/119) Verbesserungen xtrace, Zeitgeist
+### [2024.24](../milestone/112) Zeitgeist Plan
 
-2025.12.0.3 **04.06.2025**
-> fix [#11558]({{page.github}}issues/11558) "Hauptseite" funktioniert nicht mehr
+2024.24.0.1 **05.12.2024**
+> fix [#10933](../issues/10933) Absturz: Adlerapotheke "Dienstzeit halbieren"
 
-2025.12.0.2 **03.06.2025**
-> comment test tanktoth
+2024.24.0.0 **02.12.2024**
+> Release 
 
-2025.12.0.1 **03.06.2025**
-> fix [#11556]({{page.github}}issues/11556) at.ma.tanktoth: Absturz durchrechnen
+2024.23.99.36 **29.11.2024**
+> fix [#10907](../issues/10907) Berechtigungsproblem bei Austritt
 
-2025.12.0.0 **02.06.2025**
-> Release
+2024.23.99.35 **28.11.2024**
+> fix [#10801](../issues/10801) DZU - QML Abstürze
 
-2025.11.99.19 **28.05.2025**
-> fix [#11546]({{page.github}}issues/11546) Keine Bezeichnung bei Erweiterungen von Inaktivzeiten
+2024.23.99.34 **27.11.2024**
+> fix zu [#10801](../issues/10801#issuecomment-2504141407) DZU - QML Abstürze
 
-2025.11.99.18 **26.05.2025**
-> fix [#11540]({{page.github}}issues/11540) Zeitgeist: WED i.F. Fehler
+2024.23.99.33 **27.11.2024**
+> fix [#10819](../issues/10819) Tagesart Diskonti 24/31.12 Vollkonti 24/31.12
 
-2025.11.99.17 **26.05.2025**
-> fix [#11530]({{page.github}}issues/11530) Zeitgeist Besetzungsanforderung zeigt falsche Besetzung
+2024.23.99.32 **27.11.2024**
+> fix [#10771](../issues/10771#issuecomment-2503417296) Konto mit Formel für halben Urlaubstag/ZTag mit einstellbaren PlanSymbols
 
-2025.11.99.16 **26.05.2025**
-> fix [#11538]({{page.github}}issues/11538) Fortuna: Genehmigungsverfahen - "Monatsplan öffnen" funktioniert nicht 
+2024.23.99.31 **26.11.2024**
+> fix [#7911](../issues/7911) Mondi Neusiedler: Abrechnung 24./31.12. Gleitzeit/Diskonti ab 2024
 
-2025.11.99.15 **26.05.2025**
-> fix [#11528]({{page.github}}issues/11528) Zeitgeist: Normalisieren entfernen und +/- Aspekt anpassen
+2024.23.99.30 **25.11.2024**
+> fix [#10895](../issues/10895) QML UI, Absturz bei Fortschrittsdialog behoben (Gleichzeitigkeitsproblem in Kommunikation)
 
-2025.11.99.14 **26.05.2025**
-> fix [#11539]({{page.github}}issues/11539) at.md.psgz - Summen fehlen teilweise am Dienstplanausdruck
+2024.23.99.29 **25.11.2024**
+> fix [#10896](../issues/10896) Dead Module: aktualisieren/exportieren/importieren
 
-2025.11.99.13 **23.05.2025**
-> fix [#11525]({{page.github}}issues/11525) + [#11527]({{page.github}}issues/11527) QML Standalone/Client + Cockpit App => Benutzername/Login wurde nicht mehr gespeichert
+2024.23.99.28 **25.11.2024**
+> fix [#10790](../issues/10790) vorgezogen von 2025.1.90.32
 
-2025.11.99.12 **23.05.2025**
-> fix [#11523]({{page.github}}issues/11523) Absturz aus Webserver Dumps
+2024.23.99.27 **21.11.2024**
+> fix [#10882](../issues/10882) Zeitgeist Plan: Absturz bei Ausführen von ZG
 
-2025.11.99.11 **21.05.2025**
-> fix [#11515]({{page.github}}issues/11515) SALK, WebService Objekte ändern via Object import JSON - Beschäftigt bis setzen nicht möglich folgeissue
+2024.23.99.26 **21.11.2024**
+> fix [#10880](../issues/10880) Fehlermeldung beim recompute von RefDB
 
-2025.11.99.10 **19.05.2025**
-> fix [#11510]({{page.github}}issues/11510) QA Zip erstellen: "original Config" wird mitgezippt
+2024.23.99.25 **19.11.2024**
+> try fix [#10801](../issues/10801) DZU - QML Abstürze
 
-2025.11.99.9 **19.05.2025**
-> fix [#11507]({{page.github}}issues/11507) SHV VB: Absturz bei Auswahl "Plansymbol für automatischen Pausenabzug"
+2024.23.99.24 **19.11.2024**
+> fix [#10868](../issues/10868) QML UI, Integrierte Stempeluhr -> kein OK/Abbrechen + einzelner Klick reicht zum stempeln
 
-2025.11.99.8 **14.05.2025**
-> fix [#11502]({{page.github}}issues/11502) Parameter: Mit Planungscode markieren
+2024.23.99.23 **19.11.2024**  `merge` 2024.22.0.5
 
-2025.11.99.7 **14.05.2025**  `merge` 2025.10.0.1
+2024.23.99.22 **15.11.2024**
+> fix zu [#10786](../issues/10786) U Eintragen extrem langsam BHS Linz
+>> Deploy nächste Woche
 
-2025.11.99.6 **12.05.2025**
-> fix [#11496]({{page.github}}issues/11496) ITA - Stundennachweis von zwei Personen lässt sich nicht öffnen
+2024.23.99.21 **14.11.2024**
+> fix [#10786](../issues/10786) U Eintragen extrem langsam BHS Linz
+> fix [#10854](../issues/10854) Genehmigergruppenplan: Button für Genehmigungsverfahren Dashboard, Zeiterfassung nicht mehr ersichtlich
 
-2025.11.99.5 **09.05.2025**
-> fix [#11489]({{page.github}}issues/11489#issuecomment-2865246118) RegDB -> "Zeitgeist Mitarbeiter"
+2024.23.99.20 **13.11.2024**
+> fix [#7911](../issues/7911#issuecomment-2470580132) Contextmenü Tag(e) - Kommt/Geht kürzen  ab Uhrzeit/auf halbe Dienstzeit
 
-2025.11.99.4 **08.05.2025**
-> fix [#11489]({{page.github}}issues/11489) SHV Steyr: Fehlermeldung bei Ausführung Zeitgeist
+2024.23.99.19 **13.11.2024**  `merge` 2024.22.0.4
 
-2025.11.99.3 **07.05.2025**
-> fix [#11488]({{page.github}}issues/11488) Dienstsumme Kalenderzeile aktualisiert sich nicht direkt
+2024.23.99.18 **12.11.2024**
+> fix [#10838](../issues/10838) ARGE - Wochenzeitmodell anlegen trotz Berechtigung nicht mehr möglich
 
-2025.11.99.2 **06.05.2025**
-> fix [#11276]({{page.github}}issues/11276) WinQML: Report Export herunterladen - Stichtag falsch
+2024.23.99.17 **11.11.2024**
+> fix [#10839](../issues/10839) N x WinQML Client, 1 x WinClassic Client -> Session Invalid uä
 
-2025.11.99.1 **05.05.2025**
-> neu [#10213]({{page.github}}issues/10213) Saldospezifikation: Konsum aus spez.Abw
+2024.23.99.16 **11.11.2024**
+> fix [#10804](../issues/10804) Stempel stornieren Absturz
+> fix [#10837](../issues/10837) 4x Absturz at.b.kpvb: Text erfassen im Überplan
 
-2025.11.99.0 **05.05.2025**
+2024.23.99.15 **11.11.2024**  `merge` 2024.22.0.3
+
+2024.23.99.14 **08.11.2024**
+> fix [#10828](../issues/10828) Blogeintrag: 400 Bad Request trotz Eintrag in Config für "use local"
+
+2024.23.99.13 **08.11.2024**
+> fix [#10822](../issues/10822) Leistungserfassung: Abstürze beim Plan einlesen uns Summen neu Berechnen
+
+2024.23.99.12 **08.11.2024**
+> fix [#10821](../issues/10821) Psychosoziales GZ Mödling Anzeige-Dienstplan Klienten -Wochenanzeige-Ansicht_Leistungen für Klienten
+
+2024.23.99.11 **07.11.2024**
+> fix [#10816](../issues/10816) Stadt Salzburg: Absturz bei Statuswechsel
+
+2024.23.99.10 **06.11.2024**  `merge` 2024.22.0.2
+> fix [#10728](../issues/10728) at.nd.truttmann: Import Anspruch für Personal in WASM bringt Fehlermeldung
+
+2024.23.99.9 **06.11.2024**
+> fix [#10769](../issues/10769) Auswahl bei Kombiprojekt: es werden nicht alle Objekte angezeigt
+
+2024.23.99.8 **05.11.2024**
+> revert fix [#10769](../issues/10769) Auswahl bei Kombiprojekt: es werden nicht alle Objekte angezeigt
+>> fixes [#10799](../issues/10799) Konten verschwunden
+
+2024.23.99.7 **05.11.2024**  `merge` 2024.22.0.1
+
+2024.23.99.6 **05.11.2024**
+> fix [#10795](../issues/10795) at.w.assist: Absturz beim Öffnen der Systemeinstellungen in WebClassic
+
+2024.23.99.5 **05.11.2024**
+> fix zu [#2668](../issues/2668) Probleme mit RefDB´s lauf behoben (Dateien gesperrt durch mongod)
+
+2024.23.99.4 **05.11.2024**
+> fix [#10769](../issues/10769) Auswahl bei Kombiprojekt: es werden nicht alle Objekte angezeigt
+
+2024.23.99.3 **04.11.2024**
+> fix [#10789](../issues/10789) KUK: Absturz RefDB - Statuswechsel 
+
+2024.23.99.2 **04.11.2024**
+> fix deploy <code>Bfx.Alex.AppTest.Client</code>
+
+2024.23.99.1 **04.11.2024**
+> fix [#10783](../issues/10783) Scrollprobleme behoben durch rückgängig machen von [#10612](../issues/10612)
+
+2024.23.99.0 **04.11.2024**
 > Stabilisieren
 
-2025.11.90.65 **05.05.2025**
-> neu [#11470]({{page.github}}issues/11470) 7Up: Zeitguthaben 135% für Teilzeit-Überstunden unter VZ-Soll
-> neu [#11471]({{page.github}}issues/11471) 7Up: Zeitguthaben 133% für Überstunden über VZ-Soll
+2024.23.90.98 **04.11.2024**  `merge` 2024.21.99.18
 
-2025.11.90.64 **30.04.2025**
-> fix build errors
+2024.23.90.97 **31.10.2024**
+> neu [#2668](../issues/2668) Automatisierte Mobile Apps Tests v1
 
-2025.11.90.63 **30.04.2025**
-> fix [#11191]({{page.github}}issues/11191) Personalimport QML (VG Kulinario)
+2024.23.90.96 **31.10.2024**
+> fix [#10762](../issues/10762) AccessSharedMutexProtected -> nicht rekursiv möglich
+> fix [#10772](../issues/10772) Bfx.Alex.Model.TestZeitgeist schlägt an in letzter development
 
-2025.11.90.62 **29.04.2025**
-> fix [#11468]({{page.github}}issues/11468) Zeitgeist: Session invalid nach Zeitgeistlauf
+2024.23.90.95 **30.10.2024**
+> Cockpit App 0.0.214
+>> fix [#10773](../issues/10773) Cockpit App konnte Zeitstempel nicht mehr übertragen
 
-2025.11.90.61 **29.04.2025**
-> fix [#11467]({{page.github}}issues/11467) Parkresidenz Döbling / FDWK, BMD Schwerarbeitsverordnung
+2024.23.90.94 **30.10.2024**  `merge` 2024.21.99.17
 
-2025.11.90.60 **29.04.2025**
-> fix [#11462]({{page.github}}issues/11462) AccountTypeCollection::IsUncached -> Bug?
+2024.23.90.93 **30.10.2024**
+> CustomAccountType deploy fix
 
-2025.11.90.59 **29.04.2025**
-> fix [#11472]({{page.github}}issues/11472) PlanMessagesModel: nur Refreshen wenn sichtbar
+2024.23.90.92 **29.10.2024**
+> CustomAccountType WASM build fix
 
-2025.11.90.58 **29.04.2025**
-> fix [#11368]({{page.github}}issues/11368) RefExports: bei RefDBs noch mitzippen + mittesten
-> fix [#11366]({{page.github}}issues/11366) RefExporte - Bezeichnung
+2024.23.90.91 **29.10.2024**
+> CustomAccountType WASM build fix
 
-2025.11.90.57 **29.04.2025**
-> fix [#11365]({{page.github}}issues/11365) Bezeichnung Ausdruck generell
+2024.23.90.90 **29.10.2024**
+> CustomAccountType von Model in CustomAccountType.Model verschoben
 
-2025.11.90.56 **29.04.2025**
-> fix [#11465]({{page.github}}issues/11465) DZU, "Objekte neu laden" dauert bei längerer Inaktivität mehr als eine Minute
+2024.23.90.89 **29.10.2024**
+> Cockpit App 0.0.212
+>> fix [#10760](../issues/10760) Cockpit App stürzte ab wenn Instanz nicht für Zeiterfassung konfiguriert war
 
-2025.11.90.55 **28.04.2025**
-> Code Analysis build errors
+2024.23.90.88 **29.10.2024**
+> Minimum Server/Client Version zurückgesetzt auf 2024.14.0.1 gesetzt damit alte Apps trotzdem einsteigen können
 
-2025.11.90.54 **27.04.2025**  `merge` 2025.9.99.17
+2024.23.90.87 **28.10.2024**
+> fix [#10641](../issues/10641#issuecomment-2441726731) Fortuna: Frei nach Nachtdienst
 
-2025.11.90.53 **26.04.2025**
-> fix [#11400]({{page.github}}issues/11400) Verbesserungen xtrace
+2024.23.90.86 **28.10.2024**
+> fix zu [#10612](../issues/10612) QML UI, resultierendes Scroll Problem gelöst
+> fix QML UI, Jahresplan -> Layoutfehler Scrollbalken behoben
 
-2025.11.90.52 **26.04.2025**
-> fix [#11402]({{page.github}}issues/11402) Typos 
+2024.23.90.85 **28.10.2024**
+> fix [#10641](../issues/10641#issuecomment-2440865624) Fortuna: Frei nach Nachtdienst
 
-2025.11.90.51 **26.04.2025**
-> fix [#10981]({{page.github}}issues/10981) Zeitgeistplan: Dienste anzeigen?
+2024.23.90.84 **28.10.2024**
+> Minimum Server/Client Version auf 2024.20.0.4 gesetzt
+>> ALEX App 1.0.170
+>> Cockpit App 0.0.210
 
-2025.11.90.50 **25.04.2025**
-> fix [#10364]({{page.github}}issues/10364) Zeiterfassung: Beginn- und Ende- Stempel in der gleiche Minute
+2024.23.90.83 **28.10.2024**  `merge` 2024.21.99.15
 
-2025.11.90.49 **25.04.2025**
-> neu [#11416]({{page.github}}issues/11416) Zeitgeist Plan: Sortierung nach Planungseinheit
-> fix [#11463]({{page.github}}issues/11463) QML: Leere Zeile aus SubscriptGridModel löschen ermöglichen
+2024.23.90.82 **25.10.2024**  `merge` 2024.21.99.14
 
-2025.11.90.48 **25.04.2025**
-> fix [#11463]({{page.github}}issues/11463) QML: Leere Zeile aus SubscriptGridModel löschen ermöglichen
+2024.23.90.81 **25.10.2024**
+> fix [#10745](../issues/10745) Zeitgeist-Plan funktioniert auch wenn Unterpläne im Status "Nicht erzeugt" sind 
+> fix [#10749](../issues/10749) DB in git-Repository
 
-2025.11.90.47 **25.04.2025**  `merge` 2025.9.99.16
+2024.23.90.80 **25.10.2024**
+> fix [#10554](../issues/10554) LFD_conto_aufwerten -> CPP
+> fix TestAbsencesExportDay1
 
-2025.11.90.46 **24.04.2025**  `merge` 2025.9.99.15
+2024.23.90.79 **25.10.2024**
+> fix [#10747](../issues/10747) Mondi: Absturz Summen neu berechnen
 
-2025.11.90.45 **24.04.2025**
-> fix [#11460]({{page.github}}issues/11460) QML: Absturz bei Ausstieg wenn Popupmenü noch offen
+2024.23.90.78 **24.10.2024**
+> fix [#10746](../issues/10746) Server Absturz: ObjectType unbekannt PlanPeriodPropertyType
 
-2025.11.90.44 **23.04.2025**
-> fix [#11451]({{page.github}}issues/11451) at.ma.tanktoth: Absturz Computation Daemon beim durchrechnen eines Wochenkontos
->> Absturz nach "Alles rückgängig"
+2024.23.90.77 **24.10.2024**
+> fix [#10742](../issues/10742#issuecomment-2435110486) Genehmigergruppen Parametergruppe "Intelligenter Planausdruck" verschwunden
 
-2025.11.90.43 **22.04.2025**
-> fix [#11451]({{page.github}}issues/11451#issuecomment-2820577781) at.ma.tanktoth: Absturz Computation Daemon beim durchrechnen eines Wochenkontos
->> Abfragezeitraum beschäftigtes Personal verkleinert
+2024.23.90.76 **24.10.2024**
+> fix [#10612](../issues/10612) QML UI, Abstand zwischen Monatszeilen im Jahresplan
 
-2025.11.90.42 **22.04.2025**
-> fix [#11453]({{page.github}}issues/11453) Absturz SHV Vöcklabruck, Plan einlesen
+2024.23.90.75 **24.10.2024**
+> fix [#10742](../issues/10742#issuecomment-2435102314) Genehmigergruppen Parametergruppe "Intelligenter Planausdruck" verschwunden
 
-2025.11.90.41 **22.04.2025**  `merge` 2025.9.99.14
+2024.23.90.74 **24.10.2024**
+> fix [#10741](../issues/10741) ALEX stürzt bei Suche nach property ab
 
-2025.11.90.40 **18.04.2025**  `merge` 2025.9.99.13
+2024.23.90.73 **24.10.2024**  `merge` 2024.21.99.13
 
-2025.11.90.39 **17.04.2025**
-> fix [#11443]({{page.github}}issues/11443) TestAccountTypeLabels schlägt an wegen 2025.11.90.38
+2024.23.90.72 **23.10.2024**
+> fix [#10672](../issues/10672#issuecomment-2431249382) Ad Hoc Bedarf im Besetzungsreport kann nicht verändert werden
+> fix: AKHLinzWebService DLL aus Test-Configs entfernt
 
-2025.11.90.38 **17.04.2025**
-> fix [#11200]({{page.github}}issues/11200) Bugfix für Anspruchskonto <code>Rest aliquot</code>
+2024.23.90.71 **23.10.2024**
+> ALEX App 1.0.168
+> Cockpit App 0.0.208
 
-2025.11.90.37 **16.04.2025**
-> fix [#11232]({{page.github}}issues/11232) KUK: Funktion Steuernde Parameter - bei ZKS stürzt ab
+2024.23.90.70 **22.10.2024**
+> fix [#10709](../issues/10709) QML - Linz, BHS - Refreshfehler Besetzungsreport
 
-2025.11.90.36 **16.04.2025**
-> neu [#11332]({{page.github}}issues/11332) Fehlermeldung bei automatischer SB-Bneutzer Anlage
+2024.23.90.69 **22.10.2024**
+> fix [#10691](../issues/10691) at.w.iwet: Personalimport in WASM bringt Fehlermeldung
+> fix [#10728](../issues/10728) at.nd.truttmann: Import Anspruch für Personal in WASM bringt Fehlermeldung
 
-2025.11.90.35 **16.04.2025**
-> neu [#11434]({{page.github}}issues/11434) Restore Backup: Configfile immer mit "_.mongo" erzeugen
+2024.23.90.68 **21.10.2024**
+> fix [#10730](../issues/10730) UserCockpit entsorgen
 
-2025.11.90.34 **16.04.2025**  `merge` 2025.9.99.12
+2024.23.90.67 **20.10.2024**
+> fix [#10672](../issues/10672#issuecomment-2426727255) Ad Hoc Bedarf im Besetzungsreport kann nicht verändert werden
 
-2025.11.90.33 **15.04.2025**
-> Bessere Fehlermeldung, wenn Restore von Backup nicht funktioniert
+2024.23.90.66 **18.10.2024**
+> für WASM bessere Fehlerbehandlung
+>> [#10691](../issues/10691) at.w.iwet: Personalimport in WASM bringt Fehlermeldung
 
-2025.11.90.32 **15.04.2025**  `merge` 2025.9.99.11
+2024.23.90.65 **18.10.2024**
+> fix [#10727](../issues/10727) Zeitgeist Plan - Absturz beim Ausführen von Zeitgeist
 
-2025.11.90.31 **15.04.2025**
-> fix [#11430]({{page.github}}issues/11430) Test Object Import: Automatische Bestätigung von Messageboxen wie bei Webservice
+2024.23.90.64 **17.10.2024**
+> ALEX App 1.0.166
+> Cockpit App 0.0.206
 
-2025.11.90.30 **15.04.2025**
-> intern fix Zeitgeist enum Generator
+2024.23.90.63 **17.10.2024**  `merge` 2024.21.99.12
 
-2025.11.90.29 **14.04.2025**  `merge` 2025.9.99.10
+2024.23.90.62 **17.10.2024**
+> fix [#10714](../issues/10714) KUK: Beendigung von "AKHLinzWebService"
 
-2025.11.90.28 **14.04.2025**  `merge` 2025.9.99.9
+2024.23.90.61 **17.10.2024**
+> fix zu [#10723](../issues/10723#issuecomment-2419400827) QA: Referenzwerte in Status Planung ändern
 
-2025.11.90.27 **14.04.2025**  `merge` 2025.9.99.8
+2024.23.90.60 **17.10.2024**
+> fix [#10723](../issues/10723) QA: Referenzwerte in Status Planung ändern
 
-2025.11.90.26 **10.04.2025**  `merge` 2025.9.99.7
+2024.23.90.59 **17.10.2024**
+> fix [#10722](../issues/10722) QML UI, Dienstplan/Jahresplan -> Font für Zelle skalierte nicht mit Bildschirmskalierung des Betriebssystems
 
-2025.11.90.25 **09.04.2025**  `merge` 2025.9.99.6
+2024.23.90.58 **17.10.2024**
+> fix [#10276](../issues/10276) CheckReferenceValue sagt "OK" wenn !accountType
 
-2025.11.90.24 **09.04.2025**  `merge` 2025.9.99.5
+2024.23.90.57 **16.10.2024**
+> fix [#10475](../issues/10475) Mission Control: Stundensummen für Auswahl anzeigen
 
-2025.11.90.23 **08.04.2025**
-> fix [#11371]({{page.github}}issues/11371) Watchdog und Zeitumstellung: std::terminate wegen Timeout
+2024.23.90.56 **16.10.2024**  `merge` 2024.21.99.11
 
-2025.11.90.22 **08.04.2025**
-> fix [#11384]({{page.github}}issues/11384) Web-Verrechnung: Option 'ohne Umsatzsteuer' und Textliche Information
+2024.23.90.55 **16.10.2024**
+> fix [#10609](../issues/10609) Linz, BHS - Zeitgeist
+> fix [#10527](../issues/10527#issuecomment-2416617178) Zeitgeist: AWH Stadt Salzburg - Dienst in Folge
 
-2025.11.90.21 **08.04.2025**
-> fix [#11403]({{page.github}}issues/11403) Benutzername nicht befüllen bei login funktioniert nicht im QML
-
-2025.11.90.20 **07.04.2025**
-> QML UI, Beenden durch Benutzer ignorieren wenn ein Fortschrittsbalken aktiv ist (verhindert Abstürze durch Lifetime-Konflikte(boost signals))
-
-2025.11.90.19 **07.04.2025**  `merge` 2025.9.99.4
-
-2025.11.90.18 **06.04.2025**
-> Bfx.Abstract.AccountType.UnitTests
-
-2025.11.90.17 **06.04.2025**
-> fix falsches #include
-
-2025.11.90.16 **06.04.2025**
-> fix zu [#11367]({{page.github}}issues/11367#issuecomment-2781356303) Rechengang anzeigen, komprimiert, Anspruchsberechnung, kleine Verbesserungen
-
-2025.11.90.15 **06.04.2025**  `merge` 2025.9.99.3
-
-2025.11.90.14 **04.04.2025**
-> fix [#11276]({{page.github}}issues/11276) <code>Personal auf anderen Plan wechseln</code> verlängert Beschäftigt nicht mehr auf unendlich
-
-2025.11.90.13 **04.04.2025**  `merge` 2025.9.99.2
-
-2025.11.90.12 **03.04.2025**
-> fix [#11372]({{page.github}}issues/11372) QML UI, K/G Dialog -> Aufgaben neue Auswahl für RadioButton-Liste <code>Keine Aufgabe</code>
-
-2025.11.90.11 **03.04.2025**
-> fix [#11386]({{page.github}}issues/11386) Ausdruck: Markierung (X) bei Änderung im IST fehlt
-
-2025.11.90.10 **03.04.2025**
-> fix [#11354]({{page.github}}issues/11354) Zeitgeist: Besetzungsstatistik - Konto Report
-
-2025.11.90.9 **02.04.2025**
-> fix [#11057]({{page.github}}issues/11057) Versuch <code>Zugriff verweigert</code> Fehler bei Test zu lösen durch vereinfachung von <code>Filesystem::RemoveFile</code>
-
-2025.11.90.8 **02.04.2025**  `merge` 2025.9.99.1
-
-2025.11.90.7 **01.04.2025**
-> neu/fix [#10704]({{page.github}}issues/10704) Tagesart durch Sonderabrechnung übersteuern für Dienste über Mitternacht
-
-2025.11.90.6 **01.04.2025**
-> fix [#11192]({{page.github}}issues/11192) Zeitgeist-Planungseinheit Auswahl fehlt bei Benutzerberechtigungen
-
-2025.11.90.5 **01.04.2025**
-> fix TestAccountTypeLabels
-
-2025.11.90.4 **01.04.2025**
-> fix [#11354]({{page.github}}issues/11354) Zeitgeist: Besetzungsstatistik - Kontoreport ergänzt
-
-2025.11.90.3 **01.04.2025**
-> fix <code>Dont Slice / C26437</code> - <code>__Model/TestFrameWork</code>
-
-2025.11.90.2 **31.03.2025**
-> fix [#10349]({{page.github}}issues/10349) Dienstgruppe ins Kombi Projekt aufnehmen
-
-2025.11.90.1 **31.03.2025**
-> fix <code>Dont Slice / C26437</code>
-
-2025.11.90.0 **31.03.2025**
-
-### [2025.10]({{page.github}}milestone/118)  Zeitkontomarkierung
-
-2025.10.0.1 **14.05.2025**
-> Upgrade to VC++ 1944
-
-2025.10.0.0 **05.05.2025**
-> Release
-
-2025.9.99.17 **27.04.2025**
-> neu [#11457]({{page.github}}issues/11457) <code>Zeitfilter</code> nach Tagesart
-> neu [#11456]({{page.github}}issues/11456) <code>Zeitkonto nach Wochentag gefiltert</code>: Basiskonto direkt hinterlegbar
-
-2025.9.99.16 **25.04.2025**
-> fix [#11460]({{page.github}}issues/11460) QML: Absturz bei Ausstieg wenn Popupmenü noch offen
-
-2025.9.99.15 **24.04.2025**
-> fix [#11461]({{page.github}}issues/11461) Absturz LinzBHS: Dienst mit ShiftInterval == nullptr
-
-2025.9.99.14 **22.04.2025**
-> fix [#11441]({{page.github}}issues/11441) SHV FR Zeitgeist: Verplanng ganzer Wochenenden /WED i.F.
-
-2025.9.99.13 **18.04.2025**
-> fix [#11444]({{page.github}}issues/11444) Cockpit App (Server seitig), Konten die nach Anmeldung vom Server kommen waren nicht garantiert durchgerechnet
-
-2025.9.99.12 **16.04.2025**
-> fix [#11415]({{page.github}}issues/11415) SHV RO Zeitgeist: Keine Wissensbasis für Dienste
-
-2025.9.99.11 **15.04.2025**
-> fix [#11276]({{page.github}}issues/11276) WinQML: Report Export herunterladen - Stichtag falsch
-
-2025.9.99.10 **14.04.2025**
-> neu [#11410]({{page.github}}issues/11410) Zeitgeist Vertikale Fehler - Besetzungsansicht
-
-2025.9.99.9 **14.04.2025**
-> fix [#11369]({{page.github}}issues/11369) DZU Wien - Performance Probleme MTD DZU und großer Besetzungsreport
-
-2025.9.99.8 **14.04.2025**
-> fix [#11397]({{page.github}}issues/11397) SHV UU Zeitgeist: Lösung am Server berechnen: Session invalid
-
-2025.9.99.7 **10.04.2025**
-> fix für Android build
-
-2025.9.99.6 **09.04.2025**
-> Cockpit App v0.0.228
->> Bugfix für Ändern von manifesten Objekten über Vereinfachtes-UI
-
-2025.9.99.5 **09.04.2025**
-> fix [#11407]({{page.github}}issues/11407) QML - DZU, Dienst löschen in Tagesansicht erzeugt Absturz
-> fix [#11414]({{page.github}}issues/11414) DZU: Fehlerprotokoll Frau Bayramoglu stürzt ab beim Dienstplan Floridsdorf MTD + Verwaltung öffnen
-
-2025.9.99.4 **07.04.2025**
-> fix [#11398]({{page.github}}issues/11398) QML UI, Ein/Ausklappen von Gruppierungen in Sucher wieder ermöglicht (bewusst nicht persistent über ausführen hinaus)
-
-2025.9.99.3 **06.04.2025**
-> fix [#11378]({{page.github}}issues/11378) AH Döbling / Kaufmannschaft, Dienstplan lässt sich nach update auf Stabilize 2025.9.99.0 im QML-WebUI nicht öffnen
-> intern [#11394]({{page.github}}issues/11394) WASM RelWithDebugInfo build mit separatem DWARFs
-
-2025.9.99.2 **04.04.2025**
-> fix [#11386]({{page.github}}issues/11386) Ausdruck: Markierung (X) bei Änderung im IST fehlt
-> fix [#11354]({{page.github}}issues/11354) Zeitgeist: Besetzungsstatistik - Kontoreport
-
-2025.9.99.1 **02.04.2025**  `merge` 2025.8.0.1
-
-2025.9.99.0 **31.03.2025**
-> Stabilisieren
-
-2025.9.90.55 **31.03.2025**  `merge` 2025.7.99.12
-> Init
-
-2025.9.90.54 **29.03.2025**
+2024.23.90.54 **16.10.2024**
 > fix WASM build
 
-2025.9.90.53 **28.03.2025**
-> fix [#11367]({{page.github}}issues/11367) Rechengang anzeigen, komprimiert, Anspruchsberechnung
+2024.23.90.53 **16.10.2024**
+> fix WASM build
 
-2025.9.90.52 **28.03.2025**
-> fix [#11354]({{page.github}}issues/11354) Zeitgeist: Besetzungsstatistik - Kontoreport Prototyp
+2024.23.90.52 **16.10.2024**
+> fix [#10715](../issues/10715) Kennzeichen von Diensten aus Muster übernehmen einstellbar machen
 
-2025.9.90.51 **28.03.2025**
-> neu [#11354]({{page.github}}issues/11354) Zeitgeist: Besetzungsstatistik - Kontoreport Prototyp
+2024.23.90.51 **16.10.2024**
+> fix WASM build
 
-2025.9.90.50 **27.03.2025**  `merge` 2025.7.99.11
+2024.23.90.50 **16.10.2024**
+> fix WASM build
 
-2025.9.90.49 **27.03.2025**
-> fix [#11318]({{page.github}}issues/11318) <code>Bfx.Alex.Computation.Austria.Assista.Model</code> Assista - Reisezeit hat keine Auswirkung mehr auf Tagesüberstunde
+2024.23.90.49 **15.10.2024**  `merge` 2024.21.99.10
 
-2025.9.90.48 **27.03.2025**  `merge` 2025.7.99.10
+2024.23.90.48 **15.10.2024**
+> intern [#10465](../issues/10465) Model const correct 1. Schritt, myRef in Ref<> eliminiert
 
-2025.9.90.47 **26.03.2025**
-> neu [#11325]({{page.github}}issues/11325) RefExports selektiv
+2024.23.90.47 **15.10.2024**
+> neu [#10711](../issues/10711) Sonderabrechnungsspezifikationen: neues Konto "... Parameterwert"
 
-2025.9.90.46 **24.03.2025**
-> fix [#11356]({{page.github}}issues/11356) WASM build Error 2025.9.90.43
+2024.23.90.46 **14.10.2024**
+> fix zu [#10392](../issues/10392#issuecomment-2410674670) QML - "Stempeluhr bei Selbstbedienungsbenutzer zeigen" Ansicht überarbeiten
 
-2025.9.90.45 **24.03.2025**
-> fix [#11356]({{page.github}}issues/11356) Wochenzeitmodell: Woche "0" ?
+2024.23.90.45 **14.10.2024**
+> fix [#10700](../issues/10700) CallHttpService in RootBottom muss PlainResult zurückgeben
 
-2025.9.90.44 **24.03.2025**
-> fix [#10349]({{page.github}}issues/10349) Dienstgruppe ins Kombi Projekt aufnehmen
+2024.23.90.44 **14.10.2024**
+> fix zu [#10392](../issues/10392#issuecomment-2410674670) QML - "Stempeluhr bei Selbstbedienungsbenutzer zeigen" Ansicht überarbeiten
 
-2025.9.90.43 **24.03.2025**  `merge` 2025.7.99.9
+2024.23.90.43 **14.10.2024**
+> fix [#10689](../issues/10689) QML UI, Fokus war falsch gesetzt in Dialog nach eintragen von Tagessonderabrechnung
 
-2025.9.90.42 **24.03.2025**
-> fix [#11351]({{page.github}}issues/11351) WASM build error
+2024.23.90.42 **14.10.2024**
+> neu [#10504](../issues/10504) Linz, BHS - Aufteilung ÜGL in VZ/TZ
 
-2025.9.90.41 **24.03.2025**
-> fix [#11280]({{page.github}}issues/11280) Ausdruck: Markierung bei Änderung im IST fehlt
-> fix [#11349]({{page.github}}issues/11349) Rechengang anzeigen, Erweiterung für "Erhöhter Anspruch"
+2024.23.90.41 **14.10.2024**  `merge` 2024.21.99.9
 
-2025.9.90.40 **24.03.2025** 
+2024.23.90.40 **11.10.2024**
+> neu [#10461](../issues/10461) Cockpit App, Mit Berechtigung <code>Personal Cockpit - Dienstplan Ausdruck öffnen</code> am Personal kann sich ein Benutzer seinen Dienstplan extern als PDF anzeigen
+
+2024.23.90.39 **11.10.2024**
+> fix [#10392](../issues/10392) QML - "Stempeluhr bei Selbstbedienungsbenutzer zeigen" Ansicht überarbeiten
+
+2024.23.90.38 **10.10.2024**  `merge` 2024.21.99.8
+
+2024.23.90.37 **010.10.2024**
+> fix [#10648](../issues/10648#issuecomment-2405108795) Zeitgeist - Vorgeplante Dienstmuster
+
+2024.23.90.36
+> neu [#10665](../issues/10665) QML UI, Fadenkreuz auch für Jahresplan
+> fix [#10677](../issues/10677) QML UI, PropertyEditor für Farben -> Lupe war nicht sichtbar für manche Grautöne
+> fix [#10693](../issues/10693) Benutzer -> Kontextmenü Bildschirmeinstellungen bearbeiten -> stürzte manchmal ab
+
+2024.23.90.35
+> fix [#10692](../issues/10692) Dienstplan öffnet sich im ObjektEditor
+
+2024.23.90.34
+> fix [#10656](../issues/10656#issuecomment-2404210589) SALK: X im Dienstplanausdruck fehlt
+
+2024.23.90.33 **09.10.2024**  `merge` 2024.21.99.7
+
+2024.23.90.32
+> fix WASM build von :2024.23.90.30
+
+2024.23.90.31
+> fix [#10669](../issues/10669) QML UI, Tooltip war deaktiviert wenn Werkzeug aufgenommen war
+> fix [#10681](../issues/10681) QML UI, Neu zeichnen scheiterte beim Planungscode eintragen auf Tag im Plan wenn Genehmigungsverfahren in Tab offen war
+
+2024.23.90.30
+> [#10344](../issues/10344) Zeitgeist Plan
+> [#10568](../issues/10568) Clang Warning: undefined behaviour - Zeitgeist 
+
+2024.23.90.29
+> fix 3rdParty WebAssembly
+
+2024.23.90.28 **08.10.2024**  `merge` 2024.21.99.6
+
+2024.23.90.27 **08.10.2024**
+> neu [#10587](../issues/10587) QML Web, Umstellung von <code>-fexceptions</code> (JS) zu <code>-fwasm-exceptions</code> (WASM)
+> neu [#10589](../issues/10589) QML Web, Support für SIMD/Vektorisierung aktiviert
+
+2024.23.90.26 **07.10.2024**
+> fix [#10249](../issues/10249#issuecomment-2397726413) Grüner Rahmen wegen Autopause (Klagenfurt)
+
+2024.23.90.25 **07.10.2024**
+> fix [#10616](../issues/10616) Personalparameter erweitern und personalisieren
+
+2024.23.90.24 **07.10.2024**
+> new [#10616](../issues/10616#issuecomment-2396828984) Personalparameter erweitern und personalisieren
+
+2024.23.90.23 **04.10.2024**
+> fix [#7586](../issues/7586#issuecomment-2393490920) Fehlerhafte Anzeige des X im Dienstplanausdruck
+
+2024.23.90.22 **04.10.2024**
+> fix [#7586](../issues/7586)[#10656](../issues/10656) Fehlerhafte Anzeige des X im Dienstplanausdruck
+
+2024.23.90.21 **04.10.2024**  `merge` 2024.21.99.5
+
+2024.23.90.20 **04.10.2024**
+> fix [#10676](../issues/10676) at.sl.bergheim: Absturz bei Drucken von Objekt mit leerem Subscript-Key
+
+2024.23.90.19 **03.10.2024**
+> fix [#10674](../issues/10674) <code>ByteVectorFile::Write</code> Fehlermeldung mit Dateiname
+
+2024.23.90.18 **03.10.2024**
+> fix [#10657](../issues/10657) Lienz, Fortbildung Konsum 1/2 Tag
+> fix [#5793](../issues/5793) halbe Tage Urlaub konsumieren
+
+2024.23.90.17 **03.10.2024**
+> fix [#10673](../issues/10673) Regression seit vermutlich 2024.23.90.12
+
+2024.23.90.16 **03.10.2024**
+> fix [#7586](../issues/7586#issuecomment-2391174090) Ausdruck: Fehlerhafte Anzeige bei "Zeiten nach Mitternacht am nächsten Tag anzeigen"
+
+2024.23.90.15 **03.10.2024**
+> fix WASM build
+
+2024.23.90.14 **03.10.2024**  `merge` 2024.21.99.4
+
+2024.23.90.13 **03.10.2024**
+> fix [#7586](../issues/7586#issuecomment-2390730488) Ausdruck: Fehlerhafte Anzeige bei "Zeiten nach Mitternacht am nächsten Tag anzeigen"
+> fix [#10656](../issues/10656#issuecomment-2385651466) SALK: X im Dienstplanausdruck fehlt
+
+2024.23.90.12 **03.10.2024**
+> (intern) [#10344](../issues/10344#issuecomment-2388709414) "PlanBase" Vorbereitung für "Zeitgeist Plan"
+
+2024.23.90.11 **02.10.2024**  `merge` 2024.21.99.3
+
+2024.23.90.10 **02.10.2024**  `merge` 2024.21.99.2
+
+2024.23.90.9 **01.10.2024**  `merge` 2024.21.99.1
+
+2024.23.90.8 **01.10.2024**
+> fix WASM build
+
+2024.23.90.7 **01.10.2024**
+> fix zu [#10301](../issues/10301) ÖAMTC Zeitstempelfehler auf abgeschlossenem Plan: Output verbessert
+
+2024.23.90.6 **01.10.2024**
+> fix [#10301](../issues/10301) ÖAMTC Zeitstempelfehler auf abgeschlossenem Plan
+
+2024.23.90.5 **01.10.2024**
+> fix Bfx.Alex.PlanPrint.Model WASM build
+
+2024.23.90.4 **01.10.2024**
+> fix [#9937](../issues/9937) Zeiten nach Mitternacht am nächsten Tag anzeigen - Wochenansicht
+
+2024.23.90.3 **01.10.2024**
+> fix WASM build
+
+2024.23.90.2 **01.10.2024**
+> fix WASM build
+
+2024.23.90.1 **30.09.2024**
+> fix [#10013](../issues/10013) ModelServer: Plan Ausdruck -> ist noch im Architecture.UI
+
+2024.23.90.0 **30.09.2024**
+> Init
+
+### [2024.22](../milestone/79) XTC2CPP-Konverter v0.1
+
+2024.22.0.5 **19.11.2024**
+> fix [#10101](../issues/10101) KUK: Dumps von Hr. Gruber
+> fix [#10832](../issues/10832) at.jo.aufm: Absturz bei OnReflect
+
+2024.22.0.4 **13.11.2024**
+> vc ++ 17.12
+
+2024.22.0.3 **11.11.2024**
+> fix [#10801](../issues/10801) DZU - QML Abstürze
+
+2024.22.0.2 **06.11.2024**
+> fix [#10802](../issues/10802) Import Monatswerte - negative Werte
+
+2024.22.0.1 **05.11.2024**
+> fix [#10794](../issues/10794) Lienz: QML Absturz DZR-Fehler-Stunden mit Planungscode markieren
+
+2024.22.0.0 **04.11.2024**
+> Release
+
+2024.21.99.18 **04.11.2024**
+> fix [#10781](../issues/10781) Dienstplan als PDF ab Version 2024.23.90.95 kaputt
+> fixes von 2024.23.90.96 vorgezogen
+>> fix [#10762](../issues/10762) AccessSharedMutexProtected -> nicht rekursiv möglich
+>> fix [#10772](../issues/10772) Bfx.Alex.Model.TestZeitgeist schlägt an in letzter development
+
+2024.21.99.17 **30.10.2024**
+> fix [#10765](../issues/10765) Absturz SmartPlanPrint Daemon wegen #10763
+
+2024.21.99.16 **29.10.2024**
+> fix [#10763](../issues/10763) ÖAMTC OÖ: Deadlock in WarmupPlanPeriod in Verbindung mit OnReflect
+
+2024.21.99.15 **28.10.2024**
+> fix [#10751](../issues/10751) KUK: Absturz bei Jahresplan öffnen
+
+2024.21.99.14 **25.10.2024**  `merge` 2024.20.0.4
+
+2024.21.99.13 **24.10.2024**
+> fix [#10686](../issues/10686) St. Anna: Besetzung aktualisiert sich nicht richtig
+
+2024.21.99.12 **17.10.2024**
+> fix zu [#10720](../issues/10720) QML UI, Eintragen im Besetzungsreport über Personalzeiger funktionierte nicht
+
+2024.21.99.11 **16.10.2024**
+> fix [#10720](../issues/10720) QML UI, Personalzeiger funktionierte nicht
+
+2024.21.99.10 **15.10.2024**
+> fix [#10713](../issues/10713) https://IP:ModelServerPort/ -> WASM App
+
+2024.21.99.9 **14.10.2024**  `merge` 2024.20.0.3
+
+2024.21.99.8 **10.10.2024**
+> fix [#10654](../issues/10654) Hanusch Pflege: AZR-Konsum falsch an Sonderfeiertagen
+
+2024.21.99.7 **09.10.2024**
+> fix [#10660](../issues/10660) Mondi: Besetzungsreport nicht aktuell
+> fix [#10686](../issues/10686) St. Anna: Besetzung aktualisiert sich nicht richtig
+> fix [#10562](../issues/10562) ÖGK: Besetzung aktualisiert sich sporadisch nicht
+
+2024.21.99.6 **08.10.2024**  `merge` 2024.20.0.2
+
+2024.21.99.5 **04.10.2024**
+> fix zu [#10622](../issues/10622) Performanceverbesserung hat nicht so funktioniert wie gedacht
+
+2024.21.99.4 **03.10.2024**  `merge` 2024.20.0.1
+
+2024.21.99.3 **02.10.2024**
+> fix zu [#10195](../issues/10195#issuecomment-2388453302) KPV Vorarlberg (at.b.kpvb): Schaltflächen für Planungscodes in der Personal Cockpit App einschränken
+
+2024.21.99.2 **01.10.2024**
+> fix [#10566](../issues/10566) Mondi, Berechnungsänderung Pauschalisten
+>> nur <code>Bfx.Alex.Computation.Austria.MONDI.AMS.Model</code> geändert
+> fix [#7160](../issues/7160) Hanusch: Sonderfeiertage
+>> <code>Bfx.Alex.ShiftExtension.Model</code> --> neuer Parameter <code>Dienst für 'Tagesarten spezial' am VORTAG</code>
+
+2024.21.99.1 **01.10.2024**
+> fix [#10662](../issues/10662) QML Web, mutex entfernt bei <code>BulkReadQueryParams::GetLogicalSource()</code>
+
+2024.21.99.0 **30.09.2024**
+> Stabilisieren
+
+2024.21.90.60 **30.09.2024**
+> fix [#10644](../issues/10644) WinUI Klassik, Sonderaktualisierung im DiaWarmup entfernt
+> fix [#10649](../issues/10649) QML UI, Warmup Besetzungsreport -> Berechnung wird unterdrückt um nachladen von PositionOfAccounts zu verhindern
+> fix [#10622](../issues/10622) QML Web, Warmup von PositionOfAccounts beschleunigt
+
+2024.21.90.59 **30.09.2024**
+> fix Absturz aus WebServer Dumps
+
+2024.21.90.58 **26.09.2024**
+> fix [#10634](../issues/10634) KUK: Konto-Report Sortierung
+
+2024.21.90.57 **26.09.2024**
+> fix [#10626](../issues/10626) QML Web, Password-Store mögliche Fehler behandeln
+
+2024.21.90.56 **26.09.2024**
+> neu [#10611](../issues/10611) QML UI, Toolbar kann durch halten der Scrollbuttons und das Mausrad gescrollt werden + scrollen beschleunigt
+
+2024.21.90.55 **26.09.2024**
+> fix [#10139](../issues/10139) Warmup PlanPeriod, "Benachbarte Wochen anzeigen" wurde nicht berücksichtigt
+> fix [#10646](../issues/10646) Warmup PlanPeriod, Kombi-Projekte welche von mehr als einer Planungseinheit abhängig sind werden nicht berücksichtigt
+> fix [#10645](../issues/10645) Warmup PlanPeriod, Benutzerberechtigungen führten zu weniger Personal als später im Warmup benötigt wurde
+
+2024.21.90.54 **25.09.2024**  `merge` 2024.19.99.14
+
+2024.21.90.53 **25.09.2024**
+> fix [#10564](../issues/10564) Fehlermeldung Upload Customer verbessern
+
+2024.21.90.52 **25.09.2024**
+> neu [#10633](../issues/10633) Krankenstandsdashboard: Spalte "PC am Vortag"
+
+2024.21.90.51 **25.09.2024**
+> intern [#10464](../issues/10464) diverse Procedure Properties auf ObjectType auflassen
+
+2024.21.90.50 **25.09.2024**
+> fix [#8403](../issues/8403) Genehmigungsfenster als Suche: Sortierung nach Zeitbereich in "Baumansicht"
+> neu [#10195](../issues/10195) KPV Vorarlberg (at.b.kpvb): Schaltflächen für Planungscodes in der Personal Cockpit App einschränken
+
+2024.21.90.49 **20.09.2024**
+> fix [#10607](../issues/10607) QML UI, Besetzungsreport Werkzeug "ablegen" durch erneuerte Aufnahme funktionierte nicht
+
+2024.21.90.48 **19.09.2024**
+> fix wasm build (linker error)
+
+2024.21.90.47 **19.09.2024**
+> revert [#10465](../issues/10465)
+> fix [#10605](../issues/10605) Abstürze behoben (Zombie´s)
+> fix [#10596](../issues/10596) Zeitkontosammlung -> Konten waren leer
+
+2024.21.90.46 **19.09.2024**
+> fix [#10595](../issues/10595) Gleichzeitigkeitsproblem bei Tests behoben <code>ShutdownAction::Execute</code>
+
+2024.21.90.45 **18.09.2024**  `merge` 2024.19.99.13
+
+2024.21.90.44 **18.09.2024**
+> fix [#10598](../issues/10598) PrepareSelectListOfValues -> dynamic Cast Matchcode muss nicht immer passen
+
+2024.21.90.43 **18.09.2024**
+> fix zu [#10424](../issues/10424#issuecomment-2357808509) K-Dashboard: Email Reminder verbessern
+
+2024.21.90.42 **18.09.2024**
+> fix [#10597](../issues/10597) Absturz bei Objektvergleich
+
+2024.21.90.41 **17.09.2024**  `merge` 2024.19.99.12
+
+2024.21.90.40 **17.09.2024**
+> fix [#10594](../issues/10594) 2024.21.90.38 [development](windows-deploy) build error
+
+2024.21.90.39 **17.09.2024**
+> fix [#10584](../issues/10584) Code bereinigen: 1x <code>Convert%</code> löschen
+
+2024.21.90.38 **17.09.2024**
+> fix zu [#10424](../issues/10424#issuecomment-2353044082) K-Dashboard: Email Reminder verbessern
+
+2024.21.90.37 **17.09.2024**
+> fix [#10591](../issues/10591) 2024.21.90.34 Rückgängig gemacht (Client funktionierte nicht mehr)
+
+2024.21.90.36 **16.09.2024**
+> fix [#10585](../issues/10585) 2024.21.90.35 [development](windows-deploy) build error
+
+2024.21.90.35 **16.09.2024**
+> intern [#10465](../issues/10465) Model const correct 1. Schritt (myRef aus Ref<> entfernt) ferig gemerged
+
+2024.21.90.34 **16.09.2024**
+> fix [#10582](../issues/10582) Precompiled headers für WebAssembly build aktiviert
+
+2024.21.90.33 **16.09.2024**
+> fix [#10542](../issues/10542) QML - Mission Control Done erfassen - Auftrag erledigt
+
+2024.21.90.32 **13.09.2024**
+> fix [#10555](../issues/10555) MoveFromTo: CPP Implementierung
+
+2024.21.90.31 **13.09.2024**
+> fix [#10569](../issues/10569) Trofaiach: Zeitstempel wird laut Kunde doppelt importiert
+
+2024.21.90.30 **13.09.2024**
+> fix Procdump wird auf QA-Maschine verwendet um Dumps zu erhalten (<code>BFX_TEST_WITH_PROCDUMP</code>)
+
+2024.21.90.29 **13.09.2024**
+> fix [#10563](../issues/10563) QML UI, Wochenzeitmodell-Editor -> TagTooltip zeigte Inhalt von falschem Tag
+
+2024.21.90.28 **12.09.2024**
+> fix [#10571](../issues/10571) Probleme die zu einer Fehlermeldung führen hätten sollen konnten einen Absturz auslösen
+
+2024.21.90.27 **12.09.2024**
+> fix WASM build
+
+2024.21.90.26 **12.09.2024**
+> fix [#10567](../issues/10567) #RefDB_Klinikum_Austria_und_Angebot9096_Issue2716 error in development 
+
+2024.21.90.25 **12.09.2024**
+> neu [#10553](../issues/10553) Includes aufgeräumt für nicht PCH-Builds (<code>Bfx.Abstract.Model</code>)
+
+2024.21.90.24 **12.09.2024**  `merge` 2024.19.99.11
+
+2024.21.90.23 **11.09.2024**
+> neu [#6521](../issues/6521) 7Up Tagesartspezifikation: "Tagessoll Maximum" einstellbar
+
+2024.21.90.22 **11.09.2024**  `merge` 2024.19.99.10
+
+2024.21.90.21 **11.09.2024**
+> fix [#10560](../issues/10560) #RefDB_LinzBHS_Sonderabrechnungen_Issues8727_8728 stürzt ab auf TR2024 mit 2024.21.90.19
+
+2024.21.90.20 **11.09.2024**
+> intern [#10465](../issues/10465) Model const correct 1. Schritt (myRef aus Ref<> entfernt)
+
+2024.21.90.19 **10.09.2024**
+> fix [#10499](../issues/10499) Manifest ändern in Systemeinstellungen
+
+2024.21.90.18 **10.09.2024**
+> fix [#10527](../issues/10527#issuecomment-2340719329) Zeitgeist: AWH Stadt Salzburg, unnötige Dienste müssen für 1-Click Initialisierung angegriffen werden
+
+2024.21.90.17 **10.09.2024**
+> neu [#10424](../issues/10424) K-Dashboard: Email Reminder verbessern
+
+2024.21.90.16 **10.09.2024**
+> fix WASM build
+
+2024.21.90.15 **10.09.2024**
+> fix [#10219](../issues/10219) TCXXML to CPP Converter
+> fix [#10220](../issues/10220) TCX to CPP Converter
+
+2024.21.90.14 **09.09.2024**  `merge` 2024.19.99.8
+
+2024.21.90.13 **09.09.2024**  `merge` 2024.19.99.7
+
+2024.21.90.12 **08.09.2024**
+> fix [#10552](../issues/10552) Zeitgeistbewertung erkennt Dienstfolgen mit Ultimo nicht richtig
+
+2024.21.90.11 **06.09.2024**
+> fix [#10529](../issues/10529) Zeitgeist: Horizontaler Aspekt (Istwert) wird nicht ermittelt
+
+2024.21.90.10 **06.09.2024**  `merge` 2024.19.99.6
+
+2024.21.90.9 **05.09.2024**  `merge` 2024.19.99.5
+
+2024.21.90.8 **05.09.2024**  `merge` 2024.19.99.4
+
+2024.21.90.7 **04.09.2024**
+> fix [#10335](../issues/10335#issuecomment-2330788383) Sammelissue: Mondi Neusiedler QML Rückmeldungen: Textkategorie Label bei Text erfassen
+
+2024.21.90.6 **04.09.2024**
+> UTF8 conversion
+
+2024.21.90.5 **04.09.2024**
+> fix [#10263](../issues/10263) DienstfreistellungPK -> CPP
+
+2024.21.90.4 **03.09.2024**  `merge` 2024.19.99.3
+
+2024.21.90.3 **03.09.2024**  `merge` 2024.19.99.2
+
+2024.21.90.2 **03.09.2024**  `merge` 2024.19.99.1
+
+2024.21.90.1 **02.09.2024**
+> fix [#10332](../issues/10332) QML Win: Import Elda Medlungen - Ordnerauswahl
+
+2024.21.90.0 **02.09.2024**
+> Init
+
+### [2024.20](../milestone/110) Stabilität paralleles Einlesen
+
+2024.20.0.4 **25.10.2024**
+> fix [#10750](../issues/10750) Fehlerbehebung von 2024.23.90.78 vorgezogen
+
+2024.20.0.3 **14.10.2024**
+> fix [#10701](../issues/10701)  QML UI, notify -> Exceptions behandeln
+
+2024.20.0.2 **08.10.2024**
+> fix [#10682](../issues/10682) Assista: Benutzer stürzt beim öffnen von Plan ab
+
+2024.20.0.1 **03.10.2024**
+> fix [#10666](../issues/10666) Blog wird nicht angezeigt
+
+2024.20.0.0 **30.09.2024**
+> Release
+
+2024.19.99.14 **25.09.2024**
+> fix [#10637](../issues/10637) KUK RegDB kann nicht initialisiert werden
+
+2024.19.99.13 **18.09.2024**
+> fix [#10600](../issues/10600) at.w.diagw - Deadlock RefreshRunningObjects
+
+2024.19.99.12 **17.09.2024**
+> fix [#10562](../issues/10562) ÖGK: Besetzung aktualisiert sich sporadisch nicht
+
+2024.19.99.11 **12.09.2024**
+> fix [#10561](../issues/10561) Mondi Neusiedler-Elda Einspielung nicht vollständig
+
+2024.19.99.10 **11.09.2024**
+> fix [#10565](../issues/10565) Basisumschlüsselung aus Lohnartenumschlüsselung löschen -> Crash
+
+2024.19.99.9 **11.09.2024**
+> neu [#10523](../issues/10523) QML UI, Dienstplan/Jahresplan scrollen über Cursortasten (auch beim Drag and Drop)
+
+2024.19.99.8 **09.09.2024**
+> neu [#10547](../issues/10547) Neue Einstellung am Benutzer/System (vererbt) <code>Plan für Wochenzeitmodelleditor fixieren</code>
+
+2024.19.99.7 **09.09.2024**  `merge` 2024.18.0.3
+
+2024.19.99.6 **06.09.2024**
+> fix [#10535](../issues/10535) Zeitgeist: Bewertung für Mitarbeiter nicht nachvollziehbar
+
+2024.19.99.5 **05.09.2024**  `merge` 2024.18.0.2
+
+2024.19.99.4 **05.09.2024**  `merge` 2024.18.0.1
+
+2024.19.99.3 **03.09.2024**
+> fix [#10535](../issues/10535) Leerer Dateiname kann nicht geschrieben werden
+> fix [#10537](../issues/10537) Kolpinghaus Wien, QML Dienstplan drucken nicht möglich
+
+2024.19.99.2 **03.09.2024**
+> revert [#9506](../issues/9506) "Heute" bei den Tageszeit Eingaben und Anzeigen weg
+
+2024.19.99.1 **03.09.2024**
+> fix zu [#10491](../issues/10491) WebUI, Stempeln bei an/abmeldung Selbstbediener kann abstürzen
+> fix [#10531](../issues/10531) Coroutine EditInfoText/EditText Absturz komit
+
+2024.19.99.0 **02.09.2024**
+> Stabilisieren
+
+2024.19.90.45 **02.09.2024**  `merge` 2024.17.99.12
+
+2024.19.90.44 **30.08.2024**
+> fix [#10525](../issues/10525) Korrektur: Für Plan (Vorschlagswert)
+
+2024.19.90.43 **30.08.2024**  `merge` 2024.17.99.11
+
+2024.19.90.42 **29.08.2024**
+> fix [#10172](../issues/10172) bugfix "Tagesart durch Sonderabrechnung"
+
+2024.19.90.41 **29.08.2024**
+> neu [#10172](../issues/10172) Feature "Tagesart durch Sonderabrechnung" (zB für SALK - Ersatzruhetage im Ist verschieben)
+
+2024.19.90.40 **28.08.2024**
+> fix [#10413](../issues/10413) Parameterbezeichnung in "Zeitkonto nach Wochentag gefiltert" korrigiert
+
+2024.19.90.39 **28.08.2024**
+> neu [#9984](../issues/9984) Indikatoren Tag/Woche/Monat: Freier Meldungstext, Ignorieren mit Extra/Textkategorie/Pflichttext
+
+2024.19.90.38 **28.08.2024**
+> fix zu [#10439](../issues/10439) QML UI, möglichen Absturz behoben beim öffnen vom Dienstplan in Status "Nicht Erzeugt" (Warmup ActionReport)
+> fix [#10521](../issues/10521) Zeitgeist: Absturz beim Zeitgeist ausführen
+
+2024.19.90.37 **27.08.2024**  `merge` 2024.17.99.10
+
+2024.19.90.36 **27.08.2024**  `merge` 2024.17.99.9
+
+2024.19.90.35 **26.08.2024**
+> fix [#10516](../issues/10516) Absturz beim Versuch Mitarbeiter Andreas Holzner im Besetzungsreport zu verschieben
+
+2024.19.90.34 **26.08.2024**
+> fix [#10513](../issues/10513) QML: Dateiname beim Speichern von Ausdruck unterschiedlich zu WinUI
+
+2024.19.90.33 **23.08.2024**
+> neu [#10489](../issues/10489) QML Web, Browser Passwortmanager verwenden für Anmeldung
+
+2024.19.90.32 **22.08.2024**
+> fix [#10427](../issues/10427) <code>Als Baum darstellen</code> wird ignoriert wenn Ansicht Gruppierungen enthält -> Nicht möglich
+
+2024.19.90.31 **22.08.2024**
+> fix [#10509](../issues/10509) QML UI, Hintergrundgrafiken für Ausdruck waren nach unten ausgerichtet anstelle von oben
+
+2024.19.90.30 **22.08.2024**
+> fix [#10439](../issues/10439) QML UI, möglichen Absturz behoben beim öffnen vom Dienstplan in Status "Nicht Erzeugt" (Warmup ActionReport)
+
+2024.19.90.29 **22.08.2024**
+> fix tests for [#10497](../issues/10497) SHV VB - Fehlermeldungen
+
+2024.19.90.28 **21.08.2024**
+> try fix [#10497](../issues/10497) SHV VB - Fehlermeldungen
+
+2024.19.90.27 **21.08.2024**
+> try fix [#10505](../issues/10505) TR2024: Dumps von Abstürzen aus Tests werden nicht erzeugt
+
+2024.19.90.26 **20.08.2024**
+> fix [#10503](../issues/10503) QML UI, Computed Property -> ReferenceHandler wurde nicht deaktiviert (z.B.: <code>Benutzer -> Selbstbedienungsbenutzer von</code>)
+
+2024.19.90.25 **20.08.2024**  `merge` 2024.17.99.8
+
+2024.19.90.24 **20.08.2024**
+> fix [#10502](../issues/10502) Plan-Export auf Netzwerkfreigabe hat nicht funktioniert
+
+2024.19.90.23 **19.08.2024**
+> fix [#10150](../issues/10150) "Import Anspruchsart für Personal" - Lücke bei "EnrollAllEmployeesFrom"
+
+2024.19.90.22 **19.08.2024**
+> fix [#10316](../issues/10316) Import Monatswerte -> CPP
+
+2024.19.90.21 **14.08.2024**
+> fix [#9919](../issues/9919) UI Datum/Zeitbereich Bis limitieren auf 01.01.2100/31.12.2099 + Zeitbereich -> "Von" kann nicht nach "Bis" sein
+
+2024.19.90.20 **13.08.2024**
+> fix [#10496](../issues/10496) QML UI, Verlauf (ReadOnly Referenzen) -> Geerbt von konnte nicht geöffnet werden
+
+2024.19.90.19 **13.08.2024**
+> fix [#10492](../issues/10492) QML UI, <code>Export herunterladen</code> -> zip-Dateiendung hat gefehlt
+
+2024.19.90.18 **12.08.2024**  `merge` 2024.17.99.7
+
+2024.19.90.17 **09.08.2024**
+> fix [#10186](../issues/10186) WebUI, mögliche Fehlerbehebung für nicht reagierenden WebUI Server Daemon
+
+2024.19.90.16 **09.08.2024**
+> fix [#10487](../issues/10487) QML UI, Zeitleistenverschieben -> beim verschieben wurde die Auswahl am Cursor links ausgerichtet
+
+2024.19.90.15 **08.08.2024**  `merge` 2024.17.99.5
+
+2024.19.90.14 **08.08.2024**
+> fix [#10483](../issues/10483) QML UI, K/G-Editor => Fehler die beim öffnen oder aktualisieren der Zeilen auftreten könnten abfangen
+
+2024.19.90.13 **08.08.2024**  `merge` 2024.17.99.4
+
+2024.19.90.12 **07.08.2024**
+> fix [#10447](../issues/10447) QML UI, Buttons bei Personal -> Beschäftigt-Verlauf waren breiter als Dialog
+
+2024.19.90.11 **07.08.2024**
+> fix [#10443](../issues/10443) QML UI, Datumswahl-Popup -> Monate bei denen der 1te ein Sonntag ist wurden falsch dargestellt
+
+2024.19.90.10 **07.08.2024**
+> fix [#10448](../issues/10448) QML UI, <code>ReferenceModel</code> -> löschen der Referenz funktionierte nicht mehr korrekt
+
+2024.19.90.9 **07.08.2024**
+> fix [#10450](../issues/10450) Möglichen Absturz bei Rückgängig behoben
+
+2024.19.90.8 **06.08.2024**  `merge` 2024.17.99.4
+
+2024.19.90.7 **06.08.2024**  `merge` 2024.17.99.3
+
+2024.19.90.6 **05.08.2024**  `merge` 2024.17.99.2
+
+2024.19.90.5 **02.08.2024**
+> fix [#10452](../issues/10452) LazyRef
+
+2024.19.90.4 **01.08.2024**
+> fix [#10454](../issues/10454) Refactor locking von DerivedPropertyMap & DynamicPropertyMap
+
+2024.19.90.3 **01.08.2024**
+> fix [#10383](../issues/10383) Konto-Berufsgruppenfilter Moduländerung in die Version übernehmen
+
+2024.19.90.2 **01.08.2024**
+> fix [#10453](../issues/10453) PermissionWorkflowType Pimpl entfernen
+
+2024.19.90.1 **31.07.2024**
+> fix [#10449](../issues/10449) Crash bei Plan einlesen
+
+2024.19.90.0 **31.07.2024**
+> Init
+
+### [2024.18](../milestone/109) XTC2CPP-Konverter v0, Zeitgeist 1-Knopf immer verfügbar
+
+2024.18.0.3 **09.09.2024**
+> fix zu [#10491](../issues/10491) WebUI, Stempeln bei an/abmeldung Selbstbediener kann abstürzen
+
+2024.18.0.2 **05.09.2024**
+> fix [#10545](../issues/10545) AWO Oberlausitz - Parameter (z.b. PST_TELEFON) verschwunden
+
+2024.18.0.1 **05.09.2024**
+> fix [#10239](../issues/10239) Basis -> CPP: Sichtbarkeit von SST/PST Parametern
+> fix [#10543](../issues/10543) SHV Gmunden: Property Type verschwunden
+
+2024.18.0.0 **02.09.2024**
+> Release
+
+2024.17.99.12 **02.09.2024**
+> fix [#10491](../issues/10491) WebUI, Stempeln bei an/abmeldung Selbstbediener kann abstürzen
+
+2024.17.99.11 **30.08.2024**
+> fix zu [#10338](../issues/10338#issuecomment-2320661683) QML Mondi: Schicht vertikal verschieben in Besetzungsansicht
+
+2024.17.99.10 **27.08.2024**
+> fix [#10520](../issues/10520) Minidump + Dump von KUK / Benutzer: KUK00020532 vom 26.8.2024 (V2024.17.99.8) -> Absturz
+
+2024.17.99.9 **27.08.2024**
+> fix [#10516](../issues/10516) Absturz beim Versuch Mitarbeiter Andreas Holzner im Besetzungsreport zu verschieben
+
+2024.17.99.8 **20.08.2024**
+> fix [#10501](../issues/10501) QML - Dienst kopieren & Zeitbereiche anpassen unterschiedliches Verhalten zu WinUI
+
+2024.17.99.7 **12.08.2024**
+> vorgezogen aus 2024.19.90.16: [#10487](../issues/10487) QML UI, Zeitleistenverschieben -> beim verschieben wurde die Auswahl am Cursor links ausgerichtet
+
+2024.17.99.6 **08.08.2024**
+> fix zu [#10486](../issues/10486) Zeitgeist Absturz - UseCurrentActionReportAsZeitgeistActionReport -> IsVisible
+
+2024.17.99.5 **08.08.2024**
+> fix zu [#10482](../issues/10482) SHV Rohrbach - Absturz Zeitgeist
+
+2024.17.99.4 **06.08.2024**
+> fix zu [#10285](../issues/10285) <code>/AlexPrintPlanPeriod?</code> Absturz war nicht korrekt behoben
+
+2024.17.99.3 **06.08.2024**
+> fix [#10473](../issues/10473) Testsystem, Automatisches DB-Update konnte Installation von unvollständig entpackten Exe-Update auslösen
+
+2024.17.99.2 **05.08.2024**
+> neu [#9116](../issues/9116) <code>Assista.Model</code> erweitert (neue Umbuchung)
+
+2024.17.99.1 **05.08.2024**
+> fix [#9116](../issues/9116#issuecomment-2258507738) <code>Assista.Model</code> erweitert (Zivi)
+
+2024.17.99.0 **31.07.2024**
+> wird stabilisiert
+
+2024.17.90.111 **31.07.2024**
+> fix [#10431](../issues/10431) Erweiterung Inaktivzeiten ohne Kundenmodul
+
+2024.17.90.110 **31.07.2024**
+> fix [#10451](../issues/10451) at.sl.bergheim: Absturz in Personalsuche nach löschen von Vertragsspezifikation
+
+2024.17.90.109 **30.07.2024**
+> fix [#10426](../issues/10426) Zeitgeist: "Für Zeitgeist ignorieren" Kontextmenüeintrag fehlt
+
+2024.17.90.108 **30.07.2024**
+> fix [#10442](../issues/10442) Zeitstempelprotokoll: Bezeichnung Personal fehlt
+
+2024.17.90.107 **30.07.2024**
+> fix [#10419](../issues/10419) Zeitgeist: Wolfern - ND poppt auf wegen einschränkender Wissensbasis warum?
+
+2024.17.90.106 **30.07.2024**
+> fix [#10445](../issues/10445) WebServer Dump: Absturz in BuildAggregate
+
+2024.17.90.105 **30.07.2024**
+> fix [#10425](../issues/10425) BKH Kufstein - Kombi-Projekt verliert Dienst
+
+2024.17.90.104 **29.07.2024**  `merge` 2024.15.99.21
+
+2024.17.90.103 **26.07.2024**
+> neu/fix [#9116](../issues/9116#issuecomment-2253218499) <code>Assista.Model</code> erweitert
+
+2024.17.90.102 **26.07.2024**
+> fix zu [#10427](../issues/10427) <code>Als Baum darstellen</code> als gewählt anzeigen wenn aktiviert
+
+2024.17.90.101 **26.07.2024**
+> fix [#10437](../issues/10437) QML UI, Dienstplan -> Splitter zwischen Plan und Besetzungsreport war nach dem wiederöffnen nicht in der gespeicherten Position
+
+2024.17.90.100 **26.07.2024**
+> fix [#10438](../issues/10438) Zeitgeist: Zeitgeist starten bringt Fehler
+
+2024.17.90.99 **26.07.2024**
+> fix [#10351](../issues/10351) QML UI, Datumsauswahl konnte über den Fensterrand hinausragen
+
+2024.17.90.98 **25.07.2024**  `merge` 2024.15.99.20
+
+2024.17.90.97 **25.07.2024**
+> fix [#10409](../issues/10409) Zeitgeist: Poolzugeteilte MA werden ohne Wissensbasis angezeigt
+
+2024.17.90.96 **25.07.2024**
+> fix [#10351](../issues/10351) WebUI hat Verlauf anders sortiert als Win Klassik/QML
+> fix [#10135](../issues/10135) QML Win, Programm schließen mit offenen Änderungen (verwerfen) dauerte lange
+> fix [#10436](../issues/10436) Client schließen mit Benutzer der sehr große Kontoreports hat dauerte lange (Große Exportdateien!)
+
+2024.17.90.95 **25.07.2024**
+> fix [#10413](../issues/10413#issuecomment-2250133908) "Zeitkonto nach Wochentag gefiltert" auch wenn Feiertag
+> neu <code>7Up</code> um neuen Hook <code>DailyOvertimeThresholdValueFunction</code> erweitert
+>> -> [#9116](../issues/9116#issuecomment-2244648220) <code>Assista.Model</code> erweitert (Hook gesetzt)
+
+2024.17.90.94 **25.07.2024**
+> fix [#10417](../issues/10417) QML BrowseResultSet mit Gruppierung, Multiselekt verschluckt tw. gewählte Selektion
+> fix [#10410](../issues/10410) Zeitgeist: Auswahl der MA für Zeitgeist funktioniert nicht - markierter MA wird nicht übernommen
+
+2024.17.90.93 **24.07.2024**
+> fix [#10412](../issues/10412) Konto-Report, Kontextmenü für Spalten nicht öffnen wenn <code>Nur Gesamt</code> aktiv ist
+
+2024.17.90.92 **24.07.2024**  `merge` 2024.15.99.19
+
+2024.17.90.91 **23.07.2024**  `merge` 2024.15.99.18
+
+2024.17.90.90 **22.07.2024**
+> Debug Code entfernt
+
+2024.17.90.89 **23.07.2024**  `merge` 2024.15.99.17
+
+2024.17.90.88 **22.07.2024**
+> neu [#10415](../issues/10415) Zeitgeist soll auch bei Mutationen nur Dienste zulassen, die auch schon früher verplant wurden
+> neu [#10397](../issues/10397#issuecomment-2236370786) Zeitgeist: "Anwesend" Planungscodes in Bewertung aufnehmen
+
+2024.17.90.87 **22.07.2024**
+> neu [#10413](../issues/10413) "Zeitkonto nach Wochentag gefiltert" + Feiertage ignorieren
+> neu [#9116](../issues/9116#issuecomment-2243969144) <code>Assista.Model</code> erweitert
+
+2024.17.90.86 **22.07.2024**
+> neu [#9116](../issues/9116#issuecomment-2243327755) <code>Assista.Model</code> erweitert
+
+2024.17.90.85 **22.07.2024**
+> neu [#10411](../issues/10411) QML UI, TreeView -> zu langer Text in Zelle wurde abgeschnitten -> kann man in Tooltip trotzdem lesen jetzt
+
+2024.17.90.84 **22.07.2024**  `merge` 2024.15.99.16
+> neu [#9116](../issues/9116#issuecomment-2242427560) <code>Assista.Model</code> erweitert
+
+2024.17.90.83 **18.07.2024**
+> neu [#10406](../issues/10406) QML + Web UI, Wochenzeitmodelldialog funktionierte nicht für Überpläne
+
+2024.17.90.82 **18.07.2024**
+> neu [#10398](../issues/10398) Zeitgeist: Neue Statistiken - Tagdienste in Folge + Nachtdienste in Folge
+
+2024.17.90.81 **18.07.2024**
+> fix zu [#10397](../issues/10397#issuecomment-2232720108) Zeitgeist: "Anwesend" Planungscodes in Bewertung aufnehmen
+>> Abwesenheiten mit "Kommt/Geht" werden nicht mehr als Anwesend gezählt
+
+2024.17.90.80 **17.07.2024**
+> fix [#10403](../issues/10403) CRM: Tagesaufgaben verschwinden #10403
+>> durch revert von [#9554](../issues/9554) 
+
+2024.17.90.79 **17.07.2024**  `merge` 2024.15.99.15
+
+2024.17.90.78 **17.07.2024**
+> neu [#10379](../issues/10379#issuecomment-2232792180) Zeitgeist: Berechnung Dienst in Folge monatsübergreifend 
+
+2024.17.90.77 **16.07.2024**
+> neu [#10396](../issues/10396) QML UI, Besetzungsreport anzeigen über Schaltfläche beschleunigt
+
+2024.17.90.76 **16.07.2024**
+> fix [#10402](../issues/10402) Anlegen von neuem Dienst aus Navigator führte zu Absturz
+
+2024.17.90.75 **16.07.2024**
+> fix [#10399](../issues/10399) Mission Control: Feld "Auftrag" fehlt
+
+2024.17.90.74 **16.07.2024**
+> fix [#10401](../issues/10401) QML UI, Summenansicht im Plan wurde manchmal nicht korrekt aktualisiert
+> fix [#10400](../issues/10400) QML UI, Zeitkontoumbuchungsdialog hat eingegeben Wert nicht übernommen
+> fix [#10381](../issues/10381) QML UI, Zeitkontoumbuchungsdialog hat Werte nicht automatisch vom gewählten Konto übernommen
+
+2024.17.90.73 **16.07.2024**
+> fix [#10397](../issues/10397) Zeitgeist: "Anwesend" Planungscodes in Bewertung aufnehmen
+
+2024.17.90.72 **16.07.2024**
+> fix [#10382](../issues/10382) QML UI: Stichtag wurde ignoriert beim editieren einer bestehenden Zeile eines <code>SUBSCRIPTED_TIMELINED</code>-Properties
+
+2024.17.90.71 **16.07.2024**
+> fix [#9887](../issues/9887) Tätigkeitsnachweis Seekirchen, Auswertungsmöglichkeit für Schnittmenge
+
+2024.17.90.70 **16.07.2024**
+> fix [#10378](../issues/10378) <code>Ansicht bearbeiten</code> Kontextmenü -> <code>zu Ansicht hinzufügen</code> versteckt weil ohne Funktion
+
+2024.17.90.69 **16.07.2024**
+> fix zu [#10391](../issues/10391#issuecomment-2230188212) Zeitgeist: Absturz beim Ausführen von Funktionen "Zeitgeist: Bewertung ...." in Plan ohne Zeitgeist 
+
+2024.17.90.68 **15.07.2024**
+> fix [#10395](../issues/10395) Property "verrechenbar" in "ToDo"-Ansicht
+
+2024.17.90.67 **15.07.2024**
+> fix zu [#10339](../issues/10339) QML UI, Dienstplan öffnen -> Kein Warmup für Summen für Personal vom Besetzungsreport + wenn Besetzungsreport ausgeblendet ist keinen Warmup dafür durchführen
+
+2024.17.90.66 **15.07.2024**
+> fix [#10393](../issues/10393) Kein leeres Personal in "To-do für neuen Auftrag ..."
+
+2024.17.90.65 **15.07.2024**
+> fix [#10389](../issues/10389) QML UI, <code>Tage ohne Aufgabe</code> -> Falsche Ansicht wurde verwendet
+
+2024.17.90.64 **15.07.2024**
+> fix [#10324](../issues/10324#issuecomment-2227916311) Zeitgeist: fehlende Vergangenheit bei Mitarbeiter braucht UI ... Typo
+> fix [#10391](../issues/10391) Zeitgeist: Absturz beim Ausführen von Funktionen "Zeitgeist: Bewertung ...." in Plan ohne Zeitgeist
+
+2024.17.90.63 **15.07.2024**
 > nicht veröffentlicht
 
-2025.9.90.39 **24.03.2025**
-> fix [#11344]({{page.github}}issues/11344) Mission Control: Gemeinsame Todo's können nicht mehr bearbeitet werden
+2024.17.90.62 **15.07.2024**
+> nicht veröffentlicht
 
-2025.9.90.38 **24.03.2025**  `merge` 2025.7.99.8
+2024.17.90.61 **12.07.2024**
+> fix [#10390](../issues/10390#issuecomment-2225637973) Zeitgeist Code Bereinigungen
 
-2025.9.90.37 **21.03.2025**  `merge` 2025.7.99.7
+2024.17.90.60 **12.07.2024**  `merge` 2024.15.99.14
 
-2025.9.90.36 **20.03.2025**  `merge` 2025.7.99.6
+2024.17.90.59 **12.07.2024**
+> fix [#10390](../issues/10390#issuecomment-2225550083) Zeitgeist Code Bereinigungen
 
-2025.9.90.35 **20.03.2025**
-> fix [#11319]({{page.github}}issues/11319) Assista, Sonderabrechnungen mit Leseschutz
+2024.17.90.58 **12.07.2024**
+> fix [#10390](../issues/10390#issuecomment-2405484705) Zeitgeist Code Bereinigungen
 
-2025.9.90.34 **20.03.2025**
-> fix [#10796]({{page.github}}issues/10796) Mondi: Konto-Report Tooltip stimmt nicht
+2024.17.90.57 **12.07.2024**
+> fix [#10385](../issues/10385) Zeitgeist: Bewertung "Frei ttl" beinhaltet Division durch 0
 
-2025.9.90.33 **19.03.2025**
-> fix [#11046]({{page.github}}issues/11046) Zeitgeist: Statistik für "Dienst ganzes WE" wird benötigt
+2024.17.90.56 **12.07.2024**
+> fix [#10388](../issues/10388) Zeitgeist: Tippfehler
 
-2025.9.90.32 **19.03.2025**
+2024.17.90.55 **12.07.2024**
+> fix linux build
+
+2024.17.90.54 **12.07.2024**
+> fix zu [#10324](../issues/10324#issuecomment-2222618248) Zeitgeist: fehlende Vergangenheit bei Mitarbeiter braucht UI für "Wissensbasis verwenden von"
+
+2024.17.90.53 **11.07.2024**
+> neu [#10342](../issues/10342) Zeitgeist Classic auflassen und Zeitgeist fix verfügbar
+>> d.h.: **für Zeitgeist sind KEINE Einträge im config File mehr nötig!**
+>> intern alles bereinigt, was nicht mehr gebraucht/unterstützt wird
+
+2024.17.90.52 **11.07.2024**  `merge` 2024.15.99.13
+
+2024.17.90.51 **11.07.2024**
+> fix [#10387](../issues/10387) <code>TestCustomizationExport</code> Fehler behoben
+
+2024.17.90.46 - 50 **10.07.2024**
+> fix gcc compile error
+
+2024.17.90.45 **10.07.2024**
+> intern [#9554](../issues/9554) DayIntervalAssignedEvents, DayEvents auf ...ColorMarker umbenennen und als Ref< ColorMarker > behandeln
+
+2024.17.90.44 **10.07.2024**
+> fix gcc compile error
+
+2024.17.90.43 **09.07.2024**
+> neu [#10324](../issues/10324) Zeitgeist: fehlende Vergangenheit bei Mitarbeiter braucht UI für "Wissensbasis verwenden von"
+
+2024.17.90.42 **09.07.2024**  `merge` 2024.15.99.12
+
+2024.17.90.41 **09.07.2024**
+> fix zu [#10372](../issues/10372) QML UI: Mauszeiger wurde zu "Kreuz" bei Doppelklick auf Personal -> Versuch alternativer Lösungsansatz für QML Web
+
+2024.17.90.40 **09.07.2024**
+> fix [#10362](../issues/10362) Fehlermeldungen zum E-Mail Versand konnten fehlen + Fehler Logging für E-Mail Versand über Server
+> fix [#10371](../issues/10371) Debug Log im Server reduziert
+
+2024.17.90.39 **08.07.2024**
+> fix [#10350](../issues/10350) Zeitgeist: ganze freie Woche wenn keine Abwesenheit schon in Bewertung Frei kont. etc. mitrechnen
+
+2024.17.90.38 **08.07.2024**
+> fix [#10372](../issues/10372) QML UI: Mauszeiger wurde zu "Kreuz" bei Doppelklick auf Personal
+
+2024.17.90.37 **08.07.2024**  `merge` 2024.15.99.11
+
+2024.17.90.36 **08.07.2024**
+> fix Build Error
+
+2024.17.90.35 **05.07.2024**
+> neu [#9116](../issues/9116#issuecomment-2210920537) <code>Assista.Model</code> erweitert
+
+2024.17.90.34 **05.07.2024**
+> neu [#9116](../issues/9116#issuecomment-2210662857) <code>Assista.Model</code> erweitert
+
+2024.17.90.33 **05.07.2024**  `merge` 2024.15.99.10
+
+2024.17.90.32 **05.07.2024**
+> fix [#10325](../issues/10325) Zeitgeist: Einträge im Kontextmenü entfernen
+
+2024.17.90.31 **05.07.2024**  `merge` 2024.15.99.8
+
+2024.17.90.30 **05.07.2024**
+> fix [#10326](../issues/10326) Zeitgeist: Suche nach Personal ermöglichen bei "Zeitgeist: Horizontale Dienstgewichtung aus Wissensbasis"
+
+2024.17.90.29 **05.07.2024**
+> fix [#10327](../issues/10327) Zeitgeist: Umbenennung der Suchen im Kontextmenü
+
+2024.17.90.28 **05.07.2024**
+> fix [#10356](../issues/10356) QML UI, Aufwärmen für Dienstplan war unterschiedlich zu Win Klassik
+
+2024.17.90.27 **05.07.2024**
+> fix [#9791](../issues/9791) #RegDB_Wien_Oeamtc_20210122 lastet CPU am Ende nicht zu 100% aus
+
+2024.17.90.26 **05.07.2024**
+> neu [#8877](../issues/8877#issuecomment-2210362834) Zeitgeist
+>> Freischalten von Zeitgeist für Plan mit neuem Property (Privileg = "Supervisor")
+>> für jeden Mitarbeite gibt es 3 Freitickets, bevor er eine Lizenz in den Systemeinstellungen braucht
+
+2024.17.90.25 **04.07.2024**
+> fix [#9024](../issues/9024) <code>Summen ignorieren für Vergleich</code> + <code>Überwachte Tages-Summenspaltenansicht</code> inklusive zugehöriger Features entfernt
+
+2024.17.90.24 **04.07.2024**
+> fix [#10247](../issues/10247) QML - Linz, BHS - Performance Plan öffnen
+
+2024.17.90.23 **04.07.2024**  `merge` 2024.15.99.7
+
+2024.17.90.22 **04.07.2024**
+> fix [#10341](../issues/10341) "QA: Module aktualisieren" via Config-File vs. "Dead"
+
+2024.17.90.21 **04.07.2024**
+> revert 2024.17.90.20
+
+2024.17.90.20 **03.07.2024**
+> neuer Versuch [#10276](../issues/10276) CheckReferenceValue sagt "OK" wenn !accountType
+
+2024.17.90.19 **03.07.2024**
+> merge XTC2CPP Konverter 
+
+2024.17.90.18 **03.07.2024**  `merge` 2024.15.99.6
+
+2024.17.90.17 **03.07.2024**
+> revert [#10276](../issues/10276) CheckReferenceValue sagt "OK" wenn !accountType
+
+2024.17.90.16 **03.07.2024**  `merge` 2024.15.99.5
+
+2024.17.90.15 **03.07.2024**
+> fix [#10328](../issues/10328) QML UI, Schicht markieren in Besetzungsansicht hat nicht funktioniert -> <code>Im Besetzungsreport in 8h Schritten passend zu verschobener Tagesart selektieren</code>
+> fix [#10338](../issues/10338) QML UI, Besetzungsansicht -> Drag and Drop war vertikal nicht implementiert
+
+2024.17.90.14 **03.07.2024**  `merge` 2024.15.99.4
+
+2024.17.90.13 **03.07.2024**  `merge` 2024.15.99.3
+
+2024.17.90.12 **02.07.2024**
+> fix [#10234](../issues/10234) Mission Control: Suche nach Aufgabentyp + Verrechnungskennzeichen
+
+2024.17.90.11 **02.07.2024**
+> fix [#9823](../issues/9823) Mission Control - Alle ToDos/Dones eines Kunden auflisten
+
+2024.17.90.10 **02.07.2024**
+> fix [#10320](../issues/10320) Mission Control: To-do für Auftrag -> von-Datum
+
+2024.17.90.9 **02.07.2024**
+> fix [#10276](../issues/10276) CheckReferenceValue sagt "OK" wenn !accountType
+
+2024.17.90.8 **02.07.2024**
+> fix [#9901](../issues/9901) MissionGitHubIssue bei Mission Matchcode inkludieren
+
+2024.17.90.7 **02.07.2024**
+> neu zu [#10309](../issues/10309) QML UI, Windows Klassik Mouse-Cursor auch für Drag and Drop
+
+2024.17.90.6 **02.07.2024**
+> fix [#10284](../issues/10284) To-Do´s planen -> "zurück"-Button zu "To-Do Terminsuche für neuen Auftrag bearbeiten"
+>> funktioniert nur in QML!
+
+2024.17.90.5 **02.07.2024**  `merge` 2024.15.99.2
+
+2024.17.90.4 **02.07.2024**
+> fix [#10307](../issues/10307) QML UI, Darstellung für unterstrichenen Text verbessert
+
+2024.17.90.3 **01.07.2024**  `merge` 2024.15.99.1
+
+2024.17.90.2 **01.07.2024**
+> neu [#10309](../issues/10309) QML UI, Windows Klassik Mouse-Cursor wiederverwendet
+> neu QML UI, Werkzeugleiste bekommt keinen Tastaturfokus mehr (Ausgewählt Status war unkenntlich)
+
+2024.17.90.1 **01.07.2024**
+> fix [#10309](../issues/10309) CRM: Mehrfachauswahl für "erledigt" von To-Do´s wird nicht bearbeitet
+
+2024.17.90.0 **01.07.2024**
+> Init
+
+### [2024.16](../milestone/101) Basic_Procedures, Basis -> CPP
+
+2024.15.99.21 **29.07.2024**
+> fix [#10429](../issues/10429) Genehmigungsverfahren - Nach Austritt Beantragter Urlaub nicht bearbeitbar
+
+2024.15.99.20 **25.07.2024**
+> fix [#10432](../issues/10432) Änderungspopup nur bei Supervisoren zeigen
+> fix [#10433](../issues/10433) Besetzungsreport: Rückgängig nach Objekte neu laden langsam
+
+2024.15.99.19 **24.07.2024**
+> fix [#10416](../issues/10416) ÖAMTC Kärnten: iDienstplan Probleme
+
+2024.15.99.18 **23.07.2024**
+> neu [#10420](../issues/10420) QA-Lauf konnte scheitern weil AXX nicht fehlerfrei parallel importiert werden konnte
+
+2024.15.99.17 **23.07.2024**  `merge` 2024.14.0.1
+
+2024.15.99.16 **22.07.2024**
+> neu [#9849](../issues/9849#issuecomment-2242254069) Property <code>Maximum für Wochenfehler</code> für 7Up Wochenüberstunden in Systemeinstellung
+
+2024.15.99.15 **17.07.2024**
+> neu [#10186](../issues/10186) Debug Code hinzugefügt
+
+2024.15.99.14 **12.07.2024**
+> fix [#10330](../issues/10330) QML UI, Crash bei Dienstplan parallel einlesen behoben
+
+2024.15.99.13 **11.07.2024**
+> fix [#10343](../issues/10343) Unzip, Fehlererkennung erweitert
+
+2024.15.99.12 **09.07.2024**
+> fix [#10374](../issues/10374) QML UI, Tabs verschieben von hinten nach vorne führte zu Problemen
+
+2024.15.99.11 **08.07.2024**
+> fix zu [#10282](../issues/10282) QML UI, Dialog Objekt Suche -> <code>Neu anlegen</code> wurde nicht angezeigt wenn benötigt
+> fix [#10363](../issues/10363) Win UI Klassik - Anzeige der "Zeitbereiche" im Dienst waren falsch
+
+2024.15.99.10 **05.07.2024**
+> fix [#10357](../issues/10357) at.ku.kaiser - Klick auf Zeitbereich im Dienst führt zum Absturz im WinUI
+
+2024.15.99.9 **05.07.2024**
+> fix [#10355](../issues/10355) ÖAMTC ÖO-Dienstpläne lassen sich nicht abschließen
+
+2024.15.99.8 **05.07.2024**
+> fix [#10352](../issues/10352) QML UI, Gezeichnete Item´s eines unsichtbaren Tab´s wurden nicht mehr aktualisiert nach dem ein Fortschritt´s Dialog geöffnet wurde
+
+2024.15.99.7 **04.07.2024**
+> fix [#10334](../issues/10334) QML UI, K/G Dialog -> Von/Bis -> Cursor ist zum Ende gesprungen beim ersten editieren
+
+2024.15.99.6 **03.07.2024**
+> fix [#10331](../issues/10331) at.ku.badhaering: Download von Report-Export, Bauhof
+
+2024.15.99.5 **03.07.2024**
+> fix [#10337](../issues/10337) QML UI, Genehmigungsverfahren aus Dienstplan öffnen hat zu Absturz geführt
+
+2024.15.99.4 **03.07.2024**
+> neu [#10283](../issues/10283) + [#9116](../issues/9116#issuecomment-2161201660) neues Property <code>Booloperation</code> auf <code>Zeitkontosammlung</code>
+
+2024.15.99.3 **03.07.2024**
+> fix [#10323](../issues/10323) Neue Schemaspezifikation funktioniert bei einigen Schematypen nicht
+
+2024.15.99.2 **02.07.2024**
+> fix zu [#10318](../issues/10318#issuecomment-2202408518) Import Anspruch funktioniert nicht mehr
+
+2024.15.99.1 **01.07.2024**
+> neu [#10293](../issues/10293) Anspruchsart: "Konten für Zusatzanspruch" via Zeitkonto Spezifikation
+
+2024.15.99.0 **01.07.2024**
+> wird stabilisiert 
+
+2024.15.90.68 **01.07.2024**  `merge` 2024.13.99.16
+
+2024.15.90.67 **01.07.2024**  `merge` 2024.13.99.15
+
+2024.15.90.66 **01.07.2024**
+> fix [#10233](../issues/10233) QML UI, für <code>SUPERVISOR</code> werden alle Filter im Navigator angezeigt
+
+2024.15.90.65 **01.07.2024**
+> fix [#10315](../issues/10315) QML UI, K/G Editor -> Zeile übernehmen Schaltfläche wurde nicht angezeigt nach Änderung
+
+2024.15.90.64 **28.06.2024**
+> neu [#10313](../issues/10313) QML UI, Tab sortierungs Feature
+
+2024.15.90.63 **28.06.2024**
+> fix [#10290](../issues/10290) QML UI, K/G Editor -> Zeilen haben sich nach erster Änderung teilweise nicht aktualisiert
+
+2024.15.90.62 **28.06.2024**
+> fix [#10281](../issues/10281) QML UI, Scrollleisten vereinheitlicht + wenn Scrollbalken benötigt wird dieser immer angezeigt
+> neu [#10311](../issues/10311) QML UI, Klicken vor/nach Scrollbalken scrollt eine "Seite" vor/zurück
+> fix [#10312](../issues/10312) QML UI, PaintedCellGrid hat sich nicht vollständig aktualisiert wenn sich die Größe änderte
+> fix zu [#10235](../issues/10235) QML UI, Meldungsfenster aktualisierte sich nicht korrekt wenn Splitter gezogen wurden
+
+2024.15.90.61 **27.06.2024**
+> neu [#10304](../issues/10304) Protokoll für Konto-Report
+> fix [#10282](../issues/10282) QML - Textkategorie
+
+2024.15.90.60 **27.06.2024**
+> fix [#10294](../issues/10294) QML UI, Genehmigungsverfahren über Navigator öffnen zeigte keinen Fortschrittsdialog
+
+2024.15.90.59 **26.06.2024**
+> fix [#10296](../issues/10296) Stempeluhren wurden in der Suche nicht angezeigt
+
+2024.15.90.58 **26.06.2024**
+> fix [#10300](../issues/10300) ÖAMTC Produktivstunden Export, möglichen Absturz/Fehler behoben
+
+2024.15.90.57 **26.06.2024**
+> neu [#10235](../issues/10235) QML UI, Meldungsfenster umgesetzt
+> fix [#10298](../issues/10298) QML UI, Textdialog bekam keinen Fokus nach dem öffnen
+
+2024.15.90.56 **25.06.2024**  `merge` 2024.13.99.13
+
+2024.15.90.55 **24.06.2024**  `merge` 2024.13.99.12
+
+2024.15.90.54 **24.06.2024**
+> fix [#10261](../issues/10261) QML Web, Genehmigungsverfahren öffnen wurde nie fertig
+> fix [#10286](../issues/10286) QML UI, Text von einzeiligen Eingabefeldern -> Whitespaces entfernen
+> fix [#10288](../issues/10288) QML UI, ObjectEditor -> Zeile markieren beim öffnen vom Verlauf
+
+2024.15.90.53 **20.06.2024**
+> fix [#10255](../issues/10255) QML Kontoreport Änderung Plan lieferte keine Auswertung
+
+2024.15.90.52 **20.06.2024** `merge` 2024.13.99.11
+
+2024.15.90.51 **20.06.2024**
+> QML UI, Wochenzeitmodelleditor
+>> fix [#10268](../issues/10268) Eintragen durch ziehen der Mouse hat nicht funktioniert
+>> fix [#10278](../issues/10278) Tooltip fehlte
+>> fix [#10279](../issues/10279) Zellen waren zu schmal für 3 Zeichen
+>> fix [#10280](../issues/10280) nach Rückgängig/Wiederholen wurde nicht korrekt aktualisiert
+
+2024.15.90.50 **19.06.2024**  `merge` 2024.13.99.10
+
+2024.15.90.49 **19.06.2024**  `merge` 2024.13.99.9
+
+2024.15.90.48 **19.06.2024**
+> fix [#10268](../issues/10268) QML Aktivierung statt configfile Anpassung - Parameter - das wäre schön;-)
+
+2024.15.90.47 **19.06.2024**  `merge` 2024.13.99.8
+
+2024.15.90.46 **19.06.2024**
+> fix [#10258](../issues/10258) TR2024 - Letzten fehlerhaften Test behoben
+
+2024.15.90.45 **18.06.2024**
+> fix [#10258](../issues/10258) TR2024 - Tests behoben
+
+2024.15.90.44 **18.06.2024**
+> neu [#10198](../issues/10198) ÖAMTC OÖ: Sonderabrechnung Anspruch Pflegefreistellung mit Leseberechtigung
+
+2024.15.90.43 **18.06.2024**
+> neu [#9868](../issues/9868) "Sonderabrechnungsspezifikation" für alle, nicht nur 7Up
+
+2024.15.90.42 **18.06.2024**
+> fix [#10223](../issues/10223) Hintergrunddienste auf anderen Plan kopieren funktioniert nicht vollständig
+
+2024.15.90.41 **18.06.2024**  `merge` 2024.13.99.7
+
+2024.15.90.40 **18.06.2024**
+> fix [#10244](../issues/10244) Besetzungsreport "Differenz" kopieren ins Excel
+
+2024.15.90.39 **18.06.2024**
 > fix WASM build
 
-2025.9.90.31 **19.03.2025**
-> fix [#11331]({{page.github}}issues/11331) Ausdruck falsch
+2024.15.90.38 **18.06.2024**
+> neu [#10253](../issues/10253) SHV Freistadt Kundenmodul ins CPP
+> neu [#10250](../issues/10250) SHV Freistadt: Umbenennung Sonderabrechnungen
 
-2025.9.90.30 **19.03.2025**
-> fix [#11080]({{page.github}}issues/11080) Zeitgeist: Wechsel Beschäftigungsausmaß wird nicht berücksichtigt
+2024.15.90.37 **17.06.2024**
+> neu [#10123](../issues/10123) PremiQaMed: Konto für Indikator
 
-2025.9.90.29 **19.03.2025**
-> fix [#11319]({{page.github}}issues/11319) Assista, Sonderabrechnungen mit Leseschutz
+2024.15.90.36 **17.06.2024**
+> neu [#10218](../issues/10218) QML UI, Schaltfläche für alle Tabs schließen hinzugefügt
 
-2025.9.90.28 **18.03.2025**
-> fix [#11324]({{page.github}}issues/11324) Absturz im CRM - Mission Control stürzt ab - reproduzierbar
+2024.15.90.35 **17.06.2024**
+> fix [#10212](../issues/10212) QML UI, Absturz beim öffnen des Dienstplans behoben wenn die Größe einer Zelle in der Legende ungültig war
 
-2025.9.90.27 **18.03.2025**
-> fix [#11323]({{page.github}}issues/11323) Zeitgeist Bad Hofgastein: Fehlermeldung beim Ausführen von Zeitgeist
+2024.15.90.34 **17.06.2024**
+> fix [#10217](../issues/10217) QML UI, Genehmigungsverfahren -> Nachdruck wurde für genehmigte Anträge nicht im Kontextmenü angezeigt
 
-2025.9.90.26 **18.03.2025**
-> fix [#11322]({{page.github}}issues/11322) Zeitgeist - Summenspaltenansicht "Zeitgeist Parameter (alle)" #11322
+2024.15.90.33 **17.06.2024**
+> fix [#10254](../issues/10254) QML UI, Navigatoransicht vom Benutzer wurde ignoriert und überschrieben
 
-2025.9.90.25 **18.03.2025**
-> fix [#11321]({{page.github}}issues/11321) QA Tool: **TolerancePerMille** überflüssig
+2024.15.90.32 **17.06.2024**
+> fix TR2024 -> win-qa.jenkins -> robocopy Fehlerbehandlung angepasst
 
-2025.9.90.24 **17.03.2025**  `merge` 2025.7.99.5
+2024.15.90.31 **17.06.2024**
+> neu [#9961](../issues/9961) Ausdruck Monatsplan mit SB-Benutzer
 
-2025.9.90.23 **15.03.2025**
-> fix [#10926]({{page.github}}issues/10926) "Für Zeitgeist ignorieren" doppelt im Kontextmenü
-> fix [#11243]({{page.github}}issues/11243#issuecomment-2717000245) "Besetzungsreport ist Zielvorgabe für Zeitgeist" bei Zeitgeistplänen falsch
-> Anmerkung: Lösung durch neuen Mechanismus in Command: ContextFactories, CommandContext
+2024.15.90.30 **17.06.2024**
+> fix [#10252](../issues/10252) QML UI, Anzeige Tooltip vs. K/G-Fenster unterschiedlich -> vereinheitlicht
 
-2025.9.90.22 **14.03.2025**
-> fix [#11237]({{page.github}}issues/11237) VTimeline durch ValueTimeline ersetzen und Löschen
+2024.15.90.29 **14.06.2024**
+> fix [#10225](../issues/10225) SALK: Berechtigung für Aufgaben eintragen verhält sich nicht schlüssig
 
-2025.9.90.21 **14.03.2025**
-> neu [#10446]({{page.github}}issues/10446) Zeitkontomarkierung für: _Linz BHS: Ärzte Planungscode "Zeit anrechnen" in Zeitbereich von Nachtdienst_
+2024.15.90.28 **14.06.2024**  `merge` 2024.13.99.6
 
-2025.9.90.20 **14.03.2025**
-> fix [#11306]({{page.github}}issues/11306) OnChangeObjectView aktualisierte Ansicht doppelt (zumindest in QML UI)
-> fix [#11307]({{page.github}}issues/11307) QML UI, neue Ansicht anlegen in Suche hat diese neu ausgeführt obwohl nicht notwendig
-> fix [#11312]({{page.github}}issues/11312) QML UI, Suche -> erneuert ausführen war langsam für Resultat mit sehr großer Anzahl an Elementen
+2024.15.90.27 **13.06.2024**
+> neu [#10179](../issues/10179) Inbetriebnahme neuer QA-PC (TR2024)
 
-2025.9.90.19 **13.03.2025**
-> fix [#11309]({{page.github}}issues/11309) UnwrapCustomization< Float > ...fehlt
+2024.15.90.26 **13.06.2024**  `merge` 2024.13.99.5
 
-2025.9.90.18 **12.03.2025**
-> fix Varianz Limit aus +/- Aspekt entfernt
+2024.15.90.25 **13.06.2024**
+> fix [#10245](../issues/10245) Ref DB SelfTests laufen nicht durch
 
-2025.9.90.17 **12.03.2025**
-> fix [#11298]({{page.github}}issues/11298) SHV Freistadt Zeitgeist: Frei nach ND nicht nachvollziehbar
+2024.15.90.24 **12.06.2024**  `merge` 2024.13.99.4
 
-2025.9.90.16 **11.03.2025**
-> fix [#11298]({{page.github}}issues/11298) Dienstintervalle "verschwunden"
+2024.15.90.23 **12.06.2024**
+> fix [#10239](../issues/10239) Basis -> CPP
 
-2025.9.90.15 **11.03.2025**
-> fix [#11235]({{page.github}}issues/11235) Zeitgeist: AWH Stadt Salzburg (2)
+2024.15.90.22 **11.06.2024**
+> fix [#10228](../issues/10228) Dauer einer Reg/Ref/Rex DB -> in Datei schreiben.
 
-2025.9.90.14 **11.03.2025**  `merge` 2025.7.99.4
+2024.15.90.21 **11.06.2024**
+> fix [#10229](../issues/10229) Ref/Reg + Exports laufen nicht durch
 
-2025.9.90.13 **11.03.2025**
-> fix [#11282]({{page.github}}issues/11282) SHV Kirchdorf Zeitgeist: Besetzung wird nicht verplant, Mitarbeiter ebenso nicht
+2024.15.90.20 **10.06.2024**
+> fix first part [#10229](../issues/10229) Ref/Reg + Exports laufen nicht durch
 
-2025.9.90.12 **11.03.2025**
+2024.15.90.19 **07.06.2024**  `merge` 2024.13.99.3
+
+2024.15.90.18 **07.06.2024**
+> fix [#10227](../issues/10227) WinQML BHS Ried - Parameter (Anspruchsart) in Konto-Report hinzufügen führt zum Absturz
+
+2024.15.90.17 **07.06.2024**  `merge` 2024.13.99.2
+
+2024.15.90.16 **06.06.2024**
+> fix [#10224](../issues/10224) Zeitgeist 1-Knopf: Wählen Sie das zu verplanende Personal aus
+
+2024.15.90.15 **06.06.2024**
+> fix [#9897](../issues/9897) DownloadFile muss Coroutine sein
+
+2024.15.90.14 **05.06.2024**
+> fix [#10209](../issues/10209) Zeitgeist Premiqa WEFrei,:Was bedeutet "x = 1,5" #10209
+>> neue Berechung WED i.F. = Wochenenddienste in Folge
+
+2024.15.90.13 **05.06.2024**
+> fix [#10208](../issues/10208) Zeitgeist 1 Knopf Texte
+
+2024.15.90.12 **05.06.2024**
+> neu [#10215](../issues/10215) "Dienste mit zu kurzer Vergangenheit" ausnehmen -> UI nötig
+>> Verfügbar bei "Zeitgeist 1-Knopf" und auch bei "Wissensbasis erzeugen" 
+
+2024.15.90.11 **05.06.2024**
+> neu [#9669](../issues/9669) Dialog Zeitkontoumbuchung verstecken
+
+2024.15.90.10 **06.06.2024**
+> Debugcode für einmaligen Absturz paralleles einlesen hinzugefügt.
+
+2024.15.90.9 **05.06.2024**
+> neu [#9506](../issues/9506) "Heute" bei den Tageszeit Eingaben und Anzeigen weg
+
+2024.15.90.8 **05.06.2024**
+> neu [#10083](../issues/10083) Basic Procedures CPP
+
+2024.15.90.7 **05.06.2024**
+> neu [#10168](../issues/10168) Zeitstempel Export für einzelnes Personal / Plan / Systemeinstellungen
+
+2024.15.90.6 **05.06.2024**
+> fix [#10211](../issues/10211) Zeitgeist 1 Knopf, Besetzungsreport OHNE Qualifikationen
+
+2024.15.90.5 **05.06.2024**
+> fix [#10214](../issues/10214) Zeitgeist 1-Knopfmacht beim 1. Mal auch Besetzungsreport
+
+2024.15.90.4 **05.06.2024**  `merge` 2024.13.99.1
+
+2024.15.90.3 **04.06.2024**
+> neu [#10210](../issues/10210) Zeitgeist Bewertung für mehr als 7 Dienste in Folge
+
+2024.15.90.2 **04.06.2024**
+> neu [#10200](../issues/10200) Standalone QML kann Exports importieren + <code>Bfx.Alex.Instal</code> setzt QML als Standard zum öffnen von Exports
+> fix [#10202](../issues/10202) QML UI, Aktive Benutzer -> Berechtigung für Benutzer abmelden wurde nicht geprüft + Server logged SessionID welche beenden von Session angefordert hat
+
+2024.15.90.1 **04.06.2024**
+> [#10153](../issues/10153) Fehler bei "anonymisieren von Planungscodes" -> Prüfung auf Rechte ist nun Datumsabhängig
+
+2024.15.90.0 **04.06.2024**
+> Init
+
+### [2024.14](../milestone/107) Beginn TCX -> CPP, Zeitgeist "1 Knopf" Bedienung
+
+2024.14.0.1 **19.07.2024** - **Nur App Release**
+> [#10380](../issues/10380) Android App Target API 33 -> 34
+>> ALEX App 1.0.164
+>> Cockpit App 0.0.204
+
+2024.14.0.0 **01.07.2024**
+> Release
+
+2024.13.99.16 **01.07.2024**
 > fix WASM build
 
-2025.9.90.11 **10.03.2025**
-> neu [#11283]({{page.github}}issues/11283) Ausdruck Stundennachweis(e) Dateinamen für PDF angepasst
+2024.13.99.15 **01.07.2024**
+> fix [#10318](../issues/10318) Import Anspruch funktioniert nicht mehr
 
-2025.9.90.10 **10.03.2025**
-> fix [#10888]({{page.github}}issues/10888) ZeitgeistPlan Sortieren ermöglichen
-> fix [#10889]({{page.github}}issues/10889) ZeitgeistPlanPeriod ist von PlanPeriod abgeleitet -> auf PlanPeriodBase ändern
+2024.13.99.14 **01.07.2024**
+> fix [#10317](../issues/10317) Performance Regression Zeichnen
 
-2025.9.90.9 **10.03.2025**  `merge` 2025.7.99.3
+2024.13.99.13 **25.06.2024**
+> vorgezogen [#10261](../issues/10261) QML Web, Genehmigungsverfahren öffnen wurde nie fertig
+>> auch fix für [#10260](../issues/10260) QML Web, Out of memory
 
-2025.9.90.8 **06.03.2025**
-> fix [#11262]({{page.github}}issues/11262) Zeitgeist PremiQaMed: Plan Calendula
+2024.13.99.12 **24.06.2024**  `merge` 2024.12.0.5
 
-2025.9.90.7 **09.03.2025**
-> Erweiterung von [#9421]({{page.github}}issues/9421) **Transparenz-Tool für Urlaubs(Anspruchs-)berechnung** so, dass auch [#11205]({{page.github}}issues/11205) _NRZ, Rundung bei Urlaubszubuchung falsch? _ dargestellt wird.
+2024.13.99.11 **20.06.2024**
+> fix [#10275](../issues/10275) Hanusch: nach Versionsupdate (2024.13.99.7) ANW Konten weg
+> [#10269](../issues/10269) aus master rückgängig gemacht
 
-2025.9.90.6 **06.03.2025**
-> fix [#11281]({{page.github}}issues/11281) Fehler beim lesen der der Header in <code>HttpClient</code> behoben
+2024.13.99.10 **19.06.2024**
+> fix UTF8 [#10275](../issues/10275) Hanusch: nach Versionsupdate (2024.13.99.7) ANW Konten weg
 
-2025.9.90.5 **05.03.2025**  `merge` 2025.7.99.2
+2024.13.99.9 **19.06.2024**
+> fix [#10275](../issues/10275) Hanusch: nach Versionsupdate (2024.13.99.7) ANW Konten weg
 
-2025.9.90.4 **05.03.2025**  `merge` 2025.7.99.1
+2024.13.99.8 **19.06.2024**  `merge` 2024.12.0.4
 
-2025.9.90.3 **05.03.2025**
-> fix [#11273]({{page.github}}issues/11273) Generieren von TcxProcMap in development herausnehmen
+2024.13.99.7 **18.06.2024**
+> fix [#10265](../issues/10265) QML - Ried BHS Absturz beim Genehmigen
 
-2025.9.90.2 **04.03.2025**
-> fix [#11256]({{page.github}}issues/11256) Generierte Dienste aus Standard Dienstsuche entfernt, diese sind in einer neuen Suche <code>Generierte Dienste</code> zu finden (für ÖAMTC Wien/ >70k generierte Dienste)
+2024.13.99.6 **14.06.2024**  `merge` 2024.12.0.3
 
-2025.9.90.1 **03.03.2025**
-> fix [#11076]({{page.github}}issues/11076) Jahressaldo von Schemenkonten wird nicht mehr korrekt berechnet
+2024.13.99.5 **13.06.2024**
+> fix [#10243](../issues/10243) SALK - Planungscode soll im SAP-BI export enthalten sein, jedoch nicht im ABW-Export
 
-2025.9.90.0 **03.03.2025**
-> Init
+2024.13.99.4 **12.06.2024**  `merge` 2024.12.0.2
 
-### [2025.08]({{page.github}}milestone/116) Berechnungsnachverfolgung: "Steuernde Parameter" + "Rechengang anzeigen" (neu)
+2024.13.99.3 **07.06.2024**
+> fix Test AccountType Labels
 
-2025.8.0.1 **02.04.2025**
-> fix [#11382]({{page.github}}issues/11382) <code>Jetzt einfrieren auf</code> war außerhalb von QA vorhanden
+2024.13.99.2 **07.06.2024**
+> fix [#10226](../issues/10226) RefDbs scheitern
+> revert fix [#9940](../issues/9940) delete Bfx.Alex.Computation.NOE.Doc.Model ?
 
-2025.8.0.0 **31.03.2025**
-> Release
+2024.13.99.1 **05.06.2024**  `merge` 2024.12.0.1
 
-2025.7.99.12 **31.03.2025**
-> fix [#11296]({{page.github}}issues/11296) QML UI, Anpassung an Lifetime <code>AlexApp::OnAppExecuted Connection</code>
-
-2025.7.99.11 **27.03.2025**
-> fix [#11126]({{page.github}}issues/11126) Deadlock in Server Updater => aws-sdk-cpp aktualisiert auf 1.11.534
-
-2025.7.99.10 **27.03.2025**
-> fix [#11350]({{page.github}}issues/11350) ClassicImport in QML verfügbar machen
-> fix [#11338]({{page.github}}issues/11338) BKH St. Johann - Import Classic via Personalsuche erzeugt Fehler
-
-2025.7.99.9 **24.03.2025**
-> Cockpit App v0.0.226
->> neu [#11346]({{page.github}}issues/11346) Labcon Instanz aufgenommen
-
-2025.7.99.8 **24.03.2025**  `merge` 2025.6.0.8
-
-2025.7.99.7 **21.03.2025**  `merge` 2025.6.0.7
-
-2025.7.99.6 **20.03.2025**  `merge` 2025.6.0.6
-
-2025.7.99.5 **17.03.2025**  `merge` 2025.6.0.5
-
-2025.7.99.4 **11.03.2025**  `merge` 2025.6.0.4
-
-2025.7.99.3 **10.03.2025**  `merge` 2025.6.0.3
-> fix [#11289]({{page.github}}issues/11289) QML UI, möglicher Absturz beim parallelen durchrechnen (<code>Call::Value</code>)
-
-2025.7.99.2 **05.03.2025**  `merge` 2025.6.0.2
-
-2025.7.99.1 **05.03.2025**  `merge` 2025.6.0.1
-
-2025.7.99.0 **03.03.2025**
+2024.13.99.0 **04.06.2024**
 > Stabilisieren
 
-2025.7.90.67 **03.03.2025**
-> fix [#11254]({{page.github}}issues/11254) WPK: Dienstplan-Ausdruck "X" fehlt an einem Tag
+2024.13.90.83 **04.06.2024**
+> fix zu [#9382](../issues/9382#issuecomment-2146940368) Zeitgeist "1 Knopf" Bedienung
 
-2025.7.90.66 **28.02.2025**
-> QML UI, TreeView => Strg + C kopieren von markierten Zeilen hat nur mit gruppierter Ansicht funktioniert
->> (sollte sonst noch was nicht passen damit in Zukunft löschen oder ersetzen durch <code>Text kopieren</code>)
+2024.13.90.82 **04.06.2024**
+> [#10203](../issues/10203) WebUI - WZM Fenster Absturz
 
-2025.7.90.65 **28.02.2025**
-> QML Web, emmalloc -> mimalloc
+2024.13.90.81 **03.06.2024**  `merge` 2024.11.99.16
 
-2025.7.90.64 **28.02.2025**
-> fix [#11260]({{page.github}}issues/11260) Object Import - Eigenschaften-Import Pfad -> keine Warnung wenn Pfad leer
+2024.13.90.80 **03.06.2024**
+> [#9382](../issues/9382) Zeitgeist "1 Knopf" Bedienung
 
-2025.7.90.63 **27.02.2025**
-> fix [#11190]({{page.github}}issues/11190) QML UI, Selektion mit Tastatur funktionierte nicht wie gewünscht
->> + Sonderlösung in ObjektEditor entfernt für Gruppenauswahl damit immer zumindest eine Gruppe selektiert bleibt (konnte keinen Fehlerfall provozieren der es benötigt hätte)
+2024.13.90.79 **03.06.2024**
+> fix zu [#9323](../issues/9323#issuecomment-2136656942) "Externe Anspruchsverwaltung" als ModelPlugin
 
-2025.7.90.62 **27.02.2025**
-> fix Fehler aus Code Analyse
+2024.13.90.78 **03.06.2024**  `merge` 2024.11.99.15
 
-2025.7.90.61 **27.02.2025**
-> fix [#11240]({{page.github}}issues/11240) QML UI, Fadenkreuz Dienstplan/Jahresplan wird auch von anliegenden Ansichten aus aktualisiert
-> fix [#11255]({{page.github}}issues/11255) QML UI, Fadenkreuz mir schwarzer Außenlinie
+2024.13.90.77 **01.06.2024**
+> Zwischenschritt für [#9383](../issues/9383#issuecomment-2143472459) Zeitgeist UI für "1 Knopf" neu strukturieren
+>> Diensthäufigkeiten jetzt flüchtig
 
-2025.7.90.60 **27.02.2025**
-> intern: Erzeugung von TCX-Procedure-Dateien bei RegDB Lauf verhindern (wird durch CI branch gemacht)
+2024.13.90.76 **01.06.2024**
+> Zwischenschritt für [#9383](../issues/9383#issuecomment-2143347477) Zeitgeist UI für "1 Knopf" neu strukturieren
+>> Dienstmuster/Dienstfolgen jetzt flüchtig
 
-2025.7.90.59 **26.02.2025**
-> fix [#11253]({{page.github}}issues/11253) <code>MobileApps.zip</code> -> Qt Abhängigkeiten für <code>Bfx.Alex.Model.Mobile.Qt</code> wurden nicht berücksichtigt
+2024.13.90.75 **31.05.2024**
+> intern: Code reorganisieren
 
-2025.7.90.58 **26.02.2025**
-> fix iOS build
+2024.13.90.74 **30.05.2024**
+> Verbesserung der Bewertung aus [#9833](../issues/9833#issuecomment-2140125249) Linz, BHS - Zeitgeist - Verplant zu viele einzelne Dienste
+>> Es wird jetzt auf die Häufigkeit und Gültigkeit von 2 aufeinander folgenden Diensten geprüft
+>> Wie oft ein Dienst im im Monat gemacht wird
+>> Wie oft ein Dienst hintereinander gemacht wird 
 
-2025.7.90.57 **26.02.2025**
-> fix [#11227]({{page.github}}issues/11227) WASM Build X_VERSION( 2025, 790, 48, Issue() ) kaputt
+2024.13.90.73 **29.05.2024**
+> neu [#9116](../issues/9116#issuecomment-2137400924) init <code>Bfx.Alex.Computation.Austria.Assista.Model</code>
 
-2025.7.90.56 **26.02.2025**
-> Cockpit App v0.0.224
->> fix [#11249]({{page.github}}issues/11249) iOS, Absturz beim öffnen vom Dienstplan PDF wenn diese nicht erfolgreich geladen werden konnte (z.B.: Kein Druckbenutzer hinterlegt)
+2024.13.90.72 **29.05.2024**
+> fix [#9926](../issues/9926) Objektkopie: Label aus Kopiervorlage übernehmen
 
-2025.7.90.55 **26.02.2025**  `merge` 2025.5.99.15
+2024.13.90.71 **29.05.2024**
+> fix [#431](../issues/431) Code verbessert
 
-2025.7.90.54 **25.02.2025**
-> fix [#11236]({{page.github}}issues/11236) KUK: Planungscode Differenzexport müllt Protokoll voll?
+2024.13.90.70 **29.05.2024**
+> fix [#431](../issues/431) passende Suche für Objekt bei "Objekt vergleichen" hinzugefügt
 
-2025.7.90.53 **25.02.2025**
-> fix [#11222]({{page.github}}issues/11222) Rohrbach Zeitgeist: Fehlermeldung beim Ausführen von ZG
+2024.13.90.69 **28.05.2024**
+> fix [#10176](../issues/10176) QML UI, K/G Dialog Von/Bis -> blinkender Cursor im leeren Eingabefeld war nicht sichtbar
 
-2025.7.90.52 **25.02.2025**
-> intern: Erzeugung von TCX-Procedure-Dateien bei RegDB Lauf
+2024.13.90.68 **28.05.2024**
+> fixes zu [#9833](../issues/9833#issuecomment-2135236915) Linz, BHS - Zeitgeist - Verplant zuviele einzelne Dienste
+>> Aspekt "Dienste i.F." jetzt korrekt
+>> neuer Aspekt "H-Muster =" für Häufigkeit der Dienstmuster 
 
-2025.7.90.51 **25.02.2025**
-> fix [#11214]({{page.github}}issues/11214) WinUI Absturz beim Berechnungsdialog schließen
+2024.13.90.67 **28.05.2024**
+> fix [#7705](../issues/7705) Genehmigter Krankenstand lässt sich nicht mehr stornieren-> Bei Zeitüberschneidung wird leerer Dienst gelöscht.
 
-2025.7.90.50 **24.02.2025**
-> fix [#11230]({{page.github}}issues/11230) LoadPropertyValue Spam bei Kunden mit SchemaCollection angelegt vor 18.02 2021
+2024.13.90.66 **28.05.2024**
+> fix Auto Tests
 
-2025.7.90.49 **24.02.2025**
-> fix zu [#11185]({{page.github}}issues/11185) QML Web, Lösung für Reverse Proxy mit Pfad für Instanzwahl (z.B.: <code>https://mein.alex.at/Alex123</code>)
-> neu [#11186]({{page.github}}issues/11186) QML Web, Erzwingen von Kommunikation über Deploy Port via Config <code>"alexWebUI" : { "behindReverseProxy" : "true" }</code>
+2024.13.90.65 **28.05.2024**
+> neu [#10185](../issues/10185) <code>Heute kein Bedarf</code> funktioniert auch mit mehrfach Selektion
+> fix [#10189](../issues/10189) QML UI, Besetzungsreport Drag and Drop konnte zu Absturz führen
 
-2025.7.90.48 **23.02.2025**
-> neu "Steuernde Parameter" + "Rechengang anzeigen"
->> **fixt:**
->> [#9421]({{page.github}}issues/9421) Transparenz-Tool für Urlaubs(Anspruchs-)berechnung
->> [#11083]({{page.github}}issues/11083) Kein catch über Save macht regression
->> [#10602]({{page.github}}issues/10602) "Zu weit" in die Vergangenheit zurückrechnen automatisch unterbinden
->> [#11163]({{page.github}}issues/11163) Timeline durch ValueTimeline ersetzen
->> [#11164]({{page.github}}issues/11164) VTimeline durch ValueTimeline ersetzen
+2024.13.90.64 **28.05.2024**
+> intern: Code reorganisieren
 
-2025.7.90.47 **21.02.2025**
-> revert [#11222]({{page.github}}issues/11222) Rohrbach Zeitgeist: Fehlermeldung beim Ausführen von ZG
+2024.13.90.63 **28.05.2024**  `merge` 2024.11.99.14
 
-2025.7.90.46 **21.02.2025**
-> fix [#11222]({{page.github}}issues/11222) Rohrbach Zeitgeist: Fehlermeldung beim Ausführen von ZG
+2024.13.90.62 **28.05.2024**
+> fix Linux build
 
-2025.7.90.45 **21.02.2025**
-> fix [#11224]({{page.github}}issues/11224) Zeitgeist: "Bewertung für Mitarbeiter Details Monats-Gewichtung" sortieren und fixen
+2024.13.90.61 **27.05.2024**
+> fix aus Webserver Dumps
 
-2025.7.90.44 **20.02.2025**
-> fix [#11185]({{page.github}}issues/11185) QML Web, Lösung für Reverse Proxy mit Pfad für Instanzwahl (z.B.: <code>https://mein.alex.at/Alex123</code>)
+2024.13.90.60 **27.05.2024**
+> fix WASM build: missing include
 
-2025.7.90.43 **20.02.2025**
-> fix [#11220]({{page.github}}issues/11220) <code>X_ASSERT( false )</code> "behoben"
+2024.13.90.59 **27.05.2024**
+> fix WASM build
 
-2025.7.90.42 **20.02.2025**
-> fix [#10640]({{page.github}}issues/10640) Fortuna: 2 Nachtdienste in Folge -> Neuer Aspekt "ND i. F."
+2024.13.90.58 **27.05.2024**
+> fix [#10184](../issues/10184) Dienstplan öffnen parallelisiert, Absturz behoben
 
-2025.7.90.41 **19.02.2025**  `merge` 2025.5.99.13
+2024.13.90.57 **27.05.2024**
+> fix zu [#9383](../issues/9383#issuecomment-2133517842) Zeitgeist UI für "1 Knopf" neu strukturieren (Zwischenschritt)
+> fix zu [#8652](../issues/8652#issuecomment-2133639516) Zeitgeist unterbesetzte vertikale Besetzung erzeugen, wenn nicht anders möglich 
+>> (Bessere(?) Auswertung der Dienste je/Wochentag)
 
-2025.7.90.40 **19.02.2025**
-> Cockpit App v0.0.222
->> fix [#11211]({{page.github}}issues/11211) iOS, Crash beim ersten öffnen behoben
->> fix [#11212]({{page.github}}issues/11212) firebase/google-service Dateien aktualisiert
+2024.13.90.56 **27.05.2024**
+> fix zu [#9799](../issues/9799#issuecomment-2133377675) GE Wien / Hanusch Kundenmodul
+> fix [#9323](../issues/9323) "Externe Anspruchsverwaltung" als ModelPlugin
 
-2025.7.90.39 **18.02.2025**
-> fix [#11189]({{page.github}}issues/11189) Zeitgeist: Bewertung Dienste in Folge >5
-> fix Zeitgeist Detailansicht Total
+2024.13.90.55 **27.05.2024**
+> intern: Code reorganisieren
 
-2025.7.90.38 **18.02.2025**  `merge` 2025.5.99.12
+2024.13.90.54 **24.05.2024**  `merge` 2024.11.99.13
 
-2025.7.90.37 **17.02.2025**
-> fix [#11036]({{page.github}}issues/11036#issuecomment-2662815702) Neuer Dienst im Monat (halb)automatisch mit Zeitgeist Besetzungsreport verbinden
+2024.13.90.53 **27.05.2024**
+> fix [#10180](../issues/10180) Ansicht bearbeiten /suchen fehlerhaft
 
-2025.7.90.36 **17.02.2025**
-> fix [#11036]({{page.github}}issues/11036#issuecomment-2662815702) Neuer Dienst im Monat (halb)automatisch mit Zeitgeist Besetzungsreport verbinden
+2024.13.90.52 **27.05.2024**
+> fix [#7123](../issues/7123) Planungscode soll auch beim WZM "Muster übernehmen" übernommen werden
 
-2025.7.90.35 **17.02.2025**
-> wasm 3rdParty mit Qt 6.7.3 umbenannt auf v2 (vertrug sich nicht mit master/stabilize 6.7.0)
+2024.13.90.51 **24.05.2024**
+> fix [#10181](../issues/10181) QML UI, Mittlere Maustaste auf leere Referenz führte zu Absturz (z.B.: keine Berufsgruppe auf Personal)
 
-2025.7.90.34 **17.02.2025**  `merge` 2025.5.99.10
+2024.13.90.50 **24.05.2024**
+> fix [#10178](../issues/10178) QML UI, Uhrzeit Editor nochmal überarbeitet (WinUI Klassik Edition)
 
-2025.7.90.33 **14.02.2025**
-> Cockpit App v0.0.220
->> fix [#11206]({{page.github}}issues/11206) OAuth Weiterleitung nach Anmeldung bei IDP scheiterte auf Android (unencrypted request http://localhost)
+2024.13.90.49 **24.05.2024**
+> fix [#10182](../issues/10182) #RegDB_at.sr.bfx_20180528
 
-2025.7.90.32 **14.02.2025**
-> fix [#11184]({{page.github}}issues/11184) Cockpit App, Planungscodes ignorieren welche gelöscht wurden oder nicht sichtbar sind für Stempeluhren
+2024.13.90.48 **24.05.2024**
+> fix für Verbesserungen Zeitgeist:
+>> [#9833](../issues/9833#issuecomment-2128826576) Linz, BHS - Zeitgeist - Verplant zuviele einzelne Dienste
+>> [#9373](../issues/9373#issuecomment-2128898746) Premiqua: Zeitgeist plant nicht lt. Vergangenheit 
 
-2025.7.90.31 **14.02.2025**
-> fix [#11194]({{page.github}}issues/11194) Update von Qt 6.7.0 -> 6.7.3 (Behebung Abstürze QML UI)
+2024.13.90.47 **24.05.2024**  `merge` 2024.11.99.12
 
-2025.7.90.30 **13.02.2025**
-> fix [#11036]({{page.github}}issues/11036) Neuer Dienst im Monat (halb)automatisch mit Zeitgeist Besetzungsreport verbinden
+2024.13.90.46 **24.05.2024**
+> fix [#9238](../issues/9238) QML UI, TreeView mit deaktivierter Mehrfachauswahl verhindert die Mehrfachauswahl auch für die Keyboardnavigation
 
-2025.7.90.29 **13.02.2025**  `merge` 2025.5.99.9
-> fix zu [#11162]({{page.github}}issues/11162) QML UI, <code>Muster über Dialog einfügen</code> -> einfügen -> erste zelle wurde nicht gesetzt
+2024.13.90.45 **24.05.2024**
+> fix aus Webserver Dumps
 
-2025.7.90.28 **12.02.2025**
-> fix [#11036]({{page.github}}issues/11036) Neuer Dienst im Monat (halb)automatisch mit Zeitgeist Besetzungsreport verbinden
+2024.13.90.44 **24.05.2024**
+> fix [#10102](../issues/10102) KUK: Eintrag Aufgabe + Planungscode führt zu falschem Ergebnis
 
-2025.7.90.27 **12.02.2025**
-> fix WASM build?
+2024.13.90.43 **23.05.2024**  `merge` 2024.11.99.11
 
-2025.7.90.26 **12.02.2025**
-> fix [#11104]({{page.github}}issues/11104) ObjectTypeCommand::Result + EditObjectEx
+2024.13.90.42 **23.05.2024**  `merge` 2024.11.99.10
 
-2025.7.90.25 **11.02.2025**
-> fix [#11187]({{page.github}}issues/11187) RawEnum::value nicht initialisiert
+2024.13.90.41 **23.05.2024**  `merge` 2024.11.99.9
 
-2025.7.90.24 **10.02.2025**
-> fix [#11162]({{page.github}}issues/11162) QML UI, <code>Muster über Dialog einfügen</code> kopieren von Tabellen über Zwischenablage aus Excel umgesetzt
+2024.13.90.40 **23.05.2024**
+> fix [#9796](../issues/9796#issuecomment-2124335920) Pflichttext_Planungscode -> CPP
+> fix [#9800](../issues/9800) BKH Lienz Kundenmodul -> CPP
+> fix [#10082](../issues/10082) TestRefExports fixen
 
-2025.7.90.23 **10.02.2025**
-> fix [#10739]({{page.github}}issues/10739) via donau: Report Export Kostenstellen
+2024.13.90.39 **22.05.2024**  `merge` 2024.11.99.8
 
-2025.7.90.22 **10.02.2025**  `merge` 2025.5.99.6
+2024.13.90.38 **22.05.2024**
+> neu zu [#431](../issues/431) Parametervergleich von Objekten für Stichtag -> Objektvergleich
 
-2025.7.90.21 **10.02.2025**
-> fix [#10861]({{page.github}}issues/10861) Tagesartenkalender verstecken nicht möglich
-> fix [#10823]({{page.github}}issues/10823) NRZ - Löschen umschalten für Staffelungen nicht möglich
+2024.13.90.37 **22.05.2024**
+> fix zu [#9971](../issues/9971) QML UI, Muster über Dialog eingeben -> Editor Fehler/Warnungen bei (Shift + )Tab behoben
 
-2025.7.90.20 **10.02.2025**
-> fix [#11031]({{page.github}}issues/11031) X_ACCOUNT_REFERENCE -> LazyRef< IAccountType >
-> fix [#11167]({{page.github}}issues/11167) <code>Zeitkonto halbiert...</code> im Navigator ausblenden (Ausnahme: <code>Bfx.Alex.Computation.Austria.MONDI.AMS.Model</code>)
+2024.13.90.36 **20.05.2024**
+> fix Autotests
 
-2025.7.90.19 **07.02.2025**
-> fix [#11097]({{page.github}}issues/11097) Zeitgeist SHV KI: Fehlermeldung - Dienst kann nicht eingetragen werden
+2024.13.90.35 **17.05.2024**
+> fix [#10160](../issues/10160) QML UI, Farbauswahl Popup konnte abgeschnitten werden
 
-2025.7.90.18 **07.02.2025**
-> fix [#11097]({{page.github}}issues/11097) Zeitgeist SHV KI: Fehlermeldung - Dienst kann nicht eingetragen werden
+2024.13.90.34 **17.05.2024**  `merge` 2024.11.99.7
 
-2025.7.90.17 **07.02.2025**  `merge` 2025.5.99.5
+2024.13.90.33 **17.05.2024**
+> fix zu [#9971](../issues/9971) QML UI, Subscripted Properties wurden falsch dargestellt
+> fix zu [#10032](../issues/10032) QML UI, Propertysuche -> Suche konnte nicht beendet werden
 
-2025.7.90.16 **06.02.2025**
-> fix [#11147]({{page.github}}issues/11147) Fehlende Typeinformationen in ProcedureRef hinterlegen
+2024.13.90.32 **17.05.2024**
+> fix Deploy Error
 
-2025.7.90.15 **06.02.2025**
-> fix [#11160]({{page.github}}issues/11160) Anonymisierte Planungscodes im K/G trotzdem sichtbar
+2024.13.90.31 **17.05.2024**
+> fix [#9971](../issues/9971) QML UI, Muster über Dialog eingeben -> Editor "verbessert"
+> fix [#10156](../issues/10156) QML UI, Horizontaler Scrollbalken war sichtbar bei ObjectEditDialog obwohl nicht notwendig
 
-2025.7.90.14 **06.02.2025**  `merge` 2025.5.99.4
-> fix [#11166]({{page.github}}issues/11166) valgrind Warnung behoben
-> fix [#11100]({{page.github}}issues/11100) Verwirrung über <code>Verfügbares Personal anzeigen</code> aufgelöst
->> <code>Verfügbares Personal anzeigen</code> -> <code>Verfügbares Personal zuweisen</code> 
->> Neuer Menüeintrag <code>Einsatzanfrage versenden</code>
+2024.13.90.30 **17.05.2024**
+> fix [#10145](../issues/10145) DynamicQuery kann gelöscht werden
+> fix [#9799](../issues/9799) GE Wien / Hanusch Kundenmodul
 
-2025.7.90.13 **06.02.2025**
-> fix [#11160]({{page.github}}issues/11160) Anonymisierte Planungscodes im K/G trotzdem sichtbar
+2024.13.90.29 **16.05.2024**
+> fix [#10068](../issues/10068) QML UI, Dienst -> Zeitbereiche -> Darstellung auf FullHD ohne scrollen ermöglicht
 
-2025.7.90.12 **05.02.2025**
-> fix [#11155]({{page.github}}issues/11155) Reg DBs schlagen an
+2024.13.90.28 **16.05.2024**
+> fix [#10038](../issues/10038) QML/Web UI, Ansichten bearbeiten hat sich nicht korrekt aktualisiert
 
-2025.7.90.11 **05.02.2025**
-> fix zu [#11054]({{page.github}}issues/11054) HDB Zeitgeist
+2024.13.90.27 **16.05.2024**
+> fix [#10032](../issues/10032) QML UI, Propertysuche sucht automatisch mit <code>*suchbegriff*</code> wenn <code>*</code> nicht eingegeben wurde
 
-2025.7.90.10 **05.02.2025**
-> fix zu [#11155]({{page.github}}issues/11155) Reg DBs schlagen an
+2024.13.90.26 **16.05.2024**
+> fix [#9994](../issues/9994) QML UI, Sonderfall behoben bei dem der Dienstplan leer blieb
 
-2025.7.90.9 **05.02.2025**
-> fix [#11153]({{page.github}}issues/11153) Cleanup pragma optimize
-> fix [#11154]({{page.github}}issues/11154) Fix Deploy error 
+2024.13.90.25 **15.05.2024**
+> fix [#10144](../issues/10144) RegDB Errors aus übernommenen Module
 
-2025.7.90.8 **05.02.2025**
-> fix [#11035]({{page.github}}issues/11035) Zeitgeist Besetzungsreport besser erzeugen: eine Woche Periodenlänge annehmen
+2024.13.90.24 **15.05.2024**
+> fix [#10033](../issues/10033) QML Win, Ungültige Konfiguration verhinderte öffnen von UI
 
-2025.7.90.7 **05.02.2025**  `merge` 2025.5.99.3
+2024.13.90.23 **15.05.2024**  `merge` 2024.11.99.6
 
-2025.7.90.6 **05.02.2025**
-> fix [#11144]({{page.github}}issues/11144) TypedProcedureRef für Signatur in C++
-> fix [#11145]({{page.github}}issues/11145) ProcedureImpl mit "Override"
+2024.13.90.22 **14.05.2024**
+> nochmal fix Auto tests
 
-2025.7.90.5 **04.02.2025**
-> fix [#11122]({{page.github}}issues/11122) QML UI, <code>AlexMessageBox</code> -> Darstellung für Optionen verbessert
+2024.13.90.21 **14.05.2024**
+> fix Auto tests
 
-2025.7.90.4 **04.02.2025**
-> fix [#11070]({{page.github}}issues/11070) Zeitgeist Aspekte Normalisieren
+2024.13.90.20 **14.05.2024**
+> fix [#9337](../issues/9337) SelfTest in Bfx.Run.ReferenceDBs erweitern
+> fix [#9796](../issues/9796) Pflichttext_Planungscode -> CPP
+> fix [#10126](../issues/10126) de.ms.comenius - Kundenmodul benötigt (text erzwingen)
+> fix [#10065](../issues/10065) Import Personal -> CPP
+> fix [#9786](../issues/9786) Geburtstagsliste -> CPP
 
-2025.7.90.3 **04.02.2025**
-> fix [#11135]({{page.github}}issues/11135) Zeitgeist Rohrbach: Absturz beim Ausführen
+2024.13.90.19 **13.05.2024**
+> fix [#10134](../issues/10134) Möglichen Absturz behoben
+> fix zu [#10001](../issues/10001) QML UI, "Hover"-Farbe war noch falsch an einigen Stellen
 
-2025.7.90.2 **04.02.2025**
-> fix [#11139]({{page.github}}issues/11139) SB-Benutzer mit eingeschränktem Dienstplan lesen -> Wochenausdruck via Kalender im Dienstplan => Freigeschalten für QML/Win Klassik
+2024.13.90.18 **13.05.2024**
+> neu [#10001](../issues/10001) QML UI, "Hover"-Farbe für Schaltflächen/Kontextmenü angepasst
 
-2025.7.90.1 **03.02.2025**  `merge` 2025.5.99.1
-> neu [#11079]({{page.github}}issues/11079) QML Win, Fenstertitel wie in WinUI Klassik 
+2024.13.90.17 **13.05.2024**
+> fix [#10133](../issues/10133) WebUI Classic: Absturz bei leerer inkludierter Berechtigung
 
-2025.7.90.0 **03.02.2025**
+2024.13.90.16 **10.05.2024**
+> fix [#9999](../issues/9999) Etwas Code aufgeräumt
+
+2024.13.90.15 **10.05.2024**
+> fix [#7418](../issues/7418) QML UI, Fadenkreuz für Dienstplan implementiert
+
+2024.13.90.14 **10.05.2024**
+> fix [#10110](../issues/10110) QML UI, Nach dem öffnen vom Jahresplan konnte die Legende nicht sichtbar sein (zu weit unten)
+
+2024.13.90.13 **09.05.2024**
+> fix TestAccountTypeLabels
+
+2024.13.90.12 **08.05.2024**
+> fix [#9859](../issues/9859) Wunschdienstplanung - Unrealistische Kombination 'Planungstage pro Gruppe' + 'Stichtag' führen zu wiederkehrenden Abstürzen
+> fix [#9940](../issues/9940) delete Bfx.Alex.Computation.NOE.Doc.Model ?
+
+2024.13.90.11 **07.05.2024**  `merge` 2024.11.99.4
+
+2024.13.90.10 **07.05.2024**  `merge` 2024.11.99.3
+
+2024.13.90.9 **07.05.2024**
+> fix [#10119](../issues/10119) RegDB Eberstalzell: no <OK> tag!
+
+2024.13.90.8 **07.05.2024**
+> fix [#10122](../issues/10122) KUK: Stammdatenschnittstelle - Sonderzeichen werden falsch eingetragen (2)
+
+2024.13.90.7 **07.05.2024**  `merge` 2024.11.99.2
+
+2024.13.90.6 **07.05.2024**  `merge` 2024.11.99.1
+
+2024.13.90.5 **06.05.2024**
+> fix [#10115](../issues/10115) QML UI, Kommt/Geht Fenster -> Bestehende Zeile konnte nicht mit Enter übernommen werden
+> fix [#10114](../issues/10114) QML UI, Legende/Werkzeug wurde nicht rückgesetzt bei Klick auf PlanHeader
+
+2024.13.90.4 **06.05.2024**
+> fix [#10113](../issues/10113) QML UI, Commands in Treeview waren nicht vertikal zentriert
+
+2024.13.90.3 **06.05.2024**
+> fix [#10107](../issues/10107) Umsortieren von Tageszeitmodellen fehlerhaft
+
+2024.13.90.2 **06.05.2024**
+> fix [#10112](../issues/10112) QML UI, Konto Report nicht automatisch ausführen wenn Parameter angepasst werden
+
+2024.13.90.1 **06.05.2024**
+> fix [#10104](../issues/10104) QML UI, Konto Report funktionierte nicht korrekt mit <code>Name in getrennten Zellen</code>
+
+2024.13.90.0 **06.05.2024**
 > Init
 
-### [2025.06]({{page.github}}milestone/115)
+### [2024.12](../milestone/106) QML UI ausfeilen, Besetzungsreport Performance
 
-2025.6.0.8 **24.03.2025**
-> intern [#11345]({{page.github}}issues/11345) at.ri.ghz: Absturz beim Öffnen Dienstplan März
+2024.12.0.5 **24.06.2024**
+> fix [#10285](../issues/10285) <code>/AlexPrintPlanPeriod?</code> möglichen Absturz behoben
 
-2025.6.0.7 **21.03.2025**
-> intern [#11341]({{page.github}}issues/11341) Contracts_Show kann nicht von Dead aktualisiert werden
+2024.12.0.4 **19.06.2024**
+> fix [#10269](../issues/10269) KUK: Webservice Ärzte Tagesstand bringt falsches XML-File
 
-2025.6.0.6 **20.03.2025**
-> fix [#11330]({{page.github}}issues/11330) Verhalten Selbstbedienungsbenutzer hat sich geändert
+2024.12.0.3 **14.06.2024**
+> fix [#10245](../issues/10245) Ref DB SelfTests laufen nicht durch
 
-2025.6.0.5 **17.03.2025**
-> [#11296]({{page.github}}issues/11296) QML Win, <code>RootObject/AlexRoot::Close()</code> trennt alle Signals, Versuch um zu sehen wie die Abstürze sich ändern
-> QML Win, <code>virtual ~ConnectedAppExecuted()</code> hinzugefügt, sollte aber eigentlich nicht notwendig sein
+2024.12.0.2 **12.06.2024**
+> fix [#10241](../issues/10241) Kostenstelle kopieren funktioniert nicht
+> fix [#10222](../issues/10222) DZU: Heutigen Bedarf erhöhen/vermindern funktioniert im QML nicht
 
-2025.6.0.4 **11.03.2025**
-> fix [#11296]({{page.github}}issues/11296) QML Win, versuch Absturz beim beenden vom Client zu beheben
+2024.12.0.1 **05.06.2024**
+> fix [#9843](../issues/9843) ÖAMTC, Wien - WZM kann nicht beendet/hinterlegt werden
 
-2025.6.0.3 **10.03.2025**
-> fix [#11285]({{page.github}}issues/11285) QML UI, möglicher Absturz beim parallelen durchrechnen (<code>GetPersistentObject</code>)
-
-2025.6.0.2 **05.03.2025**
-> fix [#11279]({{page.github}}issues/11279) QML UI, Versuch Absturz in uninitiaisierten PaintedCellGrid zu beheben
-
-2025.6.0.1 **05.03.2025**
-> fix [#11275]({{page.github}}issues/11275) QML UI, möglichen Absturz im Dienstplan beim öffnen vergangener Monate behoben
-
-2025.6.0.0 **03.03.2025**
+2024.12.0.0 **04.06.2024**
 > Release
 
-2025.5.99.15 **26.02.2025**
-> fix [#11241]({{page.github}}issues/11241) QML UI, Warnung <code>QQmlVMEMetaObject: Internal error - attempted to evaluate a function in an invalid context</code> behoben
-> fix [#11242]({{page.github}}issues/11242) Qt Apps, <code>QT_QML_DEBUG</code> entfernt
+2024.11.99.16 **03.06.2024**
+> fix [#10146](../issues/10146) ÖAMTC OÖ: Sonntagszulage an Oster/Pfingstsonntag falsch
 
-2025.5.99.14 **25.02.2025**
-> neu [#11229]({{page.github}}issues/11229) Anstelle von <code>X_ASSERT( !"ExtensionPropertyMapLocked" )</code> abstürzen damit wir einen Dump bekommen
+2024.11.99.15 **03.06.2024**
+> fix [#10196](../issues/10196) Premiafit: Genehmigung per Mail führt zu ALEX-Login
 
-2025.5.99.13 **19.02.2025**
-> fix [#11195]({{page.github}}issues/11195) Anspruchsart: "Berechnungsart" wieder in Gruppe "Berechnung"
+2024.11.99.14 **28.05.2024**  `merge` 2024.10.0.3
+> kein Deploy
 
-2025.5.99.12 **18.02.2025**
-> fix vorgezogen von 2025.7.90.35
+2024.11.99.13 **27.05.2024**
+> fix [#10164](../issues/10164) 7Up: Übertrag für Zeitguthaben 170% 175% 250% automatisch aktivieren
 
-2025.5.99.11 **18.02.2025**
-> fix vorgezogen von 2025.7.90.31 => [#11194]({{page.github}}issues/11194) Update von Qt 6.7.0 -> 6.7.3 (Behebung Abstürze QML UI)
+2024.11.99.12 **24.05.2024**
+> fix [#10174](../issues/10174) EmployeeChangedDates nicht protokollieren
 
-2025.5.99.10 **17.02.2025**
-> neu [#11209]({{page.github}}issues/11209) Zeitkontoaufteilung: neu "Grenzwert laut Konto"
+2024.11.99.11 **23.05.2024**
+> fix [#10152](../issues/10152) Änderungen von [#10078](../issues/10078) konnten zu zusätzlichen Sperren führen bei "Objekte neu laden"
+> fix zu [#10078](../issues/10078) Besetzungsreport wurde unter Umständen nicht korrekt aktualisiert nach "Objekte neu laden"
 
-2025.5.99.9 **12.02.2025**
-> fix [#11198]({{page.github}}issues/11198) Win/Web-Klassik: Integrierte Stempeluhr funktionierte nicht mehr korrekt
+2024.11.99.10 **23.05.2024**
+> fix [#10163](../issues/10163) Mondi: Werte von neu berechneten Urlaub verplant gehen verloren
 
-2025.5.99.8 **11.02.2025**
-> fix [#10739]({{page.github}}issues/10739) via donau: Report Export Kostenstellen
-> fix [#11160]({{page.github}}issues/11160) Anonymisierte Planungscodes im K/G trotzdem sichtbar
+2024.11.99.9 **23.05.2024**  `merge` 2024.10.0.2
 
-2025.5.99.7 **11.02.2025**
-> fix [#10739]({{page.github}}issues/10739) via donau: Report Export Kostenstellen
+2024.11.99.8 **22.05.2024**
+> neu [#10166](../issues/10166) Update Daemon, überschreiben der Version wird nicht begonnen so lange noch ALEX-Prozesse laufen
 
-2025.5.99.6 **10.02.2025**
-> fix [#11168]({{page.github}}issues/11168) QML UI, mögliche Abstürze behoben
-> fix [#11126]({{page.github}}issues/11126) Server Updater -> AWS S3 Daedlock workaround
+2024.11.99.7 **17.05.2024**
+> fix [#10155](../issues/10155) Öffnen von Plan führt mit stabilize/development zu "Unbehandelte Ausnahme"
 
-2025.5.99.5 **07.02.2025**
-> fix [#9793]({{page.github}}issues/9793) Hanusch Pflege: 'Feiertagsregelung Auszahlung: € Dienst' bei stundenweiser Abw
+2024.11.99.6 **15.05.2024**
+> fix [#10142](../issues/10142) QML UI, Objektedtior Stichtag Date Picker am unteren Rand des Fensters wurde abgeschnitten
 
-2025.5.99.4 **06.02.2025**
-> fix [#11161]({{page.github}}issues/11161) QML UI, DebugCode von [#10979]({{page.github}}issues/10979) hat fälschlicherweise ausgelöst
+2024.11.99.5 **15.05.2024**
+> fix [#10138](../issues/10138) QML UI, Jahresplan konnte leer sein nachdem darauf zurückgewechselt wurde
 
-2025.5.99.3 **05.02.2025**
-> fix [#11142]({{page.github}}issues/11142) QML UI, möglichen Absturz behoben beim beenden von ALEX wenn Suchen mit Commands im Resultat offen waren 
-(Genehmigungsverfahren/Krankenstandsdashboard)
-> fix [#11142]({{page.github}}issues/11142) QML UI, interaktion mit Commands im Resultat von Genehmigungsverfahren/Krankenstandsdashboard führte zu Absturz
+2024.11.99.4 **07.05.2024**
+> fix [#10125](../issues/10125) QML UI, Zeitbereiche auswählen auf Dienst mit aktiviertem Vereinfachtem UI führte zu Absturz
 
-2025.5.99.2 **04.02.2025**
-> fix [#11131]({{page.github}}issues/11131) KUK: Auto-Pausenabzug - kein Abzug zur Gänze?
+2024.11.99.3 **07.05.2024**  `merge` 2024.10.0.1
 
-2025.5.99.1 **03.02.2025**  `merge` 2025.4.0.2
+2024.11.99.2 **07.05.2024**
+> fix [#10120](../issues/10120) Performance Entitlement Model Test
 
-2025.5.99.0 **03.02.2025**
-> Stabilisieren
+2024.11.99.1 **07.05.2024**
+> fix [#10121](../issues/10121) EmployeeChangedDates -> Unprotected
 
-2025.5.90.57 **03.02.2025**
-> revert [#11094]({{page.github}}issues/11094) Zurückgewechselt auf emmalloc für merge -> Stabilize
-
-2025.5.90.56 **02.02.2025**
-> fix [#11129]({{page.github}}issues/11129) Bug in GetAbsenceFromToX with CheckPlanSymbolCodeExt
-
-2025.5.90.55 **31.01.2025**
-> fix [#11124]({{page.github}}issues/11124) <code>Tasks</code> Exception in Worker-Thread führte zu Programmterminierung
-
-2025.5.90.54 **31.01.2025**
-> fix [#11120]({{page.github}}issues/11120) <code>PlanGrid::GetCommands()</code> -> Nicht auf Wert von leerer Nullable zugreifen
-> fix [#11125]({{page.github}}issues/11125) QML UI, möglichen Absturz beim beenden behoben
-> fix [#11118]({{page.github}}issues/11118) <code>Architecture::Employees::OpenEmployeeYearX()</code> ist abgestürzt wenn kein Personal ausgewählt war
-
-2025.5.90.53 **31.01.2025**
-> fix MemoryLayout Test
-
-2025.5.90.52 **30.01.2025**
-> fix build
-
-2025.5.90.51 **30.01.2025**
-> fix build
-
-2025.5.90.50 **30.01.2025**
-> fix build
-
-2025.5.90.49 **30.01.2025**
-> intern: Bfx.Abstract.Model.TestCore, Bfx.Abstract.Model.Test umorganisiert
-
-2025.5.90.48 **29.01.2025**
-> fix [#11110]({{page.github}}issues/11110) QML UI, Qt assert behoben in Debug-Build <code>ObjectListModel::Clear()</code>
-
-2025.5.90.47 **29.01.2025**
-> fix [#11025]({{page.github}}issues/11025#issuecomment-2621664044) bugfix für "Parameterkonto"
-
-2025.5.90.46 **29.01.2025**
-> fix {{githubissue|11106|}} Periodendauer mehr als 4 Wochen notwendig bei Wochentag für Bedarf
-
-2025.5.90.45 **29.01.2025**
-> fix [#11086]({{page.github}}issues/11086#issuecomment-2618991201) MissionControl Absturz große Suche
-> fix [#11091]({{page.github}}issues/11091) Mission Control: Aufträge kaputt
-
-2025.5.90.44 **28.01.2025**  `merge` 2025.3.99.15
-
-2025.5.90.43 **28.01.2025**
-> fix [#10793]({{page.github}}issues/10793) via donau: Report Export Kostenstellen
-
-2025.5.90.42 **28.01.2025**  `merge` 2025.3.99.14
-
-2025.5.90.41 **28.01.2025**  `merge` 2025.3.99.13
-
-2025.5.90.40 **28.01.2025**
-> fix [#11043]({{page.github}}issues/11043) Zeitgeist: Anzeige von Bezeichnungen fehlen
-
-2025.5.90.39 **27.01.2025**
-> fix [#11105]({{page.github}}issues/11105) QML UI, Subscripted Properties wurden falsch dargestellt wenn SubscriptType versteckt war
-
-2025.5.90.38 **27.01.2025**
-> neu [#11025]({{page.github}}issues/11025) "Individueller Parameter" + "Parameterkonto"
-
-2025.5.90.37 **27.01.2025**  `merge` 2025.3.99.12
-
-2025.5.90.36 **24.01.2025**
-> fix [#11103]({{page.github}}issues/11103) QML UI, möglicher Absturz nach interaktion mit AlexMessageBox behoben (theoretisch, war nicht nachstellbar)
-> fix [#11102]({{page.github}}issues/11102) K/G Dialog, mögliche Fehler nach löschen von Zeile behoben (theoretisch, war nicht nachstellbar)
-
-2025.5.90.35 **23.01.2025**
-> fix [#11094]({{page.github}}issues/11094) QML Web, <code>mimalloc</code> ersetzt durch <code>emmalloc</code> für mehr Speicherzugriff (4-5 langsamer)
-
-2025.5.90.34 **23.01.2025**
-> fix [#11096]({{page.github}}issues/11096) QML Win, Absturz nach Anmeldung verhindern wenn Benutzer keinen Zugriff auf eingestellten Minidump Pfad hat (Freigabe)
-
-2025.5.90.33 **23.01.2025**  `merge` 2025.3.99.11
-
-2025.5.90.32 **23.01.2025**
-> [#11065]({{page.github}}issues/11065) Label von ChildBirthday eindeutig machen + IdealDisplayWidth von ChildName eventuell erhöhen
-
-2025.5.90.31 **23.01.2025**
-> [#11088]({{page.github}}issues/11088) Zeitgeist SHV LL: Absturz beim Ausführen von ZG
-
-2025.5.90.30 **22.01.2025**
-> [#11086]({{page.github}}issues/11086) QML UI, ObjectListModel::Clear/Remove delete -> deleteLater
-
-2025.5.90.29 **21.01.2025**
-> [#11053]({{page.github}}issues/11053) Mission Control: Auswertung nach Aufgaben inkl. Todo
-
-2025.5.90.28 **21.01.2025**
-> fix zu [#10231]({{page.github}}issues/10231) für Dienstplan Label wurde falsches Datum herangezogen
-
-2025.5.90.27 **20.01.2025**  `merge` 2025.3.99.8
-
-2025.5.90.26 **20.01.2025**
-> [#11053]({{page.github}}issues/11053) Mission Control: Auswertung nach Aufgaben inkl. Todo
-
-2025.5.90.25 **20.01.2025**
-> [#10231]({{page.github}}issues/10231) Dienstplan Label angepasst -> zB.: <code>01.2025, Steyr, Ist</code>
-
-2025.5.90.24 **20.01.2025**  `merge` 2025.3.99.7
-
-2025.5.90.23 **17.01.2025**
-> [#11059]({{page.github}}issues/11059) QML UI, KontoReport - Spaltenbreite der vertikalen überschriften orientieren sich immer an der Spaltenbreite der zentralen Überschriften
-
-2025.5.90.22 **17.01.2025**  `merge` 2025.3.99.6
-
-2025.5.90.21 **16.01.2025**
-> intern, fix ComputeAtSourceOnly für 2 _ÖAMTC(W) Tagesfehler ..._ Konten
-
-2025.5.90.20 **15.01.2025**  `merge` 2025.3.99.5
-
-2025.5.90.19 **15.01.2025**
-> [#11062]({{page.github}}issues/11062) QML UI, Ok-Button für PopupObjectEditor hat nicht funktioniert
-
-2025.5.90.18 **15.01.2025**
-> [#11050]({{page.github}}issues/11050) Budget Mitarbeiter am Jahresplan ausblenden
-
-2025.5.90.17 **15.01.2025**
-> [#11060]({{page.github}}issues/11060) Anspruchsart: neue Parametergruppe "Konsum"
-> [#10829]({{page.github}}issues/10829) via donau: Übergabezeit Pflegefreistellung
-
-2025.5.90.16 **15.01.2025**
-> [#11057]({{page.github}}issues/11057) TestWageTypeExport1.bfx_CONFIG --> Zugriff verweigert
-
-2025.5.90.15 **15.01.2025**
-> fix [#11045]({{page.github}}issues/11045) Zeitgeits Bad Hall: Verplanung Wochenenden in Folge unklar - fixed Test
-
-2025.5.90.14 **15.01.2025**
-> fix [#11056]({{page.github}}issues/11056) Mission Control Done erfassen nicht möglich - Schaltflächen fehlen
-
-2025.5.90.13 **15.01.2025**
-> fix [#10702]({{page.github}}issues/10702) Label-Korrektur für Konten <code>...Tage Samstag</code> auf <code>...Tage vor Mitternacht Samstag</code>
-
-2025.5.90.12 **14.01.2025**
-> fix [#10829]({{page.github}}issues/10829#issuecomment-2590287834) via donau: Übergabezeit Pflegefreistellung
-> fix [#11045]({{page.github}}issues/11045) Zeitgeits Bad Hall: Verplanung Wochenenden in Folge unklar
-
-2025.5.90.11 **14.01.2025**  `merge` 2025.3.99.4
-
-2025.5.90.10 **14.01.2025**  `merge` 2025.3.99.3
-
-2025.5.90.9 **14.01.2025**
-> fix [#11037]({{page.github}}issues/11037) ZG SHV KI: Absturz beim Ausführen von Zeitgeist
-
-2025.5.90.8 **14.01.2025**  `merge` 2025.3.99.2
-
-2025.5.90.7 **14.01.2025**
-> fix [#10829]({{page.github}}issues/10829) via donau: Übergabezeit Pflegefreistellung
-
-2025.5.90.6 **14.01.2025**
-> fix build error wasm
-
-2025.5.90.5 **13.01.2025**
-> workaround [#10890]({{page.github}}issues/10890) QML Web, Shift-Taste halten bei Ausdruck damit PDF des Ausdrucks als Download ausgeführt wird
-
-2025.5.90.4 **13.01.2025**
-> fix [#10630]({{page.github}}issues/10630) Zeitgeist - "Wissensbasis selektiv einschränken"
-
-2025.5.90.3 **13.01.2025**
-> neu [#10878]({{page.github}}issues/10878) QML UI, Integrierte Stempeluhr für Selbstbediener überarbeitet
-
-2025.5.90.2 **13.01.2025**
-> fix [#10630]({{page.github}}issues/10630) Zeitgeist - "Wissensbasis selektiv einschränken"
-
-2025.5.90.1 **13.01.2025**  `merge` 2025.3.99.1
-
-2025.5.90.0 **13.01.2025**
-> Init
-
-### [2025.04]({{page.github}}milestone/114) Stabilität HausALEX, Extras in Cockpit, Zeitgeist am Server laufen lassen
-
-2025.4.0.2 **03.02.2025**
-> fix zu [#11137]({{page.github}}issues/11137) Mondi Frantschach -> Absturz bei Konto-Report ausführen behoben
-
-2025.4.0.1 **03.02.2025**
-> fix [#11137]({{page.github}}issues/11137) Mondi Frantschach -> Absturz bei Konto-Report ausführen behoben
-
-2025.4.0.0 **03.02.2025**
-> Release
-
-2025.3.99.15 **28.01.2025**
-> fix [#11102]({{page.github}}issues/11102) vorgezogen von 2025.5.90.36
-
-2025.3.99.14 **28.01.2025**
-> fix [#11108]({{page.github}}issues/11108) SAP/BI-Export funktionierte nur in Win Klassik
-
-2025.3.99.13 **28.01.2025**
-> fix [#11107]({{page.github}}issues/11107) Web UI, <code>Antragsformular senden</code> hat nicht mehr funktioniert
-
-2025.3.99.12 **27.01.2025**
-> fix für [#11089]({{page.github}}issues/11089#issuecomment-2615305277) Linz, BHS - AOP WZM Probleme, Geänderter 2.ter Dienst geht durch Wochenzeitmodelländerung verloren
-
-2025.3.99.11 **23.01.2025**
-> fix für [#11089]({{page.github}}issues/11089) Linz, BHS - AOP WZM Probleme
-
-2025.3.99.10 **20.01.2025**
-> fix Typos für [#11075]({{page.github}}issues/11075#issuecomment-2603001747) Linz, BHS - Wochenzeitmodell für Aufgaben
-
-2025.3.99.9 **20.01.2025**
-> fix für [#11075]({{page.github}}issues/11075#issuecomment-11048) Linz, BHS - Wochenzeitmodell für Aufgaben
-
-
-2025.3.99.8 **20.01.2025**
-> neu [#10999]({{page.github}}issues/10999) Zeitfilter: Einschränkung nach Planungscodes
-> fix [#10815]({{page.github}}issues/10815)+[#11048]({{page.github}}issues/11048) Erhöhter Anspruch "Inaktivzeiten herausrechnen in Zeitbereich"
-
-2025.3.99.7 **20.01.2025**
-> [#11055]({{page.github}}issues/11055) <code>Minidump Pfad</code> kann vererbt werden + Benutzer mit Supervisor Recht dürfen Minidumps testen
-> [#11069]({{page.github}}issues/11069) ALEX App, kann ab dieser Server Version nicht mehr speichern (gilt für alle Clients älter als 2024.23.90.89)
-
-2025.3.99.6 **17.01.2025**
-> [#11071]({{page.github}}issues/11071) Konto-Report Spalten Anspruchszubuchung zeigen falsche Werte
-
-2025.3.99.5 **15.01.2025**
-> [#11055]({{page.github}}issues/11055) QML Win, Ordner für Minidumps kann per Benutzer via <code>Minidump Pfad</code> angepasst werden (Nützlich für TerminalServer, Temp kann jedes mal ALEX starten auf einem anderem Server sein)
->> Wenn beim Dump übermitteln via ALEX Client (Käfer) ein Fehler passiert gibt es eine Sicherung eins über dem Dump-Ordner, also in:
->> -> <code>%TEMP%</code> oder wenn eingestellt <code>Minidump Pfad</code>
->> -> Sicherungsname Beispiel: <code>BfxDumps_2025-01-15 15315120.zip</code>
-
-2025.3.99.4 **14.01.2025**
-> [#10936]({{page.github}}issues/10936#issuecomment-2590141227) "Versuch": Anpassung für Abstürze um <code>BasicRequest</code>
-
-2025.3.99.3 **14.01.2025**
-> fix [#11051]({{page.github}}issues/11051) Import Monatswerte ohne Transition
-
-2025.3.99.2 **14.01.2025**
-> try fix [#11044]({{page.github}}issues/11044) DZU: Absturz bei "verfügbares Personal"
-
-2025.3.99.1 **13.01.2025**  `merge` 2025.2.0.1
-
-2025.3.99.0 **13.01.2025**
-> Stabilisieren
-
-2025.3.90.78 **08.01.2025**  `merge` 2025.1.99.32
-
-2025.3.90.77 **07.01.2025**  `merge` 2025.1.99.31
-
-2025.3.90.76 **07.01.2025**  `merge` 2025.1.99.28
-
-2025.3.90.75 **03.01.2025**
-> fix [#10996]({{page.github}}issues/10996) Möglichen Deadlock beim ändern des Zeitmaßstabes im Dienstplan behoben
-
-2025.3.90.74 **02.01.2025**
-> fix [#11023]({{page.github}}issues/11023) QML: Absturz bei offenem Popupmenü + schließen von ALEX
-
-2025.3.90.73 **30.12.2024**
-> fix [#11019]({{page.github}}issues/11019) AccountTypeWithEvaluation wird im TCX nicht erkannt
-
-2025.3.90.72 **30.12.2024**
-> Cockpit App v0.0.218
-
-2025.3.90.71 **30.12.2024**
-> fix [#9421]({{page.github}}issues/9421) Dienstplansuche -> Status verändern über Kontextmenü hat Objekte in Suchergebnis nicht aktualisiert
-
-2025.3.90.70 **28.12.2024**
-> fix zu [#9421]({{page.github}}issues/9421#issuecomment-2564381190) Vorbereitung Transparenz-Tool für Urlaubs(Anspruchs-)berechnung
-
-2025.3.90.69 **28.12.2024**
-> intern [#9421]({{page.github}}issues/9421#issuecomment-2564359348) Vorbereitung Transparenz-Tool für Urlaubs(Anspruchs-)berechnung
-
-2025.3.90.68 **27.12.2024**
-> fix ZeitgeistTestAutoGenerateIndirect
-
-2025.3.90.67 **27.12.2024**
-> fix [#11016]({{page.github}}issues/11016) Absturz: at.ko.tankwagner Poolzuteilung mit Plan == nullptr
-
-2025.3.90.66 **26.12.2024**
-> neu [#10934]({{page.github}}issues/10934) Zeitgeist am Server laufen lassen #10934
-
-2025.3.90.65 **24.12.2024**
-> fix [#11012]({{page.github}}issues/11012) WASM Build kaputt
-
-2025.3.90.64 **23.12.2024**
-> neu [#10997]({{page.github}}issues/10997) QML UI, Shift + Entf löscht markierte Tage im Dienstplan/Jahresplan
-
-2025.3.90.63 **23.12.2024**  `merge` 2025.1.99.27
-
-2025.3.90.62 **23.12.2024**
-> fix [#10989]({{page.github}}issues/10989) Cockpit App funktionierte unter Windows nicht mehr
-
-2025.3.90.61 **23.12.2024**
-> fix/intern [#10883]({{page.github}}issues/10883) CustomCommands aus Calendar.cpp auflassen
-
-2025.3.90.60 **20.12.2024**  `merge` 2025.1.99.26
-
-2025.3.90.59 **19.12.2024**
-> fix/intern [#9554]({{page.github}}issues/9554) DayIntervalAssignedEvents, DayEvents als Ref< ColorMarker > behandeln
-
-2025.3.90.58 **19.12.2024**
-> fix [#10988]({{page.github}}issues/10988) Dumpordner für Userdumps einstellbar
-> fix [#11004]({{page.github}}issues/11004) Import Monatswert funktioniert nicht mit Datei mit Mac-Zeilenumbruch
-
-2025.3.90.57 **18.12.2024**
-> fix [#10925]({{page.github}}issues/10925) Zeitgeist: Dienst Alternativen zeigen keine Unterbesetzung
-
-2025.3.90.56 **18.12.2024**
-> fix [#11002]({{page.github}}issues/11002) Absturz durch Fehler im Warmup
-> fix [#10916]({{page.github}}issues/10916) ZG: SHV FR: ND werden nur auf einem Stockwerk verplant
-
-2025.3.90.55 **18.12.2024**
-> fix [#11001]({{page.github}}issues/11001) Employee Cockpit: Falsches Jahr in erster Kalenderwoche
-
-2025.3.90.54 **17.12.2024**
-> fix [#10909]({{page.github}}issues/10909) Zeitgeist: Wissensbasis auf Zeit "x" beschränkt
-> fix [#10991]({{page.github}}issues/10991) Zeitgeist vorbereiten: Wissensbasis eingeschränkt wegen Dienst, der nicht im Bedarf ist
-
-2025.3.90.53 **17.12.2024**
-> fix [#10959]({{page.github}}issues/10959) ZG SHV Freistadt: Absturz bei Ausführen Zeitgeist
-
-2025.3.90.52 **17.12.2024**
-> fix [#10970]({{page.github}}issues/10970) ZG: Horizontale Dienstgewichtung nach Änderung Berufsgruppe falsch
-
-2025.3.90.51 **17.12.2024**
-> fix [#10629]({{page.github}}issues/10629) Zeitgeist - "Verwende auch Wissensbasis von" via Kontextmenu
-> fix [#10987]({{page.github}}issues/10987) Wie Daham - Fehlerprotokoll 2024.24.0.1 selicm - fixed test again
-
-2025.3.90.50 **17.12.2024**
-> fix TestSubscriptionPayedToClientServer
-
-2025.3.90.49 **17.12.2024**
-> fix [#10992]({{page.github}}issues/10992) WASM: Instanz locken - Login weiterhin möglich
-
-2025.3.90.48 **16.12.2024**
-> fix [#10987]({{page.github}}issues/10987) Wie Daham - Fehlerprotokoll 2024.24.0.1 selicm - fixed test
-
-2025.3.90.47 **16.12.2024**
-> fix [#10978]({{page.github}}issues/10978) G SHV SE: Dienst für Personal nicht gültig - nicht nachvollziehbar
-
-2025.3.90.46 **16.12.2024**  `merge` 2025.1.99.25
-
-2025.3.90.45 **16.12.2024**
-> fix [#10987]({{page.github}}issues/10987) Wie Daham - Fehlerprotokoll 2024.24.0.1 selicm
-
-2025.3.90.44 **16.12.2024**
-> fix [#10985]({{page.github}}issues/10985) Zeitgeistplan - Absturz beim Einlesen
-
-2025.3.90.43 **13.12.2024**
-> fix [#10986]({{page.github}}issues/10986) QML UI, K/G Editor -> Tooltips fehlten für Text/Extra/Aufgaben-Buttons
-
-2025.3.90.42 **12.12.2024**
-> fix [#10979]({{page.github}}issues/10979) X_ASSERT bei falschem Zugriff auf ExtensionPropertyMap
-> fix [#10936]({{page.github}}issues/10936#issuecomment-2536374978) Absturz bei Besetzungsanforderung von anderem Plan ohne erweitete Plan Suche
-
-2025.3.90.41 **12.12.2024**  `merge` 2025.1.99.22
-
-2025.3.90.40 **12.12.2024**  `merge` 2025.1.99.21
-
-2025.3.90.39 **11.12.2024**
-> fix [#10961]({{page.github}}issues/10961) Qt 6.8.1 nicht lauffähig auf Windows Server 2016 -> Windows + WASM MT Downgrade auf 6.7.0
-
-2025.3.90.38 **11.12.2024**
-> fix Code Analysis warning
-
-2025.3.90.37 **10.12.2024**  `merge` 2025.1.99.20
-
-2025.3.90.36 **10.12.2024**
-> fix [#10963]({{page.github}}issues/10963) Qml UI, möglichen Gleichzeitigkeitsfehler verhindern
-
-2025.3.90.35 **10.12.2024**  `merge` 2025.1.99.19
-
-2025.3.90.34 **09.12.2024**
-> fix [#10949]({{page.github}}issues/10949) KUK WASM: Genehmigergruppenplan: Gruber Andreas, 00020532 - GG geht nicht auf
->> Nachtrag: Defaultwert von Response wieder 10MB
-
-2025.3.90.33 **10.12.2024**  `merge` 2025.1.99.18
-
-2025.3.90.32 **09.12.2024**  `merge` 2025.1.99.17
-
-2025.3.90.31 **09.12.2024**
-> fix [#10916]({{page.github}}issues/10916#issuecomment-2528123851) Zeitgeist: Horizontale Dienstgewichtung" auch für Zeitgeist Pläne
-
-2025.3.90.30 **09.12.2024**
-> fix [#10949]({{page.github}}issues/10949) KUK WASM: Genehmigergruppenplan: Gruber Andreas, 00020532 - GG geht nicht auf
-
-2025.3.90.29 **09.12.2024**
-> fix [#10943]({{page.github}}issues/10943) Selbstbediener mit Dienstplan lesen (eingeschränkt) konnte auf Dienstplanausdruck Summen von anderem Personal sehen
-
-2025.3.90.28 **09.12.2024**  `merge` 2025.1.99.16
-
-2025.3.90.27 **09.12.2024**  `merge` 2025.1.99.15
-
-2025.3.90.26 **09.12.2024**  `merge` 2025.1.99.13
-
-2025.3.90.25 **06.12.2024**
-> neu [#10034]({{page.github}}issues/10034#issuecomment-2463905749) QML UI, Farbauswahl Eingabe/Anzeige von Farbhexwert ermöglicht
-
-2025.3.90.24 **06.12.2024**
-> fix [#10912]({{page.github}}issues/10912) QML UI, Objekteditor -> Stichtageingabe über Tastatur wird nur automatisch übernommen für einigermaßen gültige Eingaben
-
-2025.3.90.23 **06.12.2024**  `merge` 2025.1.99.12
-
-2025.3.90.22 **05.12.2024**
-> Cockpit App v0.0.216
->> neu [#2844]({{page.github}}issues/2844) Eintragen von Sonderabrechnung am Tag ermöglicht
-
-2025.3.90.21 **05.12.2024**  `merge` 2025.1.99.10
-
-2025.3.90.20 **05.12.2024**
-> neu [#10271]({{page.github}}issues/10271) Qt 6.8.1 Update + 3rdParty Update WebAssembly/android/ios + ndk-r26b + xcode 16.1 + emsdk 3.56.0
-
-2025.3.90.19 **05.12.2024**  `merge` 2025.1.99.9
-
-2025.3.90.18 **04.12.2024**  `merge` 2025.1.99.8
-
-2025.3.90.17 **04.12.2024**  `merge` 2025.1.99.7
-
-2025.3.90.16 **04.12.2024**
-> fix zu [#10526]({{page.github}}issues/10526#issuecomment-2516610116) Wochenzeitmodell für Aufgaben erzeugen (und zuweisen)
-
-2025.3.90.15 **04.12.2024**  `merge` 2025.1.99.6
-
-2025.3.90.14 **04.12.2024**
-> neu [#10739]({{page.github}}issues/10739) via donau: Report Export Kostenstellen
-
-2025.3.90.13 **03.12.2024**  `merge` 2025.1.99.5
-
-2025.3.90.12 **03.12.2024**  `merge` 2025.1.99.4
-
-2025.3.90.11 **03.12.2024**  `merge` 2025.1.99.3
-
-2025.3.90.10 **03.12.2024**
-> fix [#10903]({{page.github}}issues/10903) HausALEX: Instanz öffnen auch im Win QMLClient möglich? 
-
-2025.3.90.9 **03.12.2024**
-> revert fix [#10903]({{page.github}}issues/10903) HausALEX: Instanz öffnen auch im Win QMLClient möglich? 
-
-2025.3.90.8 **03.12.2024**  `merge` 2025.1.99.2
-
-2025.3.90.7 **03.12.2024**
-> fix [#10812]({{page.github}}issues/10812) Hinterlegung Dienst-Alternativen nicht möglich mit zusätzlicher Einschränkung dass je 1 Dienst pro Plan sein muss
-
-2025.3.90.6 **03.12.2024**  `merge` 2025.1.99.1
-
-2025.3.90.5 **02.12.2024**
-> fix [#10915]({{page.github}}issues/10915) EmptyLogicalSource.cpp löschen 
-
-2025.3.90.4 **02.12.2024**
-> fix [#10914]({{page.github}}issues/10914) MissionRequestSpecificationMigration.cpp + static inUpgrade löschen 
-
-2025.3.90.3 **02.12.2024**
-> fix [#10903]({{page.github}}issues/10903) HausALEX: Instanz öffnen auch im Win QMLClient möglich? 
-
-2025.3.90.2 **02.12.2024**
-> fix [#10911]({{page.github}}issues/10911) Warmup: MissionClient wird nicht aufgewärmt 
-> fix [#10913]({{page.github}}issues/10913) Speichern von ungültigen LogicIDObject verhindern
-
-2025.3.90.1 **02.12.2024**
-> fix [#10885]({{page.github}}issues/10885) SHV RO: Zeitgeist verplant MA nicht
-
-2025.3.90.0 **02.12.2024**
-> Init
-
-### [2025.02]({{page.github}}milestone/112) neue 3rdParty, Mongo 5.0
-
-2025.2.0.1 **13.01.2025**
-> fix [#10740]({{page.github}}issues/10740) Nach Release von 2025.02: <code>db.adminCommand( { setFeatureCompatibilityVersion: "5.0" } )</code>
-
-2025.2.0.0 **13.01.2025**
-> Release
-
-2025.1.99.32 **08.01.2025**
-> fix zu [#11028]({{page.github}}issues/11028) ÖAMTC OÖ: Berechnung Schema "Abschleppdienst"
-
-2025.1.99.31 **07.01.2025**
-> neu [#10683]({{page.github}}issues/10683) Tagfilter (für Bad Radkersburg, 24./31.12.)
-
-2025.1.99.30 **07.01.2025**
-> fix [#11028]({{page.github}}issues/11028) ÖAMTC OÖ: Berechnung Schema "Abschleppdienst"
-> fix [#11029]({{page.github}}issues/11029) at.sl.bergherim: Absturz Muster übernehmen
-
-2025.1.99.29 **07.01.2025**
-> neu [#10815]({{page.github}}issues/10815) <code>Erhöhter Anspruch</code> "Inaktivzeiten herausrechnen in Zeitbereich"
-
-2025.1.99.28 **07.01.2025**
-> fix [#11026]({{page.github}}issues/11026) Absturz DZU: Zeichnen und Exception
-
-2025.1.99.27 **23.12.2024**
-> fix [#11008]({{page.github}}issues/11008) QML UI, Exception(Fehlermeldung) beim zeichnen führte zu Absturz
-
-2025.1.99.26 **20.12.2024**
-> fix [#11005]({{page.github}}issues/11005) ÖAMTC OÖ: Absturz GetSyncResult DebugBreak
->> Deploy: [#11005]({{page.github}}issues/11005#issuecomment-2556646110)
-
-2025.1.99.25 **16.12.2024**
-> fix [#10984]({{page.github}}issues/10984#issuecomment-2545600772) Hinweis bei div. Kunden nach Update
-
-2025.1.99.24 **16.12.2024**
-> fix [#10984]({{page.github}}issues/10984) Hinweis bei div. Kunden nach Update
->> Text geändert von "kontaktieren Sie Bit Factory" in "kontaktieren Sie Ihren IT-Systembetreuer"
-
-2025.1.99.23 **16.12.2024**
-> fix [#10984]({{page.github}}issues/10984) Hinweis bei div. Kunden nach Update
->> Möglichkeit zum Deaktivieren für Kunden-Supervisoren
-
-2025.1.99.22 **12.12.2024**
-> fix [#10976]({{page.github}}issues/10976) Mondi: Absturz einlesen: Mehrere Personen gleiches Rota
-
-2025.1.99.21 **12.12.2024**
-> neu [#10968]({{page.github}}issues/10968) Warnung für veralteten Client(Alle)/Server(nur Supervisoren) nach https://alexwiki.bitfactory.at/wiki/Mindestanforderungen_an_Hardware_und_Software umgesetzt, automatisch 1 Jahr vor Supportende
-> neu [#10971]({{page.github}}issues/10971) Alex Version/ Windows Server/Client Version Systeminformation von Kunden in Planexport E-Mail/Datei + Menüeintrag <code>Versionen anzeigen</code>
-
-2025.1.99.20 **10.12.2024**
-> fix [#10960]({{page.github}}issues/10960) QA: Fehlermeldung beim Initialisieren der Referenzwerte
-
-2025.1.99.19 **10.12.2024**
-> fix [#10949]({{page.github}}issues/10949) vorgezogen von 2025.3.90.30
-
-2025.1.99.18 **10.12.2024**
-> fix [#10943]({{page.github}}issues/10943) vorgezogen von 2025.3.90.29
-
-2025.1.99.17 **09.12.2024**
-> fix [#10910]({{page.github}}issues/10910) QML UI, Wochenansicht Zeilenhöhe wurde falsch berechnet für den größer skalierten Font
-
-2025.1.99.16 **09.12.2024**
-> fix build error WASM
-
-2025.1.99.15 **09.12.2024**
-> fix [#10945]({{page.github}}issues/10945) Änderungen für Tag kaputt
-
-2025.1.99.14 **09.12.2024**
-> fix [#10850]({{page.github}}issues/10850) KUK: Autopausenabzug - Ultimo?
->> damit der fix ein fix ist, braucht er nochdas neues TCX Modul
-
-2025.1.99.13 **09.12.2024**
-> try fix [#10931]({{page.github}}issues/10931) Absturz beim Löschen der 2. Schicht Frau Gassner; Kunde: Mondi Neusiedler
-
-2025.1.99.12 **06.12.2024**
-> neu [#10938]({{page.github}}issues/10938) Win-QML: Softupgrade
-
-2025.1.99.11 **05.12.2024**
-> neu [#10788]({{page.github}}issues/10788) Zeitfilter (für Gasto KV)
-
-2025.1.99.10 **05.12.2024**
-> fix [#10937]({{page.github}}issues/10937) System (Objekttyp) + nicht angezeigter Wert
-> fix [#10927]({{page.github}}issues/10927) Win-QML: QA Abstürze
-
-2025.1.99.9 **05.12.2024**  `merge` 2024.24.0.1
-
-2025.1.99.8 **04.12.2024**
-> revert 2025.1.99.7
-
-2025.1.99.7 **04.12.2024**
-> fix [#10927]({{page.github}}issues/10927) Win-QML: QA Abstürze
-
-2025.1.99.6 **04.12.2024**
-> fix [#10930]({{page.github}}issues/10930) Crash bei "erhöhter Anspruch" anlegen
-> fix [#10928]({{page.github}}issues/10928) TestLazyRef failed
-
-2025.1.99.5 **03.12.2024**
-> fix [#10920]({{page.github}}issues/10920) falsche Darstellung des Kontextmenüs im Dienstplan und Jahresplan
-
-2025.1.99.4 **03.12.2024**
-> fix [#10924]({{page.github}}issues/10924) XML geht mit stabilize nicht auf
-
-2025.1.99.3 **03.12.2024**
-> fix [#10923]({{page.github}}issues/10923) Abstürze beim KPVB - lokal reproduzierbar
-> fix [#10922]({{page.github}}issues/10922) at.b.kpvb: WebUI-Classic stürzt beim Einlesen/Summen neu Berechnen ab
-
-2025.1.99.2 **03.12.2024**
-> fix [#10918]({{page.github}}issues/10918) WASM: at.we.frau: Eingabe Karenz führt zu Absturz
-
-2025.1.99.1 **03.12.2024**
-> fix [#10917]({{page.github}}issues/10917) at.bn.tankchris: Absturz in CalendarCommands
-
-2025.1.99.0 **02.12.2024**
+2024.11.99.0 **06.05.2024**
 > Wird stabilisiert
 
-2025.1.90.78 **30.11.2024**
-> fix [#10526]({{page.github}}issues/10526) Wochenzeitmodell für Aufgaben erzeugen (und zuweisen)
+2024.11.90.106 **03.05.2024**
+> fix [#10104](../issues/10104) QML UI, Suche -> Absturz behoben wenn eine Spalte auf sich selbst gezogen wurde
 
-2025.1.90.77 **29.11.2024**
-> fix [#10785]({{page.github}}issues/10785) QML UI, Spezielle Zeichen in ToolTips führten zu unerwünschter Formatierung
+2024.11.90.105 **03.05.2024**
+> fix [#10091](../issues/10091) QML UI, Tagestooltip in K/G Dialog darf beliebig viele Zeilen haben
 
-2025.1.90.76 **29.11.2024**
-> fix [#7911]({{page.github}}issues/7911) Mondi Neusiedler: Abrechnung 24./31.12. Gleitzeit/Diskonti ab 2024
+2024.11.90.104 **03.05.2024**
+> fix [#10105](../issues/10105) QML UI, Suche -> Abstand zwischen Zeilen bei mehrzeiligem Text vergößert
+> fix [#10106](../issues/10106) QML UI, Suche -> Text von Gruppierung wurde abgekürzt
 
-2025.1.90.75 **29.11.2024**  `merge` 2024.23.99.36
+2024.11.90.103 **03.05.2024**
+> fix [#10103](../issues/10103) QML UI, Date Picker Popup -> Jahresanimation entfernt
+> fix [#10096](../issues/10096) QML UI, Objektedtior Stichtag Date Picker am rechten Rand des Fensters wurde abgeschnitten
 
-2025.1.90.74 **29.11.2024**
-> fix [#10806]({{page.github}}issues/10806) Zeitgeist: Besetzungsanforderung erzeugen ohne Qualifikationen
+2024.11.90.102 **02.05.2024**
+> fix zu [#10100](../issues/10100) QML UI, Farbe des Splitters hat sich geändert für Objekteditor
 
-2025.1.90.73 **28.11.2024**  `merge` 2024.23.99.35
+2024.11.90.101 **02.05.2024**
+> fix [#10100](../issues/10100) QML UI, Splitter Breite verdoppelt
 
-2025.1.90.72 **28.11.2024**
-> fix [#10771]({{page.github}}issues/10771) Konto mit Formel für halben Urlaubstag/ZTag mit einstellbaren PlanSymbols
+2024.11.90.100 **02.05.2024**  `merge` 2024.9.99.25
 
-2025.1.90.71 **27.11.2024**  `merge` 2024.23.99.34
+2024.11.90.99 **02.05.2024**
+> neu [#10078](../issues/10078) Nach "Objekte neu laden" aktualisiert Besetzungsreport schneller
 
-2025.1.90.70 **27.11.2024**
-> Code analysis warnings
+2024.11.90.98 **02.05.2024**
+> fix [#10097](../issues/10097) QML -> Kommt/Geht öffnen im Jahresplan ist nun gleich wie im Win-Classic
 
-2025.1.90.69 **26.11.2024**
-> [#10900]({{page.github}}issues/10900) MiniDumpWriteDump: Falls Datei in Exe Ordner vorhanden -> vollwertigen Dump schreiben
+2024.11.90.97 **02.05.2024**
+> fix [#10093](../issues/10093) PopUp öffnet sich jetzt im Jahresplan nur wenn kein Tool selected ist
 
-2025.1.90.68 **26.11.2024**  `merge` 2024.23.99.31
+2024.11.90.96 **02.05.2024**
+> fix [#10043](../issues/10043) Balkenbreite angepasst ( falscher draw parameter )
 
-2025.1.90.67 **26.11.2024**
-> fix zu [#10526]({{page.github}}issues/10526) <code>Wochenzeitmodell erstellen für Personal bearbeiten</code> in <code>Wochenzeitmodell für Personal bearbeiten</code> umbenannt
+2024.11.90.95 **02.05.2024**
+> fix [#10086](../issues/10086) Zeiger-Tool zu Jahresplan hinzugefügt
 
-2025.1.90.66 **26.11.2024**
-> 2025.1.90.56 rückgängig gemacht, wird auf 2025.4 verschoben.
+2024.11.90.94 **02.05.2024**
+> fix [#10092](../issues/10092) Neuer Button in den Systemsettings zum Importieren von neuen Versionen
 
-2025.1.90.65 **25.11.2024**
-> [#10305]({{page.github}}issues/10305) VG Wien, Urlaubsanspruch Änderungen
->> neues Konto "Eins"
->> neuer Parameter "Zusatzbedingung durch Konto" auf "Erhöhter Anspruch"
->> neuer Parameter "Stichtag für Dienstjahre" auf "Personal"
+2024.11.90.93 **30.04.2024**
+> fix [#10095](../issues/10095) AddTimeStampStrings -> nicht doppelt adden
 
-2025.1.90.64 **25.11.2024**  `merge` 2024.23.99.30
+2024.11.90.92 **30.04.2024**
+> fix [#10087](../issues/10087) de.ms.comenius Absturz in IsRotaHoliday
 
-2025.1.90.63 **25.11.2024**
-> [#10659]({{page.github}}issues/10659) Ansichtseinstellung bei Änderungen für Monat
+2024.11.90.91 **30.04.2024**  `merge` 2024.9.99.24
 
-2025.1.90.62 **25.11.2024**  `merge` 2024.23.99.29
+2024.11.90.90 **29.04.2024**
+> fix [#10088](../issues/10088) Gelöst durch rückgängig machen der Änderungen von #9951. Unbekannt was die Änderungen obsolet gemacht hat.
 
-2025.1.90.61 **25.11.2024**  `merge` 2024.23.99.28
+2024.11.90.89 **29.04.2024**
+> fix [#10089](../issues/10089) Paralleles Einlesen deaktivierbar machen
 
-2025.1.90.60 **24.11.2024**
-> [#10859]({{page.github}}issues/10859) BHS Linz: ausgelaufender Planungscode wird bei Import eingetragen
-> [#10893]({{page.github}}issues/10893) at.ku.badhaering - Buchungskreis ändern
+2024.11.90.88 **29.04.2024**
+> fix [#10075](../issues/10075) QML Win -> Dropdown "MiniDump Ordner öffnen", MiniDumps vor email als Zip in Temp speichern
 
-2025.1.90.59 **22.11.2024**
-> AppTest -> Server mehr Zeit geben für den Start bevor Clients gestartet werden
+2024.11.90.87 **26.04.2024**
+> fix [#10050](../issues/10050) QML UI, Navigator -> Reihenfolge Neu/Suche fixiert
 
-2025.1.90.58 **21.11.2024**  `merge` 2024.23.99.27
+2024.11.90.86 **26.04.2024**
+> try fix [#10066](../issues/10066) Windows QML - Abstürze beim Öffnen des Dienstplans Pflege Gesamt
+> try fix [#10085](../issues/10085) QML . de.ms.comenius - Dienstplan lässt sich nicht öffnen
 
-2025.1.90.57 **21.11.2024**  `merge` 2024.23.99.26
-> [#10886]({{page.github}}issues/10886) Tippfehler
+2024.11.90.85 **26.04.2024**
+> fix [#10081](../issues/10081) Schritt 5: IGetEmployees -> Bfx.Alex.Model
 
-2025.1.90.56 **21.11.2024**
-> [#10423]({{page.github}}issues/10423) Mobile ALEX App funktioniert ab dieser Version am Server nicht mehr
+2024.11.90.84 **26.04.2024**
+> RefExports Test deactivated
 
-2025.1.90.55 **21.11.2024**
-> fix [#10774]({{page.github}}issues/10774) QML UI, unwahrscheinlichen Absturz behoben beim öffnen eines Dienstplans im Zeitraum wo die Planungseinheit schon beendet war
+2024.11.90.83 **25.04.2024**
+> fix [#9988](../issues/9988) QML Win, gezeichneter Text war schlecht lesbar bei niedrigeren Auflösungen
 
-2025.1.90.54 **21.11.2024**
-> fix [#10873]({{page.github}}issues/10873) SALK CDK + LKH: Sonderabrechnungen in Farbe
->> Hexcodes für Farben
-> fix [#10877]({{page.github}}issues/10877) Info Lohnarten liefert in der Dienstplansuche doppelte Werte
-> fix [#10881]({{page.github}}issues/10881) AlexLoginServer: Move Instance: From == To
+2024.11.90.82 **25.04.2024**
+> fix [#10077](../issues/10077) Schritt 3: Print/PrintPlanUtilities-> in Bfx.Alex.PlanPrint.Model
+> fix [#10079](../issues/10079) Schritt 4: Print/PrintPlanStrategie -> in Bfx.Alex.PlanPrint.Model
 
-2025.1.90.53 **20.11.2024**
-> fix [#10631]({{page.github}}issues/10631) Build ist gescheitert
+2024.11.90.81 **25.04.2024**
+> fix [#10025](../issues/10025) Mondi: Wochenfehlermarkierung für Mehrstunden fehlerhaft
 
-2025.1.90.52 **20.11.2024**
-> fix [#10631]({{page.github}}issues/10631) Build ist gescheitert
+2024.11.90.80 **25.04.2024**
+> fix [#10072](../issues/10072) Anmeldung bei Kunden via CRM funktionierte nicht direkt
 
-2025.1.90.51 **20.11.2024**
-> fix [#10631]({{page.github}}issues/10631) Zeitgeist Maishofen Pflege: Qualifikationen werden falsch berücksichtigt
-> neu Zeitgeist Debug Tool zu Kalender Kontextmenü hinzugefügt
+2024.11.90.79 **25.04.2024**
+> fix zu [#10019](../issues/10019) Dresden: Zeitgeist 1-Click läuft nicht durch
 
-2025.1.90.50 **19.11.2024**  `merge` 2024.23.99.25
+2024.11.90.78 **25.04.2024**
+> fix zu [#10062](../issues/10062) Schritt 1: PlanEntry von UI.Architecture entkoppeln
+> fix zu [#10064](../issues/10064) Schritt 2: PlanEntry -> Bfx.Alex.PlanPrint.Model
 
-2025.1.90.49 **19.11.2024**  `merge` 2024.23.99.24
+2024.11.90.77 **25.04.2024**
+> fix zu [#10040](../issues/10040) QML Web, Besetzungsreport öffnen blieb hängen
 
-2025.1.90.48 **19.11.2024**  `merge` 2024.23.99.23
+2024.11.90.76 **25.04.2024**
+> fix [#10073](../issues/10073) Absturz beim Ausführen des Zeitgeists im Juni 2024 Wohnbereich 2
 
-2025.1.90.47 **15.11.2024**  `merge` 2024.23.99.22
+2024.11.90.75 **24.04.2024**
+> fix [#10052](../issues/10052) QML UI, Bedarf definieren -> war ohne Leistungsempfänger nicht möglich
 
-2025.1.90.46 **14.11.2024**  `merge` 2024.23.99.21
+2024.11.90.74 **24.04.2024**
+> neu [#10043](../issues/10043) Dienst-Legende: Balken bei hinterlegten Aufgaben anzeigen
 
-2025.1.90.45 **13.11.2024**
-> fix [#10851]({{page.github}}issues/10851) ReserveNextObjectIDs Bug in NullRootBottom
+2024.11.90.73 **24.04.2024**  `merge` 2024.9.99.23
 
-2025.1.90.44 **13.11.2024**  `merge` 2024.23.99.20
+2024.11.90.72 **23.04.2024**
+> RefExports Test reactivated
 
-2025.1.90.43 **13.11.2024**
-> revert code analysis warnings
+2024.11.90.71 **23.04.2024**
+> neu [#10058](../issues/10058) QML Win, Fehlerbericht Übermittlung verbessert
+> fix [#10055](../issues/10055) QML UI, UIWatch für <code>PaintedCellGrid::paint</code> -> Vielleicht sehen wir in Zukunft einen Fehler anstelle eines Absturzes
 
-2025.1.90.42 **13.11.2024**  `merge` 2024.23.99.19
+2024.11.90.70 **23.04.2024**  `merge` 2024.9.99.21
 
-2025.1.90.41 **13.11.2024**
-> fix [#10834]({{page.github}}issues/10834) TheDuck -> Loginmaske bleibt offen nach Anmeldung
+2024.11.90.69 **23.04.2024**  `merge` 2024.9.99.20
 
-2025.1.90.40 **13.11.2024**
-> fix [#10848]({{page.github}}issues/10848) Regression SelfTests scheitern
+2024.11.90.68 **23.04.2024**  `merge` 2024.9.99.19
 
-2025.1.90.39 **12.11.2024**
-> fix [#7911]({{page.github}}issues/7911#issuecomment-2470580132) Mondi Neusiedler: Abrechnung 24./31.12. Gleitzeit/Diskonti ab 2024
+2024.11.90.67 **22.04.2024**
+> neu [#10040](../issues/10040) QML UI, Besetzungs-Reports können nun auch über den Navigator geöffnet werden
 
-2025.1.90.38 **12.11.2024**
-> fix [#10753]({{page.github}}issues/10753) Zeitgeist-Plan: warum muss "Zeitgeist verfügbar" ausgewählt werden -> fix aktiviert
+2024.11.90.66 **21.04.2024**
+> fix zu [#10003](../issues/10003) Saubere Konfiguration von CMake scheiterte (<code>MultiThreadedDLLDebug</code> -> <code>MultiThreadedDebugDLL</code>)
 
-2025.1.90.37 **12.11.2024**
-> fix [#10776]({{page.github}}issues/10776) Zeitgeist Plan - Besetzungsreport
+2024.11.90.65 **20.04.2024**
+> fix Draw Tests
 
-2025.1.90.36 **12.11.2024**
-> fix [#10840]({{page.github}}issues/10840) Zeitgeist.TidyUp.Model ist obsolate -> entsorgen
+2024.11.90.64 **19.04.2024**
+> neu [#10003](../issues/10003) <code>CMAKE_MINIMUM_REQUIRED VERSION 3.13 -> 3.29</code>
 
-2025.1.90.35 **12.11.2024**
-> fix [#10777]({{page.github}}issues/10777) Zeitgeist Plan: ND Verplanung AWH Stadt Salzburg
+2024.11.90.63 **19.04.2024**
+> neu [#10046](../issues/10046) Windows Deployment -> Linker Optimierung erhöht (<code>Whole program optimization</code>)
 
-2025.1.90.34 **12.11.2024**  `merge` 2024.23.99.18
+2024.11.90.62 **19.04.2024**
+> neu [#10005](../issues/10005) <code>UseWINVER.h</code> entfernt und in CMake umgesetzt
 
-2025.1.90.33 **11.11.2024**
-> fix [#10780]({{page.github}}issues/10780) QML UI, gezeichnete Grid´s wurden nicht mehr aktualisiert wenn beim speichern ein Fehler passierte
+2024.11.90.61 **19.04.2024**
+> wip [#10015](../issues/10015) ModelServer: WASM-Redirector für RecorderApp: /WebApiServer -> elimieren
 
-2025.1.90.32 **11.11.2024**
-> fix [#10790]({{page.github}}issues/10790) QML UI, K/G Dialog -> <code>Spezielle K/G Aufgaben</code> letzte Aufgabe versteckte sich hinter horizontalen Scrollbalken
-> fix QML UI, Objekt Editor Dialog hatte immer einen horizontalen Scrollbalken, egal wie breit der Dialog war
+2024.11.90.60 **19.04.2024**
+> neu QML UI, Fehler beim login werden über AlexMessageBox ausgegeben
+> fix [#10039](../issues/10039) Cockpit App funktionierte in Windows nicht mehr
+> fix [#10022](../issues/10022) QML Win, Kundenfeld konnte nicht geändert werden in der Loginmaske
 
-2025.1.90.31 **11.11.2024**  `merge` 2024.23.99.17
+2024.11.90.59 **19.04.2024**
+> fix [#10037](../issues/10037) Parameterauswahl:Bezeichnung fehlt bei Qualifikationen
+> fix [#10035](../issues/10035) KUK: Monatsplanausdruck je Berufsgruppe - Eintritte
 
-2025.1.90.30 **11.11.2024**
-> fix [#10814]({{page.github}}issues/10814) Zeitgeist Plan: Plan öffnen aus Stammdaten Ansicht 
+2024.11.90.58 **18.04.2024**
+> fix zu [#9989](../issues/9989) QML Web, Sicherer Login via Link hat erneuert einen Link geschickt anstelle angemeldet zu werden
 
-2025.1.90.29 **11.11.2024**  `merge` 2024.23.99.16
+2024.11.90.57 **18.04.2024**
+> fix [#9974](../issues/9974) QML UI, Konto-Report Spaltenbreite an Inhalt angepasst/änderbar + Einrückung in erster Spalte fehlte + Styling angepasst
 
-2025.1.90.28 **11.11.2024**
-> fix [#10836]({{page.github}}issues/10836) Deploy - <code>utf8proc.dll</code> gehört zu bson/mongo-driver
+2024.11.90.56 **18.04.2024**
+> fix [#9937](../issues/9937) Auftakt: Zeiten nach Mitternacht am nächsten Tag anzeigen behalten nach Dienst-Einträgen
 
-2025.1.90.27 **11.11.2024**  `merge` 2024.23.99.15
+2024.11.90.55 **18.04.2024**  `merge` 2024.9.99.18
 
-2025.1.90.26 **11.11.2024**
-> fix [#10771]({{page.github}}issues/10771) Konto mit Formel für halben Urlaubstag/ZTag mit einstellbaren PlanSymbols
-> fix [#10819]({{page.github}}issues/10819) <bdi>Tagesart <code>Diskonti 24/31.12</code> <code>Vollkonti 24/31.12</code></bdi>
+2024.11.90.54 **18.04.2024**
+> neu [#10012](../issues/10012#issuecomment-2063267925) KUK: Stammdatenschnittstelle - Fehlermeldung
+>> Bessere Testmöglichkeit
 
-2025.1.90.25 **10.11.2024**
-> fix Code Analyse Warnungen behoben
+2024.11.90.53 **17.04.2024**
+> fix [#10016](../issues/10016) Absturz in den RegDBs
 
-2025.1.90.24 **09.11.2024**
-> fix <code>hpdf.dll</code> fehlte in GetDependencies/Deploy
-> fix Code Analyse Warnungen behoben
+2024.11.90.52 **17.04.2024**
+> fix TestServer
 
-2025.1.90.23 **08.11.2024**
-> fix [#10791]({{page.github}}issues/10791) Nicht Supervisoren sehen Systemeinstellungen nicht mehr im Navigator
-> fix [#10784]({{page.github}}issues/10784) QML UI, Datumsauswahl "heute" klicken aktualisierte Monatsauswahl nicht korrekt
+2024.11.90.51 **17.04.2024**
+> fix [#10018](../issues/10018) Deploy Path falsch in ModelServer
+> fix [#10017](../issues/10017) Race in Server HttpRequestHandler
 
-2025.1.90.22 **08.11.2024**
-> fix von Bugs in tests /asserts
->> BitFactory::GetHistory fehlende Bedingung in assert
->> NullRootBottom::ReserveNextObjectIDs machte Lücken
->> TestServerAccessControl Falsche Abbruchbedingung in Verbindung mit ReserveNextObjectIDs 
+2024.11.90.50 **16.04.2024**
+> fix [#10014](../issues/10014) ModelServer: .well-known Ordner für LetsEncrypt bereitstellen
+> fix AutoTests
 
-2025.1.90.21 **08.11.2024**
-> fix [#10830]({{page.github}}issues/10830) Dateiformat für Minidumps überarbeitet (+ALEX-Version)
+2024.11.90.49 **16.04.2024**
+> fix [#10011](../issues/10011) Webserver: sofortigen Neustart nach Configfileänderung erlauben
 
-2025.1.90.20 **08.11.2024**  `merge` 2024.23.99.14
+2024.11.90.48 **16.04.2024**
+> fix [#5985](../issues/5985) '/WebApiServer?api=' umgeht Zugriffskontrolle
+> wip [#9357](../issues/9357) Wt-Webserver ersetzen: Was fehlt?
 
-2025.1.90.19 **08.11.2024**
+2024.11.90.47 **16.04.2024**
+> fix [#10010](../issues/10010) <code>Objekt(e) zuweisen</code> + <code>Auswahl Objekt(en) zuweisen</code> Auswahl war nicht vollständig
+
+2024.11.90.46 **16.04.2024**
+> neu [#9990](../issues/9990) QML UI, SingleSignOn umgesetzt (<code>Automatisches Anmelden mit Windows Benutzern aktivieren</code>)
+
+2024.11.90.45 **15.04.2024**
+> neu [#9976](../issues/9976) QML UI, Mehrzeilge Textfelder brechen Text um anstelle einen horizontalen Scrollbalken anzuzeigen
+
+2024.11.90.44 **15.04.2024**
+> fix [#9975](../issues/9975) QML Win, Datei öffnen/speichern Dialog haben nicht mehr funktioniert (Import-Properties, Plan-Export, ... )
+
+2024.11.90.43 **15.04.2024**
+> fix [#10008](../issues/10008) Automatische Verrechnung: Datei "bfx_ignore_for_automatic_accounting" auflassen
+
+2024.11.90.42 **15.04.2024**
+> fix [#9991](../issues/9991) QML UI, "Passwort ändern"-Schaltfläche wird ausgeblendet wenn LDAP konfiguriert ist
+
+2024.11.90.41 **15.04.2024**
+> fix zu [#9989](../issues/9989) QML Web, Sicherer Login hat nicht funktioniert
+
+2024.11.90.40 **15.04.2024**  `merge` 2024.9.99.17
+
+2024.11.90.39 **12.04.2024**
+> fix [#9989](../issues/9989) QML Web, Sicherer Login wurde ignoriert
+
+2024.11.90.38 **12.04.2024**  `merge` 2024.9.99.16
+
+2024.11.90.37 **11.04.2024**  `merge` 2024.9.99.15
+
+2024.11.90.36 **11.04.2024**
+> fix [#9970](../issues/9970) QML - Muster über Dialog eingeben - ALEX verliert Wert wenn nicht mit Tabulator gearbeitet wird
+> fix [#9972](../issues/9972) QML - Muster über Dialog eingeben - Textcursor geht verloren
+
+2024.11.90.35 **10.04.2024**  `merge` 2024.9.99.14
+
+2024.11.90.34 **10.04.2024**
+> fix [#9982](../issues/9982) QML - Testsystem Datenbestand aktualisieren fehlt
+
+2024.11.90.33 **10.04.2024**
+> fix [#9378](../issues/9378) API-Key auch bei ModelServer HTTP-Requests checken
+> fix [#9364](../issues/9364) HTTPRequestHandler am Server müssen Speichern können!
+
+2024.11.90.32 **10.04.2024**
+> fix [#9980](../issues/9980) MissionControl: "To-do parken"
+
+2024.11.90.31 **10.04.2024**  `merge` 2024.9.99.13
+
+2024.11.90.30 **09.04.2024**
+> fix [#9978](../issues/9978) Zeitgeist: "Zufällige Generation erzeugen" auflassen
+
+2024.11.90.29 **09.04.2024**
+> fix [#9954](../issues/9954) Mission Control: ToDo-Ansicht nach PERSONAL gruppiert zeigt Personalname nicht an
+
+2024.11.90.28 **09.04.2024**
+> fix [#9969](../issues/9969) ELDA Report falscher Jahresplan wird geöffnet 
+
+2024.11.90.27 **09.04.2024**  `merge` 2024.9.99.12
+
+2024.11.90.26 **09.04.2024**
+> fix [#9966](../issues/9966) Development: Anmelden/Einstieg nicht möglich
+
+2024.11.90.25 **09.04.2024**  `merge` 2024.9.99.11
+
+2024.11.90.24 **08.04.2024**
+> fix zu [#9860](../issues/9860#issuecomment-2042992302) Zeitgeist SHV Steyr: Freie Wochenenden
+
+2024.11.90.23 **08.04.2024**  `merge` 2024.9.99.10
+
+2024.11.90.22 **08.04.2024**
+> fix zu [#9932](../issues/9932) Zeitgeist: AZG-Fehler: Mindestruhezeit (Tag/Woche) kommt öfters vor
+
+2024.11.90.21 **08.04.2024**  `merge` 2024.9.99.9
+
+2024.11.90.20 **05.04.2024**
+> fix zu [#9952](../issues/9952#issuecomment-2039781426) Zeitgeist Auswertung selbstlernende Bewertung + Gesamtsumme
+
+2024.11.90.19 **05.04.2024**
+> fix zu [#9833](../issues/9833#issuecomment-2039621283) Linz, BHS - Zeitgeist - Verplant zuviele einzelne Dienste #9833
+
+2024.11.90.18 **05.04.2024**  `merge` 2024.9.99.8
+
+2024.11.90.17 **05.04.2024**
+> fix Deploy
+
+2024.11.90.16 **05.04.2024**
+> fix [#9951](../issues/9951) QML UI, DragNDrop verschieben + Werkzeug aufnahme in Besetzungsreport funktionierte nicht korrekt
+> fix [#9944](../issues/9944) QML UI, QueryParams Fenster minimale Größe wieder reduziert
+> fix [#9953](../issues/9953) Web Stempeluhr v2, Testcode entfernt (Seite wurde minütlich neu geladen)
+
+2024.11.90.15 **05.04.2024**
+> fix [#9924](../issues/9924#issuecomment-2039143596) "Kein Backup" Fehlermeldung in ÖKK DBs entfernen
+
+2024.11.90.14 **04.04.2024**
+> neu [#9952](../issues/9952) Zeitgeist Auswertung selbstlernende Bewertung + Gesamtsumme
+
+2024.11.90.13 **04.04.2024**  `merge` 2024.9.99.7
+
+2024.11.90.12 **04.04.2024**  `merge` 2024.9.99.6
+
+2024.11.90.11 **04.04.2024**  `merge` 2024.9.99.5
+
+2024.11.90.10 **04.04.2024**
+> neu [#9845](../issues/9845) Update Qt 6.5.1 -> 6.7.0
+> neu [#9344](../issues/9344) QML Web, verwendet mimalloc
+> neu [#7443](../issues/7443) QML Web, Dienstplan öffnen beschleunigt
+> fix [#9910](../issues/9910) myDerivedPropertyCacheMapMutex - Bottleneck entfernt
+
+2024.11.90.9 **04.04.2024**  `merge` 2024.9.99.4
+
+2024.11.90.8 **04.04.2024**
+> fix [#9885](../issues/9885) Von-/Bis Report - Ausführen Schaltfläche konnte verdeckt werden
+
+2024.11.90.7 **03.04.2024**
+> fix [#9930](../issues/9930) Zeitgeist Auswertungen Selbstlernende Bewertung haben falsche Standardansicht
+
+2024.11.90.6 **03.04.2024**  `merge` 2024.9.99.3
+
+2024.11.90.5 **03.04.2024**  `merge` 2024.9.99.2
+
+2024.11.90.4 **02.04.2024**
+> fix zu [#9909](../issues/9909#issuecomment-2033638010) Mission Control - Projektvorlage verstecken
+
+2024.11.90.3 **03.04.2024**  `merge` 2024.9.99.1
+
+2024.11.90.2 **02.04.2024**
+> fix [#9854](../issues/9854) Webserver Handgriffe - Neue Config wird nach Dienst Neustart nicht sofort geladen
+> fix [#9909](../issues/9909) Mission Control - Projektvorlage verstecken
+
+2024.11.90.1 **02.04.2024**
+> fix [#9918](../issues/9918) Beim allerersten Mal Zeitgeist ausführen, kam kein Fortschrittsbalken und kein Ergebnis (zumindest nicht unmittelbar)
+
+2024.11.90.0 **02.04.2024**
+> Init
+
+### [2024.10](../milestone/105) Zeitgeist mit "selbst lernender Bewertungsfunktion"
+
+2024.10.0.3 **28.05.2024** 
+> fix [#10188](../issues/10188) Module falls nicht gefunden auch von "Dead" Ordner Updaten
+>> wird nicht Deployed betrifft nur QA
+
+2024.10.0.2 **23.05.2024**
+> vc++ 17.10
+
+2024.10.0.1 **07.05.2024**
+> fix [#10116](../issues/10116) QML UI, K/G Editor -> beim Aufgaben editieren wurde auch immer eine ungültige Aufgabe hinzugefügt
+
+2024.10.0.0 **06.05.2024**
+> Release
+
+2024.9.99.25 **02.05.2024**
+> fix [#10084](../issues/10084) Config Option <code>connectWithTimeouts</code> entfernt
+
+2024.9.99.24 **30.04.2024**  `merge` 2024.8.0.10
+
+2024.9.99.23 **24.04.2024**
+> fix [#10061](../issues/10061) FindEmployedInWeek eskaliert mit unsinnigem Employed-Datum
+
+2024.9.99.22 **23.04.2024**
+> fix [#10026](../issues/10026) KUK: Mitarbeiter werden nicht mehr automatisch durchgerechnet
+
+2024.9.99.21 **23.04.2024**  `merge` 2024.8.0.9
+
+2024.9.99.20 **23.04.2024**
+> fix [#10053](../issues/10053) Mondi Neusiedler: Fr Gassner stürzt häufig ab wenn sie den Konto-Report " _Auswertung_Qualifikationsstufen" ausführt
+
+2024.9.99.19 **23.04.2024**
+> fix [#10049](../issues/10049) QML - Tageszeitmodelle mit Aufgabe anlegen
+
+2024.9.99.18 **18.04.2024**
+> fix [#10028](../issues/10028) KUK: Alex fehlt beim Statuswechsel
+
+2024.9.99.17 **15.04.2024**
+> fix [#10002](../issues/10002) Planungscode kopieren - falsches Enddatum bei Zugewiesene Planungscodes
+
+2024.9.99.16 **12.04.2024**  `merge` 2024.8.0.8
+
+2024.9.99.15 **11.04.2024**  `merge` 2024.8.0.7
+
+2024.9.99.14 **10.04.2024**
+> fix [#9983](../issues/9983) QML - Ansichten sortieren
+
+2024.9.99.13 **10.04.2024 ** `merge` 2024.8.0.6
+
+2024.9.99.12 **09.04.2024**
+> fix [#9968](../issues/9968) Ansicht für Auswahl für Ressource bei Von-Bis-Report hat sich geändert - Objekttyp fehlt jetzt
+
+2024.9.99.11 **09.04.2024**
+> fix [#9967](../issues/9967) Bfx.Alex.PermissionWorkflow.UI.Architecture wird bei WASM noch nicht automatisch mitgelinkt 
+
+2024.9.99.10 **08.04.2024** `merge` 2024.8.0.5
+
+2024.9.99.9 **08.04.2024**
+> neu [#9768](../issues/9768) / [#9614](../issues/9614) / [#9525](../issues/9525): 7Up: "NSchwAG Zubuchung" trotz Krank/ABW
+
+2024.9.99.8 **05.04.2024**
+> fix [#9948](../issues/9948) <code>Zeiterfassung OK</code> sichtbar gemacht für Wunschplaner
+
+2024.9.99.7 **04.04.2024**
+> fix [#9934](../issues/9934) Mondi Neusiedler Fehler >cannot get array from an uninitialized element with key "rawDatas": unset document::element< aufgetreten
+
+2024.9.99.6 **04.04.2024**
+> fix [#9939](../issues/9939) WebUI, Splitter haben nicht mehr funktioniert
+
+2024.9.99.5 **04.04.2024** `merge` 2024.8.0.4
+
+2024.9.99.4 **04.04.2024** `merge` 2024.8.0.3
+
+2024.9.99.3 **03.04.2024** `merge` 2024.8.0.2
+
+2024.9.99.2 **03.04.2024** `merge` 2024.8.0.1
+
+2024.9.99.1 **03.04.2024**
+> revert fix [#9910](../issues/9910) myDerivedPropertyCacheMapMutex gehört besser gelöst!
+
+2024.9.99.0 **02.04.2024**
+> Wird stabilisiert
+
+2024.9.90.90 **02.04.2024**
 > fix WASM build
 
-2025.1.90.18 **08.11.2024**
-> neu [#10782]({{page.github}}issues/10782) Continuation nodiscard
+2024.9.90.89 **02.04.2024**
+> fix [#9910](../issues/9910) myDerivedPropertyCacheMapMutex gehört besser gelöst!
 
-2025.1.90.17 **08.11.2024**  `merge` 2024.23.99.13
+2024.9.90.88 **02.04.2024**
+> neu [#9844](../issues/9844) Ungenutzten PropertyEditor "PERSISTENTFILE" entfernt
 
-2025.1.90.16 **08.11.2024**
-> neu Täglicher Jenkins Code Analyse lauf
+2024.9.90.87 **02.04.2024**
+> fix [#9354](../issues/9354) Bad Häring, Bauhof Leistungserfassung
 
-2025.1.90.15 **07.11.2024**
-> fix [#10813]({{page.github}}issues/10813) Code Analyse umgesetzt über cmake option <code>BFX_CODE_ANALYSIS</code> + fixes für gefundene Probleme
+2024.9.90.86 **1.4.2024**
+> fix für [#9856](../issues/9856#issuecomment-2030136275) Zeitgeist SHV Steyr: zu wenig freie Tage nach Nachtdienst
 
-2025.1.90.14 **07.11.2024**
-> fix wrong Boost required Version
+2024.9.90.85 **28.03.2024**
+> neu [#9908](../issues/9908) Matchcode-Suche in Zeitgeist: Horizontale Dienstgewichtung aus Wissensbasis
 
-2025.1.90.13 **07.11.2024**
-> fix [#10206]({{page.github}}issues/10206) 3rdParty aktualisieren
-> fix [#10698]({{page.github}}issues/10698) Upgrade auf Mongo 5.x
+2024.9.90.84 **28.03.2024**
+> fix zu [#9835](../issues/9835) Zeitgeist NEU: Langenlois/invalid map
 
-2025.1.90.12 **07.11.2024**  `merge` 2024.23.99.11
+2024.9.90.83 **28.03.2024**
+> fix [#9904](../issues/9904) Zeitgeist: Buchstabe bei Wort fehlt
 
-2025.1.90.11 **06.11.2024**  `merge` 2024.23.99.10
+2024.9.90.82 **28.03.2024**
+> fix [#9856](../issues/9856) Zeitgeist SHV Steyr: zu wenig freie Tage nach Nachtdienst
+> neu intern [#9905](../issues/9905) BaseObjects/Number
 
-2025.1.90.10 **06.11.2024**  `merge` 2024.23.99.9
+2024.9.90.81 **28.03.2024**  `merge` 2024.7.99.27
+> fix [#9906](../issues/9906) Linux Static Build, ZeitgeistClassic Tests sind abgestürzt
 
-2025.1.90.9 **05.11.2024**  `merge` 2024.23.99.8
+2024.9.90.80 **28.03.2024**
+> fix [#9898](../issues/9898) KUK: Webservice Tagesinfo - Fehlermeldung im Log
 
-2025.1.90.8 **05.11.2024**  `merge` 2024.23.99.7
+2024.9.90.79 **28.03.2024**
+> fix [#9894](../issues/9894) CRM: Geburtstagsabfrage funktioniert nicht
 
-2025.1.90.7 **05.11.2024**  `merge` 2024.23.99.6
+2024.9.90.78 **28.03.2024**
+> fix TestAccountTypeLabels
 
-2025.1.90.6 **05.11.2024**  `merge` 2024.23.99.4
+2024.9.90.77 **28.03.2024**  `merge` 2024.7.99.26
 
-2025.1.90.5 **04.11.2024**
-> neu [#10792]({{page.github}}issues/10792) neue Booloperation "gleich Null" bei Zeitkontosammlung
-> fix [#10736]({{page.github}}issues/10736) Codebereinigung: CustomAccountTypeSplitter
+2024.9.90.76 **28.03.2024**
+> revert fix [#9409](../issues/9409)
 
-2025.1.90.4 **04.11.2024**  `merge` 2024.23.99.3
+2024.9.90.75 **27.03.2024**
+> fix [#9833](../issues/9833) Linz, BHS - Zeitgeist - Verplant zu viele einzelne Dienste
 
-2025.1.90.3 **04.11.2024**  `merge` 2024.23.99.2
+2024.9.90.74 **27.03.2024**
+> fix [#9409](../issues/9409) Vorbereitung: Upgrade von WebUI Kunden auf QML-WASM
 
-2025.1.90.2 **04.11.2024**
-> fix [#10787]({{page.github}}issues/10787) KUK: Tagesart durch Sonderabrechnung - Fehlermeldung
-> fix [#10471]({{page.github}}issues/10471) AccountTypeCollectionSummands mit LazyRef
+2024.9.90.73 **26.03.2024**
+> fix [#9842](../issues/9842) WarmupDaysFor -> BulkRead
 
-2025.1.90.1 **04.11.2024**  `merge` 2024.23.99.1
-> fix [#10780]({{page.github}}issues/10780) Workaround für möglichen Absturz wenn Fortschrittsbalken fertig wird
+2024.9.90.72 **26.03.2024**
+> fix [#9884](../issues/9884) QML: Int + Float rechtsbündig
 
-2025.1.90.0 **04.11.2024**
+2024.9.90.71 **26.03.2024**
+> fix [#9881](../issues/9881) Parameter Genehmigungsverfahren in Systemmenü? anzeigen wird noch nicht geprüft.
+
+2024.9.90.70 **26.03.2024**  `merge` 2024.7.99.25
+
+2024.9.90.69 **25.03.2024**  `merge` 2024.7.99.24
+
+2024.9.90.68 **24.03.2024**
+> fix [#9874](../issues/9874) Statistik für Wissensbasis wird nicht von "Verwende auch Wissensbasis von" übernommen
+
+2024.9.90.67 **22.03.2024**
+> fix [#9463](../issues/9463) KUK: K-Dashboard Performance Problem
+
+2024.9.90.66 **22.03.2024**
+> fix [#9860](../issues/9860) Zeitgeist SHV Steyr: Freie Wochenenden
+
+2024.9.90.65 **22.03.2024**
+> fix [#9646](../issues/9646) Code bereinigen: "DoComputeEntitlement" löschen
+
+2024.9.90.64 **22.03.2024**
+> fix [#9867](../issues/9867) SALK: Absturz bei Umbenennen von Summenspaltenansicht
+
+2024.9.90.63 **22.03.2024**
+> fix WASM build
+
+2024.9.90.62 **21.03.2024**
+> fix [#9274](../issues/9274) WASM bereitstellen mit ModelServer
+
+2024.9.90.61 **21.03.2024**
+> intern: "refactor rename"
+
+2024.9.90.60 **21.03.2024**
+> fix [#9857](../issues/9857) Zeitgeist SHV Steyr: Nachtdienste vor Abwesenheiten
+
+2024.9.90.59 21.03.2024
+> fix für [#9384](../issues/9384#issuecomment-2012148440) Zeitgeist vorbereiten zusammenräumen
+
+2024.9.90.57 **21.03.2024**
+> fix [#9862](../issues/9862) Zeitgeist: Shared build Tests schlagen an
+
+2024.9.90.56 **21.03.2024**
+> interne Verbesserung
+
+2024.9.90.55 **21.03.2024**
+> fix [#9858](../issues/9858) PermissionWorkflow.UI.Architecture automatisch laden in QML
+
+2024.9.90.54 **21.03.2024**
+> fix zu [#9230](../issues/9230) QML Web, PropertyEditor <code>FILENAME</code> konnte immer noch nicht angezeigt werden
+
+2024.9.90.53 **21.03.2024**
+> revert 2024.9.90.51
+
+2024.9.90.52 **20.03.2024**  `merge` 2024.7.99.22
+
+2024.9.90.51 **20.03.2024**
+> fix [#9858](../issues/9858) PermissionWorkflow.UI.Architecture automatisch laden in QML
+
+2024.9.90.50 **20.03.2024**
+> fix für [#9384](../issues/9384) Zeitgeist vorbereiten zusammenräumen
+
+2024.9.90.49 **20.03.2024**  `merge` 2024.7.99.21
+
+2024.9.90.48 **20.03.2024**
+> fix für [#9384](../issues/9384#issuecomment-2009517340) Zeitgeist vorbereiten zusammenräumen
+
+2024.9.90.47 **20.03.2024**
+> fix [#9831](../issues/9831) Linz, BHS - Zeitgeist - (Aufnahme)Tage können nicht verplant werden
+
+2024.9.90.46 **20.03.2024**
+> fix WASM build
+
+2024.9.90.45 **20.03.2024**
+> fix WASM build
+
+2024.9.90.44 **20.03.2024**
+> fix WASM build
+
+2024.9.90.43 **19.03.2024**
+> fix WASM build
+
+2024.9.90.42 **19.03.2024**
+> fix WASM build
+> fix [#9850](../issues/9850) Keine Verplanung des neuen Mitarbeiters "Heindl", trotz hinterlegter Wissensbasis (=Verwende auch Wissensbasis von)
+
+2024.9.90.41 **19.03.2024**
+> neu [#9846](../issues/9846) QA: Referenzwerte aus Wochen ignorieren
+
+2024.9.90.40 **19.03.2024**
+> fix WASM build
+> fix [#9847](../issues/9847) Bedarf wird nur für "Zeitgeistmitarbeiter" ermittelt.
+
+2024.9.90.39 **19.03.2024**
+> fix WASM build
+
+2024.9.90.38 **19.03.2024**
+> fix zu [#9382](../issues/9382#issuecomment-2006839486) Zeitgeist "1 Knopf" Bedienung <code>Work in Progress</code>
+
+2024.9.90.37 **19.03.2024**
+> fix zu [#9230](../issues/9230) QML Web, PropertyEditor <code>FILENAME</code> konnte nicht angezeigt werden
+
+2024.9.90.36 **18.03.2024**
+> fix [#9230](../issues/9230) QML Web, PropertyEditor <code>FILENAME</code> einzelne Datei lesen ermöglicht
+
+2024.9.90.35 **15.03.2024**
+> neu [#9838](../issues/9838) iCal Kalender, <code>Systemeinstellungen -> Allgemein</code> -> <code>iCal, vergangene Monate (Default: 1, < 0: keine)</code> + <code>iCal, zukünftige Monate (Default: 1, < 0: keine)</code>
+> fix [#9840](../issues/9840) iCal Kalender, K/G Aufgabenkürzel in Zusammenfassung anzeigen
+
+2024.9.90.34 **15.03.2024**
+> fix [#9826](../issues/9826) QML Client: Minidump senden
+
+2024.9.90.33 **15.03.2024**
+> fix [#9837](../issues/9837) EmployeeDayIntervals: + PlanCode, ShiftAnnotation
+
+2024.9.90.32 **14.03.2024**  `merge` 2024.7.99.20
+
+2024.9.90.31 **14.03.2024**  `merge` 2024.7.99.19
+
+2024.9.90.30 **14.03.2024**  `merge` 2024.7.99.18
+
+2024.9.90.29 **14.03.2024**  `merge` 2024.7.99.17
+
+2024.9.90.28 **13.03.2024**  `merge` 2024.7.99.15
+
+2024.9.90.27 **13.03.2024**  `merge` 2024.7.99.14
+
+2024.9.90.26 **13.03.2024**  `merge` 2024.7.99.13
+
+2024.9.90.25 **12.03.2024**  `merge` 2024.7.99.12
+
+2024.9.90.24 **12.03.2024** 
+> fix [#9815](../issues/9815) Mission Control - Terminvorschlag einbuchen eines Auftrages nicht möglich
+
+2024.9.90.23 **12.03.2024** 
+> fix [#9811](../issues/9811) Wurde Sicherung vom master am Webserver am 9. März nicht gemacht?
+
+2024.9.90.22 **12.03.2024** 
+> fix [#9777](../issues/9777) Cockpit App, Anfrage für Infos von Startsteite Serverseitig beschleunigt
+
+2024.9.90.21 **11.03.2024**  `merge` 2024.7.99.11
+
+2024.9.90.20 **11.03.2024**
+> fix [#5561](../issues/5561) QML Web, <code>Configuration::ForWeb(bootFile)</code> + <code>Configuration::GetDirectoryCode(bootFile)</code>  funktionierten nicht
+
+2024.9.90.19 **08.03.2024**  `merge` 2024.7.99.10
+
+2024.9.90.18 **08.03.2024**  `merge` 2024.7.99.9
+
+2024.9.90.17 **08.03.2024**
+> fix upload Feedback and import Config Webserver
+
+2024.9.90.16 **07.03.2024**  `merge` 2024.7.99.8
+
+2024.9.90.15 **07.03.2024**  `merge` 2024.7.99.7
+
+2024.9.90.14 **07.03.2024**  `merge` 2024.7.99.6
+
+2024.9.90.13 **07.03.2024**  `merge` 2024.7.99.5
+
+2024.9.90.12 **06.03.2024**  `merge` 2024.7.99.4
+
+2024.9.90.11 **06.03.2024**
+> fix [#5561](../issues/5561) QML Web, <code>Configuration::ForWeb()</code> funktionierte nicht
+> fix zu [#9437](../issues/9437) QML Web, <code>Passwort vergessen</code> schickte falschen Link für <code>alex.bitfactory.at</code>
+
+2024.9.90.10 **06.03.2024**  `merge` 2024.7.99.3
+
+2024.9.90.9 **06.03.2024**
+> neu [#5561](../issues/5561) <code>mongocxx::client</code> werden nicht mehr gehalten sondern über <code>mongocxx::pool</code> wenn benötigt angefordert
+>> Neue Config Optionen <code>"mongo": { "minPoolSize": "0", "maxPoolSize": "100" }</code>
+
+2024.9.90.8 **06.03.2024**
+> fix [#9790](../issues/9790) Socar Energy: kein Mail bei Unterbesetzung
+
+2024.9.90.7 **05.03.2024**  `merge` 2024.7.99.2
+
+2024.9.90.6 **05.03.2024**
+> fix zu [#9697](../issues/9697) Webserver: Version "sofort" einspielen
+
+2024.9.90.5 **05.03.2024**
+> fix zu [#9437](../issues/9437) QML Web, <code>Password vergessen</code> hat nicht funktioniert ohne Anmeldung
+> fix [#9781](../issues/9781) QML Web, <code>Password vergessen</code> -> <code>Passwort vergessen</code>
+
+2024.9.90.4 **04.03.2024**
+> fix [#9516](../issues/9516) Linz, BHS - Plan abgeschlossen trotz schwerem Fehler
+
+2024.9.90.3 **04.03.2024**  `merge` 2024.7.99.1
+
+2024.9.90.2 **04.03.2024**
+> fix [#9751](../issues/9751) <code>ObjectTypeOf< x >()->AllBases()</code> konnte identische ObjectTypes mehr als einmal zurückgeben
+
+2024.9.90.1 **04.03.2024**
+> neu [#9775](../issues/9775) QML Web, Password vergessen umgesetzt
+> neu QML UI, Navigator öffnet sich nicht mehr von selbst nach login (passte nicht wirklich mit unseren vielen PopupMessages zusammen)
+
+2024.9.90.0 **04.03.2024**
+> Init
+
+### [2024.08](../milestone/104) QML-UI Produktionsreif, paralleles Einlesen des Plans
+
+2024.8.0.10 **30.04.2024**
+> fix [#10090](../issues/10090) OAMTC Wien: nach Genehmigung geht Text von Zeitbereich verloren
+
+2024.8.0.9 **23.04.2024**
+> fix [#10056](../issues/10056) Genehmigungsverfahren als Suchergebnis: Reihenfolge der Gruppen
+
+2024.8.0.8 **12.04.2024**
+> fix [#9996](../issues/9996) VinzenzGruppe VG Ärzte: Anlage Lohnartenexport erzeugt Fehler
+
+2024.8.0.7 **11.04.2024**
+> fix [#9957](../issues/9957) ÖAMTC Wien: "Diesen Tag anzeigen" - Falsche Tage werden angezeigt
+
+2024.8.0.6 **10.04.2024**
+> fix [#9979](../issues/9979) WebUI-Classic: Passwort vergessen? funktioniert nicht
+
+2024.8.0.5 **08.04.2024**
+> fix [#9962](../issues/9962) St. Johann: Konto-Report Export hat nicht funktioniert
+
+2024.8.0.4 **04.04.2024**
+> fix [#9946](../issues/9946) Kufstein: Konto-Reports funktionieren nicht mehr im master
+
+2024.8.0.3 **04.04.2024**
+> fix [#9941](../issues/9941) KH Vorau - Absturz bei Plan öffnen
+> fix [#9938](../issues/9938) Graz Ragnitz: Fehler bei Login
+
+2024.8.0.2 **03.04.2024**
+> fix [#9928](../issues/9928) Performance Regression bei ServerDaemons
+
+2024.8.0.1 **03.04.2024**
+> fix [#9922](../issues/9922) Fehlermeldung Personaleinspielen Bautzen
+> fix [#9925](../issues/9925) Benutzergruppe über den Navigator anlegen: Fehlermeldung
+
+2024.8.0.0 **02.04.2024**
+> Release
+
+2024.7.99.27 **28.03.2024**
+> fix [#9889](../issues/9889) Besetzungsreport Diagnosezentrum Urania-Frau Bavlnka
+
+2024.7.99.26 **28.03.2024**
+> fix [#9892](../issues/9892) Atomos (QML-Kunde): Lohnexport + Beschäftigtzeitraum
+
+2024.7.99.25 **26.03.2024**
+> fix zu [#9463](../issues/9463) KUK: K-Dashboard Performance Problem
+> fix [#9876](../issues/9876) Genehmigungsverfahren als Suche
+> fix [#9880](../issues/9880) QML: Genehmiger Dashboard Sortierung falsch
+
+2024.7.99.24 **25.03.2024**
+> fix [#9463](../issues/9463) KUK: K-Dashboard Performance Problem
+
+2024.7.99.23 **21.03.2024**
+> fix [#9852](../issues/9852) at.ku.badhaering - Dienstplan wird nicht mehr automatisch aktualisiert
+
+2024.7.99.22 **20.03.2024**
+> fix [#9853](../issues/9853) KUK: Sollzeit eintragen für mehrere Tage funktioniert nicht mehr
+
+2024.7.99.21 **20.03.2024**
+> fix [#9834](../issues/9834) QML UI, Jahr neu aufrollen über Personalsuche führte zu Absturz
+
+2024.7.99.20 **14.03.2024**
+> fix [#9834](../issues/9834) Import Anspruch funktioniert nicht
+
+2024.7.99.19 **14.03.2024**
+> fix [#9828](../issues/9828) <code>Bad Function Call</code>-Fehler bei <code>2. Dienst löschen</code> behoben
+
+2024.7.99.18 **14.03.2024**
+> fix [#9830](../issues/9830) Land OÖ - SozPäd: Import Monatswerte funkioniert nicht
+
+2024.7.99.17 **14.03.2024**
+> fix [#9825](../issues/9825) ARGE at.am.arge Selbstbedienungsbenutzer darf teilweise K/G-Zeiten ändern ohne einen Text zu erfassen
+
+2024.7.99.16 **14.03.2024**
+> fix [#9822](../issues/9822#issuecomment-1996678439) at.w.assist Schwerer Fehler "Planungscode Text"
+
+2024.7.99.15 **13.03.2024**
+> neu [#8501](../issues/8501) QML UI, letzten 1000 Log Einträge können in Datei gespeichert werden (Doppelrechtsklick auf "Version" unten)
+
+2024.7.99.14 **13.03.2024**
+> fix [#9822](../issues/9822) at.w.assist Schwerer Fehler "Planungscode Text"
+
+2024.7.99.13 **13.03.2024**
+> fix [#9819](../issues/9819) Benutzerrechte auf Bereich oder Planungseinheit: Selbstbediener anlegen funktioniert oder nicht
+
+2024.7.99.12 **12.03.2024**
+> neu [#9807](../issues/9807) QML UI, Globale Suche vorerst entfernt
+> neu [#9817](../issues/9817) QML UI, Navigatorsuche nur via Enter
+> neu [#9818](../issues/9818) QML UI, Navigatorsuche -> Queries anzeigen für ObjectType Treffer
+
+2024.7.99.11 **11.03.2024**  `merge` 2024.6.0.3
+
+2024.7.99.10 **08.03.2024**
+> fix [#9807](../issues/9807) QML: Unbekannter Fehler bei Dienstplan öffnen
+
+2024.7.99.9 **08.03.2024**
+> fix [#9809](../issues/9809) BasicLawOnWorkingHours : invoke mit globals
+
+2024.7.99.8 **07.03.2024**
+> fix [#9801](../issues/9801) Probleme mit Kommt-Geht-Zeiten
+
+2024.7.99.7 **07.03.2024**
+> fix [#9798](../issues/9798) RefDB bricht ab ab stabilize, Windows
+
+2024.7.99.6 **07.03.2024**
+> fix [#9802](../issues/9802) QML-UI nach Statuswechsel werden Einträge in Plan nicht gezeichnet
+
+2024.7.99.5 **07.03.2024**
+> fix [#9797](../issues/9797) Genehmigungsverfahren: Als Suchergebnis anzeigen - Deadlock 
+
+2024.7.99.4 **06.03.2024**
+> fix [#9502](../issues/9502) Mondi: Uv Rest wird nicht richtig berechnet - erst korrekt nach "Summen neu Berechnen"
+
+2024.7.99.3 **06.03.2024**  `merge` 2024.6.0.2
+
+2024.7.99.2 **05.03.2024**
+> fix [#9782](../issues/9782) WebUI Classic: Plan öffnen funktioniert nicht bei at.ko.bhk, at.w.assist
+
+2024.7.99.1 **04.03.2024**  `merge` 2024.6.0.1
+
+2024.7.99.0 **04.03.2024**
+> Stabilisieren
+
+2024.7.90.107 **01.03.2024**
+> fix [#9775](../issues/9775) AfterLoadWithID - Code Redundanz auflösen
+> fix [#9770](../issues/9770) Mission cachen
+
+2024.7.90.106 **01.03.2024**
+> neu [#9655](../issues/9655) ÖAMTC Wien: Zusatzurlaub Nachtschwerarbeit
+> fix [#9590](../issues/9590#issuecomment-1970805343) KUK: Schaltjahr bei Urlaubsberechnung berücksichtigen
+
+2024.7.90.105 **29.02.2024**
+> fix [#8693](../issues/8693) QML Client, Rückmeldung Abschluss und Lohn./Abw. übermitteln nicht wie gewollt
+
+2024.7.90.104 **29.02.2024**
+> fix [#9767](../issues/9767) Ansicht der PropertyGroups in ObjectEditor hat sich anscheinend geändert
+
+2024.7.90.103 **29.02.2024**
+> fix zu [#9740](../issues/9740#issuecomment-1971175332) Genehmigungsverfahren, "Genehmigen Direkt" als K/G am nächsten Tag vom 31.12. wurde nicht beim speichern genehmigt
+
+2024.7.90.102 **29.02.2024**
+> fix zu [#9740](../issues/9740#issuecomment-1970619116) Genehmigungsverfahren, "Genehmigen Direkt" als K/G am nächsten Tag vom 31.12. wurde nicht beim speichern genehmigt
+
+2024.7.90.101 **29.02.2024**
+> fix [#9765](../issues/9765) Zeitgeist: "Ersatz für" bereits vergeben trotz leer
+
+2024.7.90.100 **28.02.2024**
+> fix [#9762](../issues/9762) To-do Terminvorschlag für mehrere Teilnehmer einbuchen funktioniert nicht
+
+2024.7.90.99 **28.02.2024**
+> fix [#9717](../issues/9717) Planexport - Absturz beim export von ChangeLogEntry für PositionOfAccounts welches zuvor aktualisiert wurde durch RefreshRunningObjects
+
+2024.7.90.98 **28.02.2024**
+> fix [#9482](../issues/9482) ÖJAB: Von-bis Report Probleme
+
+2024.7.90.97 **28.02.2024**
+> fix [#9758](../issues/9758) Fehler beim Erledigen von To-dos
+
+2024.7.90.96 **28.02.2024**
+> fix [#9757](../issues/9757) QML - WZM (Muster über Dialog eingeben) K/G-Anzahl eintragen hat keine Auswirkung
+> fix zu [#9471](../issues/9471#issuecomment-1893774048) Linz BHS: Performance Jahresplan
+>> EnsureAllValid entfernt!
+
+2024.7.90.95 **27.02.2024**
+> neu [#9748](../issues/9748) Auftragsgruppe(Mission Control)
+
+2024.7.90.94 **27.02.2024**
+> neu [#9530](../issues/9530) SWÖ (BAGS): Mindest-Einsatzzeit bei Bereitschaft
+
+2024.7.90.93 **27.02.2024**
+> fix zu [#9738](../issues/9738) WebUI, keine Root verfügbar in ~WebApp bei ExpireSession
+
+2024.7.90.92 **27.02.2024**
+> fix [#9740](../issues/9740) Genehmigungsverfahren, "Genehmigen Direkt" als K/G am nächsten Tag vom 31.12. wurde nicht beim speichern genehmigt
+> fix [#9750](../issues/9750) Wunschplanungsbenutzer anlegen während Inaktivzeit funktionierte nicht
+
+2024.7.90.91 **27.02.2024**
+> fix [#9665](../issues/9665) Crash parallel einlesen
+> fix [#9738](../issues/9738) WebUI, keine Root verfügbar in ~WebApp bei ExpireSession
+> fix [#9744](../issues/9744) GetTypedExtensionProperty lifetime issue observer
+
+2024.7.90.90 **27.02.2024**
+> fix [#9752](../issues/9752) <code>ObjectTypeAlgorithm::EnsureVisiblePropertyTypesCacheForGroup</code> konnte nicht initialisierte Variablen verwenden
+> fix [#9749](../issues/9749) Zeitstempelverarbeitungsprotokoll, am Ultimo zugehörige Zeitstempel vom nächsten Tag fehlten
+
+2024.7.90.89 **26.02.2024**
+> fix [#9747](../issues/9747) 2 To-dos auf einem Auftrag zum selben Zeitpunkt verhindern
+
+2024.7.90.88 **26.02.2024**
+> fix [#9734](../issues/9734) AlexLogin - InstanceInfo::SetConfig platziert newconfig im falschen Verzeichnis
+
+2024.7.90.87 **22.02.2024**
+> fix [#9737](../issues/9737) QML UI, K/G InfoText war unten abgeschnitten => korrigiert, verwendet nun auch die gesamte verfügbare Breite, Höhe limitiert
+>> -> K/G Dialog, Planungseinheit + Planungscode Schaltflächen => Breite fixiert
+
+2024.7.90.86 **21.02.2024**
+> fix [#9731](../issues/9731) Cockpit App, Tag/Woche/Monatsansicht wurde nicht fertig geladen
+
+2024.7.90.85 **21.02.2024**
+> fix [#9728](../issues/9728) QML Web, Ausdruck Stundennachweis/Jahresplan via Kontextmenü Personal hat nicht funktioniert
+
+2024.7.90.84 **21.02.2024**
+> fix [#9569](../issues/9569) Kostenstelle: Bezeichnung im Konto-Report
+
+2024.7.90.83 **21.02.2024**
+> neu [#9727](../issues/9727) Konsole (von altem Zeitgeist) entfernt
+
+2024.7.90.82 **21.02.2024**  `merge` 2024.5.99.11
+
+2024.7.90.81 **20.02.2024**
+> fix [#9721](../issues/9721) Mission Control: Auftragssuche mit Manager
+
+2024.7.90.80 **20.02.2024**
+> neu [#9716](../issues/9716) + [#9713](../issues/9713) Reparatur-Modus für WebUI + QML UI hinzugefügt (erreichbar über Systemeinstellungen als <code>SUPERVISOR</code>)
+
+2024.7.90.79 **20.02.2024**
+> fix [#9615](../issues/9615) Mission Control: Tooltip läuft über
+
+2024.7.90.78 **20.02.2024**
+> fix [#9718](../issues/9718) WebUI, möglichen Absturz behoben wenn im Dienstplan der Monat gewechselt wurde
+> fix [#9720](../issues/9720) WebUI, Scrollbalken im Dienstplan funktionierten nicht mehr (Wt >= 4.9.0 => jQuery wurde entfernt)
+
+2024.7.90.77 **20.02.2024**  `merge` 2024.5.99.10
+
+2024.7.90.76 **19.02.2024**
+> fix [#9702](../issues/9702) QML UI, möglichen Absturz behoben wenn ein KontoReport ausgeführt wird und ein Jahresplan offen ist
+
+2024.7.90.75 **17.02.2024**
+> fix [#9638](../issues/9638) Zeitstreckenauswahl erweitern
+
+2024.7.90.74 **16.02.2024**
+> fix [#9701](../issues/9701) Label ergänzen
+
+2024.7.90.73 **16.02.2024**
+> fix [#9694](../issues/9694) QML UI, Sperren wurden nicht angekündigt
+> fix QML Linux, Konfiguration wurde nicht gesucht
+
+2024.7.90.72 **16.02.2024**
+> fix zu [#9697](../issues/9697) Webserver: Version "sofort" einspielen
+
+2024.7.90.71 **16.02.2024**
+> fix zu [#9697](../issues/9697) Webserver: Version "sofort" einspielen
+
+2024.7.90.70 **16.02.2024**  `merge` 2024.5.99.9
+
+2024.7.90.69 **16.02.2024**  `merge` 2024.5.99.8
+
+2024.7.90.68 **15.02.2024**
+> fix [#9697](../issues/9697) Webserver: Version "sofort" einspielen
+
+2024.7.90.67 **15.02.2024**  `merge` 2024.5.99.6
+
+2024.7.90.66 **15.02.2024**
+> Vorbereitung für [#9697](../issues/9697) Webserver: Version "sofort" einspielen
+
+2024.7.90.65 **15.02.2024**
+> fix [#9695](../issues/9695) QML UI, Eingabe von Sperren funktionierte nicht korrekt
+
+2024.7.90.64 **14.02.2024**
+> fix [#9696](../issues/9696) Ursprüngliche Aufgabe (.z.B) Hotline erhalten, wenn To-do dazu gebucht wird
+> fix [#9688](../issues/9688) CascadedResult zeigt nicht relevante To-do's
+> fix [#9678](../issues/9678#issuecomment-1943422317) To-do für 2 MA für neuen Auftrag eintragen hängt sich auf
+> fix [#9680](../issues/9680) To-do mit mehreren Mitarbeitern abrunden
+
+2024.7.90.63 **14.02.2024**
+> fix [#9642](../issues/9642) Webserver Handgriffe die Remotedesktop erfordern
+
+2024.7.90.62 **14.02.2024**
+> fix [#9693](../issues/9693) QML UI, Suchfeld für Navigator hinzugefügt
+
+2024.7.90.61 **14.02.2024**
+> fix [#9692](../issues/9692) Dienstplan z.B.: Wechsel Monatsansicht -> Wochenansicht erzeugt zwei Transitions
+
+2024.7.90.60 **14.02.2024**
+> QML UI, nicht verwendete integrierte Druckvorschau entfernt
+
+2024.7.90.59 **14.02.2024**
+> fix {{githubissue|9686 }} QML UI, ReferenceEdit -> zu langen Text abschneiden + ToolTip
+
+2024.7.90.58 **14.02.2024**
+> fix [#9687](../issues/9687) 2 RegDBs schlagen noch an in development
+
+2024.7.90.57 **13.02.2024**
+> fix [#9679](../issues/9679) WebUI, ObjectEditor funktionierte nicht mehr (Wt internal error, Wt 4.9.1 -> 4.9.2)
+
+2024.7.90.56 **13.02.2024**
+> fix [#9678](../issues/9678) To-do für 2 MA für neuen Auftrag eintragen hängt sich auf
+
+2024.7.90.55 **13.02.2024**
+> fix [#9673](../issues/9673) Re(f)(g)(x) DB Fehler in aktueller development
+> fix [#9676](../issues/9676) RegDBs Ried BHS
+
+2024.7.90.54 **13.02.2024**  `merge` 2024.5.99.5
+
+2024.7.90.53 **13.02.2024**
+> fix [#9668](../issues/9668) QML UI, Suche mit geänderter Ansicht + Alles Rückgängig löste Absturz aus (die 2te)
+
+2024.7.90.52 **13.02.2024**
+> fix [#9462](../issues/9462) Selbstbedienungsbenutzer sieht Planungscode in Dienst-/Jahresplan nur wenn er die Leseberechtigung dafür hat
+
+2024.7.90.51 **13.02.2024**
+> fix [#9672](../issues/9672) Static Build Linux behoben
+
+2024.7.90.50 **13.02.2024**
+> fix [#9674](../issues/9674) RefDBs: self kann nicht aufgelöst werden
+
+2024.7.90.49 **13.02.2024**
+> fix zu [#9664](../issues/9664) Auto-Testfehler development: Mission upgrade + Draw Tests
+
+2024.7.90.48 **12.02.2024**
+> neu [#9659](../issues/9659) Rechtes Ergebnis für Terminvorschlag ( = Situation ) besser mit Linkem ( = Vorschlag ) synchronisieren.
+
+2024.7.90.47 **12.02.2024**
+> fix [#9670](../issues/9670) QML Web: Vorherigen/Nächsten Monat in eigenem Tab öffnen war nicht implementiert
+
+2024.7.90.46 **12.02.2024**
+> revert [#9668](../issues/9668)
+
+2024.7.90.45 **12.02.2024**
+> fix [#9558](../issues/9558) ALEX-Mission Control: To-do für mehrere Mitarbeiter planen
+
+2024.7.90.44 **12.02.2024**
+> fix [#9668](../issues/9668) QML UI, Suche mit geänderter Ansicht + Alles Rückgängig löste Absturz aus
+
+2024.7.90.43 **12.02.2024**
+> fix [#9660](../issues/9660) Freier Zeitbereich wird nicht vorgeschlagen
+> fix [#9652](../issues/9652) ALEX-Mission Control: Zeitkonto "Verfügbar" rechnet falsch
+
+2024.7.90.42 **12.02.2024**
+> fix WASM build
+
+2024.7.90.41 **12.02.2024**
+> fix [#9663](../issues/9663) Hotline + Erfassung von Done's nicht mehr möglich
+> fix [#9667](../issues/9667) Auftrag OHNE To-dos hat falsches Ergebnis
+
+2024.7.90.40 **12.02.2024**
+> fix [#9664](../issues/9664) Auto-Testfehler development: Mission upgrade + Draw Tests
+> neu [#9642](../issues/9642) Webserver Handgriffe die Remotedesktop erfordern
+>> Modul löschen im Client/Server-Betrieb
+
+2024.7.90.39 **12.02.2024**
+> neu [#9637](../issues/9637) Zeitleisten Darstellung angepasst für Wochen- und Tagesansicht
+
+2024.7.90.38 **12.02.2024**
+> fix zu [#9622](../issues/9622) WASM, für Suche wurde Groß/Kleinschreibung unterschieden bei Umlauten
+
+2024.7.90.37 **11.02.2024**
+> fix [#9658](../issues/9658) Geplantes To-do wird mit Doppelclick 2 x eingebucht
+> fix [#9581](../issues/9581) To-do erledigen -> Ansicht muss neu ausgeführt werden
+
+2024.7.90.36 **11.02.2024**
+> fix tests für  [#9615](../issues/9615#issuecomment-1937528995) Mission Control: Tooltip läuft über, 2024.7.90.35
+
+2024.7.90.35 **11.02.2024**
+> fix [#9615](../issues/9615#issuecomment-1937528995) Mission Control: Tooltip läuft über
+
+2024.7.90.34 **11.02.2024**
+> fix [#9652](../issues/9652) ALEX-Mission Control: Zeitkonto "Verfügbar" rechnet falsch
+
+2024.7.90.33 **11.02.2024**
+> fix WASM build
+
+2024.7.90.32 **10.02.2024**
+> fix [#9621](../issues/9621) Kommt/Geht Dialog noch besser gegen "verlorene To-dos" absichern
+
+2024.7.90.31 **10.02.2024**
+> fix [#9629](../issues/9629#issuecomment-1937100268) Mission Control: Verlinkung zu Webkunden automatisch füllen, wenn Kennung schon erfasst
+
+2024.7.90.30 **10.02.2024**
+> fix [#9629](../issues/9629) Mission Control: Verlinkung zu Webkunden
+> fix WASM build
+
+2024.7.90.29 **10.02.2024** Mission.Control 
+> fix [#9657](../issues/9657) "Done" auf belegte Zeitstrecke buchen erzeugt "verlorenes To-do" #9657
+> fix [#9649](../issues/9649) ALEX-Mission Control: Wochentage anzeigen #9649
+> fix [#9641](../issues/9641) Aufteilung der Zeitbereiche unklar #9641
+> fix [#9648](../issues/9648) Done erfassen -> Fehlermeldung und aufhängen #9648
+> fix [#9638](../issues/9638) Zeitstreckenauswahl erweitern #9638
+> fix [#9627](../issues/9627) To-do wird zeitweise als verloren angezeigt #9627
+> fix [#9559](../issues/9559) für "Verlorenes To-do" Mitarbeiter merken #9559
+
+2024.7.90.28 **09.02.2024**
+> fix [#9645](../issues/9645) Anzahl Stammzugeteilte: Pro Bereich aufschlüsseln
+> fix [#9604](../issues/9604) Rechtschreibfehler Parameter bei Privatklinikum Döbling
+
+2024.7.90.27 **09.02.2024**
+> fix [#9654](../issues/9654) QML UI, Warnung für <code>finalCount</code> behoben die beim öffnen des Dienstplans kam
+
+2024.7.90.26 **09.02.2024**
+> fix [#9632](../issues/9632) QML UI, Werkzeuge in anderen Ansichten blieben selektiert wenn sich die Auswahl geändert hat
+
+2024.7.90.25 **09.02.2024**  `merge` 2024.5.99.4
+
+2024.7.90.24 **09.02.2024**
+> fix WASM type difference: std::max
+
+2024.7.90.23 **09.02.2024**
+> fix WASM build: missing include
+
+2024.7.90.22 **09.02.2024**
+> fix WASM build: missing include
+
+2024.7.90.21 **08.02.2024**  `merge` 2024.5.99.3
+
+2024.7.90.20 **08.02.2024**
+> [#7443](../issues/7443) Dienstplan öffnen parallel
+> [#9543](../issues/9543) Dienstplan öffnen parallel: nur für Win QML aktivieren 
+> [#9463](../issues/9463) KUK: K-Dashboard Performance Problem 
+> [#8407](../issues/8407) PermissionWorkflowUI: Aktualisierung langsam nach Einträgen
+
+2024.7.90.18 **08.02.2024**
+> [#9633](../issues/9633) QML UI, Uhrzeit Editor überarbeitet
+
+2024.7.90.17 **08.02.2024**
+> fix WASM build errors
+
+2024.7.90.16 **07.02.2024**
+> [#9647](../issues/9647) CascadedResult für alle Termine "Rund um den ausgewählten Vorschlag"
+
+2024.7.90.15 **07.02.2024**
+> [#9640](../issues/9640) Done/To-do auf bestehendes verschieben
+
+2024.7.90.14 **07.02.2024**
+> [#9447](../issues/9447) 7Up: Kontogruppe "Systemindikatoren" (mit Konto "DayErrorIndicator") anzeigen
+
+2024.7.90.13 **07.02.2024**
+> [#9612](../issues/9612) Mission Control: Auftrag ohne To-do
+
+2024.7.90.12 **07.02.2024**  `merge` 2024.5.99.2
+
+2024.7.90.11 **07.02.2024**
+> neu [#9634](../issues/9634) QML UI, Datum Dialog -> Gehe zu <code>Heute</code> Schaltfläche hinzugefügt
+
+2024.7.90.10 **07.02.2024**
+> neu [#9630](../issues/9630) QML UI, Navigator Einträge von <code>Anpassung</code> verschoben nach <code>Stammdaten</code>, <code>Anpassung</code> entfernt
+> fix [#9630](../issues/9630) <code>Aktiver Benutzer</code> + <code>TCX Modul</code> ist nicht mehr im Navigator sichtbar
+
+2024.7.90.9 **07.02.2024**
+> neu [#9631](../issues/9631) QML UI, <code>Verweise</code> entfernt aus Objekt-editor/suche Werkzeugleiste
+> neu [#9631](../issues/9631) QML UI, <code>Neu anlegen</code> zu Objektsuche Werkzeugleiste hinzugefügt
+> neu [#9631](../issues/9631) QML UI, <code>Protokoll öffnen</code> zu Objekteditor Werkzeugleiste hinzugefügt
+
+2024.7.90.8 **06.02.2024**
+> fix [#9635](../issues/9635) Verlauf für Properties ohne <code>TimelineIsValue</code> Intervalle absteigend sortieren
+
+2024.7.90.7 **06.02.2024**
+> fix [#9628](../issues/9628) "Done" für neuen Auftrag des Kunden: Option zum Abschließen des Auftrags
+
+2024.7.90.6 **06.02.2024**
+> fix [#9620](../issues/9620) Command auf Auftrag: Auftrag abschließen
+
+2024.7.90.5 **06.02.2024**
+> fix [#9626](../issues/9626) Kein Fehler bei fehlender Sicherung in TestSFTPBucketAccess
+
+2024.7.90.4 **05.02.2024**
+> fix [#9623](../issues/9623) Auftragssuche, Ergebnis "Keine Aktuellen Aufträge" -> Schrift CI-Gelb
+
+2024.7.90.3 **05.02.2024**
+> neu [#9622](../issues/9622) Kunde: neues Property "Weitere Suchbegriffe"
+
+2024.7.90.2 **05.02.2024**
+> neu [#9619](../issues/9619) QML UI, ReferenceEdit "Öffnen" zu Kontextmenü hinzugefügt
+
+2024.7.90.1 **05.02.2024**  `merge` 2024.5.99.1
+
+2024.7.90.0 **05.02.2024**
+> Init
+
+### [2024.06](../milestone/103) Mission Control
+
+2024.6.0.3 **11.03.2024**
+> fix [#8698](../issues/8698) Zeitgeist - heutigen Bedarf um 1 vermindern / erhöhen // Heute kein Bedarf
+
+2024.6.0.2 **06.03.2024**
+> fix [#9783](../issues/9783) Besetzungsreport: Anzeige fehlerhaft
+
+2024.6.0.1 **04.03.2024**
+> ALEX App 1.0.162
+> Cockpit App 0.0.202
+>> fix [#9723](../issues/9723) Zu langer Text bei <code>versendet an</code> verschob bearbeiten Schaltfläche außerhalb des angezeigten Bereichs
+>> fix [#9644](../issues/9644) <code>PathPropertyType</code> auf Apps <code>Ref< ></code>
+>> fix [#9742](../issues/9742) vor dem öffnen vom K/G Editor(und andere Editoren) versuchen Personal kurz zu sperren um verlorene Eingaben zu vermeiden
+>> new Neue Tageszeitauswahl wie bei QML UI
+>> workaround [#9771](../issues/9771) K/G <code>Leistungsempfänger</code> erst befüllen wenn der Auswahldialog geöffnet wird
+>> fix [#9772](../issues/9772) Erzeugung von ObjectModel´s reduziert
+>> fix [#9773](../issues/9773) <code>EditDayIntervalModel::refresh()</code> erzeugt wiederholt ObjectModel´s für TimeStamp Zombies welche nie verwendet wurden
+
+2024.6.0.0 **04.03.2024**
+> Release
+
+2024.5.99.11 **21.02.2024**
+> fix zu [#9715](../issues/9715) -> [#9725](../issues/9725) WebUI, Link für Ausdruck muss mehrfach aufrufbar sein (Beispiel: Chrome + Adobe Plugin , Link wird mehr als einmal aufgelöst)
+
+2024.5.99.10 **20.02.2024**
+> fix [#9715](../issues/9715) WebUI, Absturz behoben welcher aufgetreten ist beim beenden wenn davor der Wochenplandruck über Kalender oder der Ausdruck Monat im Jahresplan gemacht wurde
+>> (Zudem wurde der Benutzer auf <code>Benutzer für Webservice-Ausdruck von Dienstplan</code> geändert)
+
+2024.5.99.9 **16.02.2024**
+> fix TestAccountTypeLabels
+
+2024.5.99.8 **16.02.2024**
+> fix [#9160](../issues/9160) Aufgabenplanung - Aufgabe die nicht verplante Zeitbereiche füllt
+
+2024.5.99.7 **16.02.2024**  `merge` 2024.4.0.6
+
+2024.5.99.6 **15.02.2024**  `merge` 2024.4.0.5
+
+2024.5.99.5 **13.02.2024**  `merge` 2024.4.0.4
+
+2024.5.99.4 **09.02.2024**
+> fix [#9653](../issues/9653) SFTP aktive Sicherungen persistent verwalten
+
+2024.5.99.3 **07.02.2024**  `merge` 2024.4.0.3
+
+2024.5.99.2 **07.02.2024**  `merge` 2024.4.0.2
+
+2024.5.99.1 **05.02.2024**
+> ALEX App 1.0.160 + Cockpit App 0.0.200
+>> fix [#9576](../issues/9576) Mobile Apps funktionierten nicht mit Mission Control Plugin
+
+2024.5.99.0 **05.02.2024**
+> wird stabilisiert
+
+2024.5.90.99 **05.02.2024**
+> fix Test Build errors
+
+2024.5.90.98 **05.02.2024**
+> fix Linux build
+
+2024.5.90.97 **04.02.2024**
+> neu [#9513](../issues/9513) ALEX-Mission Control: Fahrzeit erfassen
+
+2024.5.90.96 **04.02.2024**
+> fix linux build
+
+2024.5.90.95 **04.02.2024**
+> neu [#9606](../issues/9606) ALEX-Mission Control: Suche "Termine suchen": feinere Auswahlmöglichkeit der Beginn-Zeit (Stunden? Halbe Stunden?) nötig
+
+2024.5.90.94 **04.02.2024**
+> fix [#9585](../issues/9585) ALEX-Mission Control: To-dos für Tag anzeigen + Möglichkeiten zum direkt eintragen
+
+2024.5.90.93 **04.02.2024**
+> fix [#9601](../issues/9601) Fehler in der Berechnung der Schwerarbeitsverordnung
+
+2024.5.90.92 **04.02.2024**
+> fix [#9584](../issues/9584) ALEX-Mission Control: Auftrag abschließen und in "Grün" darstellen
+>> Das sogenannte "Mission Accomplished" Feature ;-)
+
+2024.5.90.91 **02.02.2024**
+> fix [#9584](../issues/9584) ALEX-Mission Control: To-do mit Termin = Bestätigt planen
+
+2024.5.90.90 **02.02.2024**  `merge` 2024.3.99.15
+
+2024.5.90.89 **02.02.2024**
+> fix WASM and Linux Build
+
+2024.5.90.88 **01.02.2024**
+> neu [#9584](../issues/9584) ALEX-Mission Control: Bearbeitung eines To-dos im Kommt/Geht Fenster sperren
+
+2024.5.90.87 **01.02.2024**
+> neu [#9570](../issues/9570) ALEX-Mission Control: neues Textfeld im Auftrag für Teamleader-Deal
+
+2024.5.90.86 **01.02.2024**
+> fix [#9594](../issues/9594) QML UI, Multiline Text in Record, einzeiliger Text wurde nicht angezeigt
+> fix [#9598](../issues/9598) QML UI, Text bearbeiten Dialog funktionierte nicht mehr
+
+2024.5.90.85 **01.02.2024**
+> fix [#9582](../issues/9582) ALEX-Mission Control: Verlorenes To-do aus Suche löschen
+> fix [#9583](../issues/9583) ALEX-Mission Control: Verlorenes To-do aus Suche umplanen
+> fix [#9580](../issues/9580) ALEX-Mission Control: Verlorene To-dos richtig handeln
+
+2024.5.90.84 **01.02.2024**
+> fix [#9566](../issues/9566) KUK: Genehmigungsverfahren - Anträge nur im Beginn-Monat sichtbar
+
+2024.5.90.83 **01.02.2024**
+> fix ALEX-Mission Control: "Mitarbeiter" -> "Personal"
+
+2024.5.90.82 **01.02.2024**
+> fix [#9592](../issues/9592) ALEX-Mission Control: "Done" für neuen Auftrag: Eingabemöglichkeit für Bezeichnung des neuen Auftrags fehlt
+
+2024.5.90.81 **01.02.2024**  `merge` 2024.3.99.13
+
+2024.5.90.80 **01.02.2024**
+> fix [#9588](../issues/9588) QML UI, Objektsuche -> Auswahl wurde ignoriert
+
+2024.5.90.79 **31.01.2024**
+> fix [#9589](../issues/9589) ALEX-Mission Control: Suche "Termin für ganzen Tag": Datum fehlt
+
+2024.5.90.78 **31.01.2024**
+> fix [#9587](../issues/9587) mehrere To-dos auf einmal löschen
+> fix Typo "Termisuche"
+
+2024.5.90.77 **31.01.2024**
+> fix [#9579](../issues/9579) QML UI, Mehrzeiliger Text in Suchergebnis konnte in andere Zellen überlaufen
+
+2024.5.90.76 **31.01.2024**
+> fix [#9508](../issues/9508) QML UI, Suchergebnis drucken funktionierte nicht
+> fix [#9574](../issues/9574) QML UI, Schaltfläche nicht mit "Kontextmenü" darstellen wenn keine sichtbaren Einträge vorhanden
+
+2024.5.90.75 **31.01.2024**
+> fix Linux gcc compile error
+
+2024.5.90.74 **30.01.2024**
+> fix EmbeddedTextAreaPropertyValueHandlerModel build errors
+
+2024.5.90.73 **30.01.2024**
+> fix build errors
+
+2024.5.90.72 **30.01.2024**
+> fix [#9564](../issues/9564) ALEX-Mission Control: Auftragsabfrage um Zeitraum erweitern
+
+2024.5.90.71 **30.01.2024**
+> fix [#9572](../issues/9572) ALEX-Mission Control: To-do Abfrage, Aufgabe für 'Termine' nicht sichtbar
+
+2024.5.90.70 **30.01.2024**
+> fix [#9563](../issues/9563) ALEX-Mission Control: Termine und To-dos Suche, "heute" eliminieren
+
+2024.5.90.69 **30.01.2024**
+> fix [#9565](../issues/9565) ALEX-Mission Control: Termine und To-dos DefaultObjectTypeCommand
+
+2024.5.90.68 **30.01.2024**
+> neu [#9526](../issues/9526) QML UI, Eingebettete mehrzeilige Eingabefelder implementiert
+
+2024.5.90.67 **29.01.2024**
+> fix ALEX-Mission Control: Teamleader Erstimport
+>> richtige Fehlermeldungen
+>> fix bug Import Aufgaben
+>> Aufgaben für "Wartung" werden unter eigenen Auftrag "Hotline-Anfrage " + Aufgabentext gebucht
+>> Aufgaben werden an Plan "Steyr" gebunden
+
+2024.5.90.66 **29.01.2024**  `merge` 2024.3.99.12
+
+2024.5.90.65 **29.01.2024**
+> fix [#9194](../issues/9194) Ersatzvorschlag bei Kombi-Projekt nach Berufsgruppen filtern
+
+2024.5.90.64 **29.01.2024**
+> fix [#9555](../issues/9555) QML Web, Oberfläche wurde unabsichtlich als Fenster dargestellt was diverse Probleme auslöste
+
+2024.5.90.63 **29.01.2024**
+> fix [#9550](../issues/9550) Mondi Neusiedler - ALEX-Benutzer mit DIENSTPLAN LESEN (EINGESCHRÄNKT) darf im Von/Bis-Report Abwesenheiten einsehen.
+
+2024.5.90.62 **29.01.2024**
+> fix [#9477](../issues/9477) Komische Darstellung beim Zeichnen von Task
+
+2024.5.90.61 **28.01.2024**
+> fix SFTP-Backup Errors
+
+2024.5.90.60 **27.01.2024**
+> neu [#9539](../issues/9539) ALEX-Mission Control: Aufgabe(ColorMarker) kann von To-do parallell bebucht werden
+> neu [#9553](../issues/9553) ALEX-Mission Control: Aufgabe(ColorMarker) wird durch MissionControl verwaltet
+
+2024.5.90.59 **26.01.2024**
+> fix [#9526](../issues/9526) QML UI, Mehrzeilige Eingaben vereinheitlicht
+> fix [#9552](../issues/9552) QML Win, Login öffnet sich maximiert wie in Web
+
+2024.5.90.58 **26.01.2024**
+> fix [#9551](../issues/9551) ALEX-Mission Control: Link für E-Mail Label am Kunden
+
+2024.5.90.57 **26.01.2024**
+> fix [#9547](../issues/9547) Anzeige der Kostenstellen anders
+
+2024.5.90.56 **25.01.2024**
+> neu [#9549](../issues/9549) ALEX-Mission Control: Link für Sammelissue eines Auftrags + Command 'Auftragsissue anzeigen' an Auftrag, To-Do
+
+2024.5.90.55 **25.01.2024**
+> neu [#9548](../issues/9548) QML Web, "Die Sitzung ist abgelaufen ..." -> Schaltfläche für Login hinzugefügt
+
+2024.5.90.54 **24.01.2024**
+> fix [#9545](../issues/9545) ALEX-Mission Control: Bereinigung
+
+2024.5.90.53 **24.01.2024**  `merge` 2024.3.99.11
+
+2024.5.90.52 **23.01.2024**
+> fix [#9536](../issues/9536) ALEX-Mission Control: Offene Punkte
+
+2024.5.90.51 **23.01.2024**
+> neu [#9479](../issues/9479) <code>Bfx.Abstract.Model.DB.FileConnection</code> entfernt
+
+2024.5.90.50 **23.01.2024**
+> fix [#9479](../issues/9479) QML Web, möglichen Absturz bei "Sitzung abgelaufen" behoben
+
+2024.5.90.49 **23.01.2024**
+> fix [#8147](../issues/8147) Dresden, elektronische Arbeitsunfähigkeitsbescheinigung Loga
+
+2024.5.90.48 **22.01.2024**
+> fix ObjectTypeCommandUI.cpp PrepareParameter
+
+2024.5.90.47 **22.01.2024**
+> neu [#9489](../issues/9489#issuecomment-1904313525) ALEX-Mission Control: Ad hoc "Done" & "To-do", Funktionen auf "To-Do" für weitere Vorgehensweise und Protokollierung
+
+2024.5.90.46 **22.01.2024**
+> fix zu [#9489](../issues/9489#issuecomment-1904313525) ALEX-Mission Control: Ad hoc "Done" & "To-do"
+>> HandleObjectTypeCommand verfeinert & UIWatchForResultCo eingeführt um Plausibilitätsprüfungen ergonomischer zu handeln
+
+2024.5.90.45 **22.01.2024**
+> fix [#9466](../issues/9466) QML UI, Adhoc Bedarf bearbeiten -> Felder waren zu breit
+
+2024.5.90.44 **22.01.2024**
+> fix [#9314](../issues/9314) Linz, BHS - Ausdruck Besetzungsreport ohne Unterbesetzung
+
+2024.5.90.43 **22.01.2024**  `merge` 2024.3.99.10
+
+2024.5.90.42 **22.01.2024**
+> fix [#9467](../issues/9467) "Ersatzruhe" Konten in falscher Gruppe
+
+2024.5.90.41 **22.01.2024**  `merge` 2024.3.99.9
+
+2024.5.90.40 **22.01.2024**
+> fix [#9528](../issues/9528) QML UI, Fehler beim abbrechen von <code>Eigenschaft importieren</code> behoben
+
+2024.5.90.39 **22.01.2024**
+> neu [#9527](../issues/9527) QML UI Multiline PropertyEditor: funktionierender Prototyp
+
+2024.5.90.38 **22.01.2024**
+> fix Linux/WASM build error 2
+
+2024.5.90.37 **22.01.2024**
+> fix Linux/WASM build error
+
+2024.5.90.36 **21.01.2024**
+> fix MissionControl, Auftragssuche mit Matchcode läuft bei "Eingabe" weg   
+
+2024.5.90.35 **21.01.2024**
+> fix [#9523](../issues/9523) OutputBox für Coroutinen fit machen
+
+2024.5.90.34 **21.01.2024**
+> neu [#9523](../issues/9523) OutputBox für Coroutinen fit machen
+
+2024.5.90.33 **21.01.2024**
+> MissionClient.cpp convert to utf8
+
+2024.5.90.32 **21.01.2024**
+> neu [#9281](../issues/9281) Hanusch Pflege: Stundennachweis Zeilenumbruch
+
+2024.5.90.31 **21.01.2024**
+> revert 2024.5.90.27 
+
+2024.5.90.30 **20.01.2024**
+> neu [#9524](../issues/9524) Continuation::GetSyncResult()
+
+2024.5.90.29 **20.01.2024**
+> neu [#9504](../issues/9504) OK in ObjectBrowseResult -> ObjectTypeDefaultCommand ausführen
+> neu [#9522](../issues/9522) Neue ObjectTypeCommand::Result Variante 'Retry' #9522
+
+2024.5.90.28 **19.01.2024**
+> fix [#9517](../issues/9517) ALEX-Mission Control: Begriffe vereinheitlichen - Auftragstyp = Projektplanvorlage = Planvorlage
+> neu [#9489](../issues/9489#issuecomment-1900247418) ALEX-Mission Control: Ad hoc "Done" & "To-do: auf Wunsch auch neuen Auftrag mit erzeugen
+> fix [#9498](../issues/9498) ALEX Mission Control: Matchcode Suche für "Aufträge" fehlerhaft
+>> neu: wenn für Matchcode Kunde aber kein Auftrag gefunden wird, dummy Zeile, damit mit Ad hoc To do/Done + neuer Auftrag gestartet werden kann.
+
+2024.5.90.27 **19.01.2024**
+> fix [#9518](../issues/9518) Server: Fehler wenn Adresse bereits gebunden.
+
+2024.5.90.26 **18.01.2024**
+> neu [#9489](../issues/9489#issuecomment-1898801625) ALEX-Mission Control: Ad hoc "Done" & "To-do": To-do für neuen Auftrag dieses Kunden planen
+> fix [#9514](../issues/9514) ALEX-Mission Control - Tippfehler
+
+2024.5.90.25 **18.01.2024**
+> neu [#9507](../issues/9507) ALEX-Mission Control: Erstimport Kunden #9507
+> neu [#9511](../issues/9511) ALEX-Mission Control: Aktive Aufträge via "TL-Erstimport" anlegen
+
+2024.5.90.24 **18.01.2024**
+> rückgängig [#9512](../issues/9512) ALEX-Mission Control: "To-Do hinzufügen" für ganzen Tag funktioniert nicht
+
+2024.5.90.23 **18.01.2024**
+> rückgängig [#9486](../issues/9486#issuecomment-1898480360) ALEX-Mission Control: Termine einbuchen kann beliebig oft erfolgen
+
+2024.5.90.22 **18.01.2024**
+> fix [#9503](../issues/9503) ALEX-Mission Control: Abstand zu vorigem .. bei Wochen falsch
+
+2024.5.90.21 **18.01.2024**  `merge` 2024.3.99.8
+
+2024.5.90.20 **17.01.2024**
+> fix [#9500](../issues/9500) Absturz bei Zombie ComputationTreeStep in LRU
+
+2024.5.90.19 **16.01.2024**
+> WIP [#9489](../issues/9489) ALEX-Mission Control: "Done" erfassen
+
+2024.5.90.18 **16.01.2024**
+> fix [#9491](../issues/9491) ALEX-Mission Control: "verlorene" To dos in Suchergebnissen anzeigen
+
+2024.5.90.17 **16.01.2024**
+> fix [#9492](../issues/9492) ALEX-Mission Control: Auftrag für Kunde anlegen
+
+2024.5.90.16 **16.01.2024**
+> fix [#9486](../issues/9486) ALEX-Mission Control: Termine einbuchen kann beliebig oft erfolgen
+
+2024.5.90.15 **16.01.2024**  `merge` 2024.3.99.7
+
+2024.5.90.14 **15.01.2024**  `merge` 2024.3.99.6
+
+2024.5.90.13 **11.01.2024**  `merge` 2024.3.99.5
+
+2024.5.90.12 **11.01.2024**  `merge` 2024.3.99.4
+
+2024.5.90.11 **11.01.2024**
+> neu [#9342](../issues/9342) "Personal Info" erweitern um den Stichtag der Anspruchszeilen
+
+2024.5.90.10 **10.01.2024**
+> fix [#9474](../issues/9474) MissionControl Erstimport (Wartungs)-Aufträge
+
+2024.5.90.9 **09.01.2024**
+> fix [#9432](../issues/9432) Linz, BHS (Hämatologie) - Refresh Problem bei WZM beenden
+
+2024.5.90.8 **09.01.2024**
+> <code>Bfx.Alex.MissionControl.Model.dll</code> missing in deploy
+
+2024.5.90.7 **09.01.2024**  `merge` 2024.3.99.3
+
+2024.5.90.6 **08.01.2024**
+> fix WASM Build
+
+2024.5.90.5 **08.01.2024**
+> fixes zu [#9389](../issues/9389) Alex Mission Control Plugin
+
+2024.5.90.4 **08.01.2024**
+> [#9465](../issues/9465) Email Adressen trimmen vor Verwendung in CSMTP
+
+2024.5.90.3 **08.01.2024**  `merge` 2024.3.99.1
+
+2024.5.90.2 **08.01.2024**
+> [#9389](../issues/9389) Alex Mission Control Plugin
+
+2024.5.90.1 **08.01.2024**
+> Init
+
+### [2024.04](../milestone/102)
+
+2024.4.0.6 **16.02.2024**
+> cherry pick [#9653](../issues/9653) SFTP aktive Sicherungen persistent verwalten
+
+2024.4.0.5 **15.02.2024**
+> fix: [#9703](../issues/9703) Seltenen Serverabsturz behoben
+
+2024.4.0.4 **13.02.2024**
+> fix: [#9677](../issues/9677) WebUI, Editieren von Objekt welches nicht vom Typ <code>Object</code> war führte zu Absturz
+
+2024.4.0.3 **08.02.2024**
+> fix: [#9651](../issues/9651) <code>WithDerivedProperties</code> fehlte auf <code>AttendanceRecorderDevice</code> + <code>Material</code>
+
+2024.4.0.2 **07.02.2024**
+> fix: [#9639](../issues/9639) Linz, BHS - Fehlermeldung
+
+2024.4.0.1 **07.02.2024**
+> revert: #8040
+> fix: [#9636](../issues/9636) WPK: Lohnarten fehlen mit neuer master-Version
+
+2024.4.0.0 **05.02.2024**
+> Release
+
+2024.3.99.15 **02.02.2024**
+> fix: [#9597](../issues/9597) Stp. Linz ÖAMTC OÖ: Nachhängen bei 96% -> IsBugfix7589Active
+
+2024.3.99.14 **02.02.2024**
+> fix: [#9600](../issues/9600) SFTP: Sicherungen von nicht mehr verwendeten Instanzen archivieren
+
+2024.3.99.13 **01.02.2024**
+> upgrade auf vc++ 17.8.6
+
+2024.3.99.12 **29.01.2024**
+> fix: [#9562](../issues/9562) Cockpit App, <code>IClient != Plan</code> im K/G erfassen oder zu stempeln funktionierte nicht
+
+2024.3.99.11 **24.01.2024**  `merge` 2024.2.0.5
+
+2024.3.99.10 **22.01.2024**
+> 2024.3.90.1 und Folgeänderungen Rückgängig gemacht
+> fix: [#9481](../issues/9481) User werden automatisch ausgeloggt: Problem mit neuem Server
+
+2024.3.99.9 **22.01.2024**
+> fix: [#6184](../issues/6184) Hanusch Pflege: Feiertagsregelung
+
+2024.3.99.8 **18.01.2024**  `merge` 2024.2.0.4
+
+2024.3.99.7 **15.01.2024**
+> fix: [#9484](../issues/9484) SALK - Schnittstelle SAP-BI Planungscodekonten
+
+2024.3.99.6 **15.01.2024**
+> fix: [#9481](../issues/9481) User werden automatisch ausgeloggt: Problem mit neuem Server
+
+2024.3.99.5 **11.01.2024**  `merge` 2024.2.0.3
+
+2024.3.99.4 **11.01.2024**  `merge` 2024.2.0.2
+
+2024.3.99.3 **09.01.2024**
+> [fix build error](../commit/443b92fc15ab6dcebcd91bf8bc76c061cec83b62)
+
+2024.3.99.2 **08.01.2024**
+> fix: [#6184](../issues/6184) Hanusch Pflege: Feiertagsregelung
+
+2024.3.99.1 **08.01.2024**  `merge` 2024.2.0.1
+
+2024.3.99.0 **08.01.2024**
+> Stabilisieren
+
+2024.3.90.73 **05.01.2024**
+> nur deploy
+
+2024.3.90.72 **05.01.2024**  `merge` 2024.1.99.24
+
+2024.3.90.71 **05.01.2024**
+> fix: [#9460](../issues/9460) Zeitgeist - Linz, BHS - Horizontale Dienstmuster für Wissensbasis
+
+2024.3.90.70 **05.01.2024**
+> fix: [#9461](../issues/9461) Fehler beim Genehmigen aus "Query"
+
+2024.3.90.69 **05.01.2024**  `merge` 2024.1.99.23
+
+2024.3.90.68 **04.01.2024**
+> fix: [#9452](../issues/9452) Zeitgeist (Linz, BHS) - Aufnahmetage & horizontale Dienstmuster entfernen
+
+2024.3.90.67 **04.01.2024**
+> fix: [#9454](../issues/9454) Absturz bei Muster übernehmen wenn Eintritt unter der Woche 
+
+2024.3.90.66 **03.01.2024**
+> fix: [#7325](../issues/7325#issuecomment-1875272769) Hanusch Pflege: Teilurlaubstage Umbuchen, Fehlerbehandlung auch für Eingaben am Monat bei falschen Umbuchungen 
+
+2024.3.90.65 **03.01.2024**
+> fix: [#9450](../issues/9450) Bfx.Alex.Zeitgeist.UI build kaputt
+
+2024.3.90.64 **03.01.2024**
+> fix: [#9449](../issues/9449) Absturz: at.br.jfj bei SelectErrorMarkerPlanSymbol
+
+2024.3.90.63 **03.01.2024**
+> fix: [#9448](../issues/9448) QML UI, Warnungen die beim aktualisieren vom Navigator kommen konnten behoben
+
+2024.3.90.62 **02.01.2024**
+> fix: [#9410](../issues/9410) QML UI, Konto-Report Abstürze behoben
+> fix: [#9444](../issues/9444) Doppeltes befüllen des KontoReports behoben für bestimmte Umstände
+
+2024.3.90.61 **02.01.2024**
+> fix: [#9443](../issues/9443) Möglichen Absturz K/G bearbeiten im Jahresplan behoben
+
+2024.3.90.60 **02.01.2024**
+> neu: [#9229](../issues/9229) Stundennachweis: Aufteilung der K/G-Zeitbereiche nicht schlüssig
+
+2024.3.90.59 **29.12.2023**
+> neu: [#9412](../issues/9412) QML UI, Alles rückgängig mit Fortschrittsbalken
+> fix: [#9442](../issues/9442) QML UI, Nach alles Rückgängig war Wiederholen Schaltfläche nicht inaktiv
+
+2024.3.90.58 **27.12.2023**
+> fix: [#9436](../issues/9436) <code>Kommt/Geht bearbeiten</code> konnte über Mehrfachselektion für Personal ohne Stammzuteilung geöffnet werden -> Absturz
+
+2024.3.90.57 **20.12.2023**
+> try fix: [#9424](../issues/9424) ConnectDie schlägt an auf Linux mit letzter development
+
+2024.3.90.56 **20.12.2023**
+> fixe: [#9428](../issues/9428) Zeitgeist: 'Vertikale Dienstmuster bearbeiten (ALT)' entfernen
+
+2024.3.90.55 **20.12.2023**  `merge` 2024.1.99.22
+
+2024.3.90.54 **20.12.2023**
+> fixes zu: [#7325](../issues/7325) Hanusch Pflege: Teilurlaubstage Umbuchen
+> fixes zu: [#7369](../issues/7369) Hanusch Pflege: Schichtzulage ohne gewisse Schemen + Sonderabrechnung benötigt
+
+2024.3.90.53 **20.12.2023**
+> fix zu [#9226](../issues/9226) ALEX-Server mit boost::beast implementieren
+> fix [#9396](../issues/9396) RefgxDBs stürzen ab
+
+2024.3.90.52 **19.12.2023**  `merge` 2024.1.99.21
+
+2024.3.90.51 **19.12.2023**
+> fix [#9418](../issues/9418) QML UI (WebUI?), in WinUI kam Fehlermeldung die im QML UI verloren ging
+
+2024.3.90.50 **19.12.2023**  `merge` 2024.1.99.20
+
+2024.3.90.49 **19.12.2023**
+> revert 2024.3.90.48 
+
+2024.3.90.48 **18.12.2023**
+> try fix [#9396](../issues/9396) RefgxDBs stürzen ab
+
+2024.3.90.47 **15.12.2023**
+> fix WASM build
+
+2024.3.90.46 **15.12.2023**
+> fix [#9378](../issues/9378) API-Key nur bei "zu sichernden" HTTP-Requests checken
+> fix [#7240](../issues/7240) Wt - WebApiServer - Requests die eine Anmeldung durchführen sind ein Problem
+
+2024.3.90.45 **15.12.2023**
+> fix [#9228](../issues/9228) Hanusch Pflege: Arbeitszeitreduktion AZR
+
+2024.3.90.44 **14.12.2023**
+> neu: <code>TheDuck</code> kann sich nun über Slack mitteilen
+
+2024.3.90.43 **14.12.2023**  `merge` 2024.1.99.19
+
+2024.3.90.42 **14.12.2023**
+> fix [#8179](../issues/8179) Ansichten beim Verfügbaren Personal sind für Dienstplaner nicht ersichtlich
+
+2024.3.90.41 **14.12.2023**  `merge` 2024.1.99.18
+
+2024.3.90.40 **13.12.2023**
+> fix zu: [#7325](../issues/7325#issuecomment-1854177211) Hanusch Pflege: Teilurlaubstage Umbuchen
+
+2024.3.90.39 **13.12.2023**
+> fix: [#9290](../issues/9290) QML UI, Suche => Spaltenbreite anpassen sollte sich jetzt mehr verhalten wie in WinUI Classic
+
+2024.3.90.38 **13.12.2023**  `merge` 2024.1.99.17
+
+2024.3.90.37 **13.12.2023**
+> fix zu: [#7325](../issues/7325#issuecomment-1854046029) Hanusch Pflege: Teilurlaubstage Umbuchen
+
+2024.3.90.36 **13.12.2023**
+> fix: [#9395](../issues/9395) Auto tests auf Linux schlagen an
+
+2024.3.90.35 **12.12.2023**
+> fix WASM build
+
+2024.3.90.34 **12.12.2023**
+> neu: [#9366](../issues/9366) QML UI, Jahresplan: vorige / nächste von ToolBar in Header verschoben
+
+2024.3.90.33 **12.12.2023**  `merge` 2024.1.99.14
+
+2024.3.90.32 **12.12.2023**
+> neu: [#9248](../issues/9248) Hanusch Pflege: neue Text- / Datumsfelder im Personalstamm
+
+2024.3.90.31 **12.12.2023**
+> fix zu: [#7325](../issues/7325#issuecomment-1851751624) Hanusch Pflege: Teilurlaubstage Umbuchen
+
+2024.3.90.30 **12.12.2023**
+> fix zu: [#7369](../issues/7369#issuecomment-1851654481) Hanusch Pflege: Schichtzulage ohne gewisse Schemen + Sonderabrechnung benötigt
+
+2024.3.90.29 **12.12.2023**  `merge` 2024.1.99.13
+
+2024.3.90.28 **12.12.2023**
+> fix: [#9350](../issues/9350) QML UI, Elemente konnten mehrfach in Legende angezeigt werden
+
+2024.3.90.27 **11.12.2023**  `merge` 2024.1.99.12
+
+2024.3.90.26 **11.12.2023**  `merge` 2024.1.99.11
+
+2024.3.90.25 **11.12.2023**  `merge` 2024.1.99.10
+
+2024.3.90.24 **11.12.2023**  `merge` 2024.1.99.9
+
+2024.3.90.23 **11.12.2023**
+> fix Linux build
+
+2024.3.90.22 **07.12.2023**
+> fix zu: [#9381](../issues/9381#issuecomment-1845461602) Öamtc Wien: Fehlermeldung beim Speichern bei User Nitsch durch direktes Genehmigen
+
+2024.3.90.21 **07.12.2023**  `merge` 2024.1.99.8
+
+2024.3.90.20 **07.12.2023**
+> fix: [#9376](../issues/9376) KUK: Testsystem kann mit development nicht mehr geöffnet werden
+
+2024.3.90.19 **07.12.2023**  `merge` 2024.1.99.7
+
+2024.3.90.18 **06.12.2023**  `merge` 2024.1.99.6
+
+2024.3.90.17 **06.12.2023**
+> fix: [#9371](../issues/9371) Zeitgeist hängt beim Ausführen
+> fixes zu: [#7350](../issues/7350#issuecomment-1842859715) {{githubissue|7350|1841130909|}} Hanusch Pflege: Spezielle Berechnung für Überwiegend Nachtarbeit
+
+2024.3.90.16 **06.12.2023**
+> fix: [#9210](../issues/9210) Fehlermeldung "ist veraltet und kann daher nicht gelockt werden" um Hinweis erweitern
+
+2024.3.90.15 **06.12.2023**  `merge` 2024.1.99.5
+
+2024.3.90.14 **06.12.2023**
+> fix WASM build
+
+2024.3.90.13 **06.12.2023**  `merge` 2024.1.99.4
+
+2024.3.90.12 **05.12.2023**
+> intern: [#9361](../issues/9361) ConstructZombie global
+
+2024.3.90.11 **05.12.2023**
+> fix zu: [#7350](../issues/7350#issuecomment-1839442006) Hanusch Pflege: Spezielle Berechnung für Überwiegend Nachtarbeit
+
+2024.3.90.10 **05.12.2023**  `merge` 2024.1.99.2
+
+2024.3.90.9 **05.12.2023**
+> fix: [#9364](../issues/9364) HTTPRequestHandler am Server müssen Speichern können!
+> fix: [#9363](../issues/9363) Sicherungen im CRM nicht aktuell
+
+2024.3.90.8 **04.12.2023**
+> fix missing Includes GetServerDateAndTime
+
+2024.3.90.7 **04.12.2023**  `merge` 2024.1.99.1
+
+2024.3.90.6 **04.12.2023**
+> fix Boost.Beast Includes für WASM
+
+2024.3.90.5 **04.12.2023**
+> fix zu: {{githubissue|issues|1838706525}} Hanusch Pflege: Spezielle Berechnung für Überwiegend Nachtarbeit
+
+2024.3.90.4 **04.12.2023**
+> fix WASM build error
+
+2024.3.90.3 **04.12.2023**
+> fix WASM build errors/warnings
+
+2024.3.90.2 **04.12.2023**
+> neu: [#9300](../issues/9300) Zeitgeist: Reihenfolge innerhalb von Dienstblöcken
+> fix: [#9258](../issues/9258) dynamic properties auf Object local halten
+> fix: [#9265](../issues/9265) derived properties auf Object local halten
+> fix: [#9267](../issues/9267) RootObject und RootProperties trennen
+
+2024.3.90.1 **04.12.2023**
+> neu: [#9226](../issues/9226) ALEX-Server mit boost::beast implementieren
+> neu: [#8514](../issues/8514) Verbesserungen HTTP-Server
+> neu: [#9274](../issues/9274) WASM bereitstellen mit ModelServer
+> fix: [#4173](../issues/4173) Server, use after free BaseStream/DetectStream
+> fix: [#1884](../issues/1884) Alex Server - Model Port, Timeout für Verbindungen die nur offen gehalten werden
+> fix: [#9339](../issues/9339) Bfx.GetDependencies ASSERT( visual studio version ) 
+> fix: [#9306](../issues/9306) KUK - Lizenzierung nicht eindeutig
+
+2024.3.90.0 **04.12.2023**
+> Init
+
+### [2024.02](../milestone/95) QML Muster über Dialog, QueryBSONRequest
+
+2024.2.0.5 **24.01.2024**
+> fix: [#9540](../issues/9540) WebUI, K/G Editor via Esc-Taste schließen führte zu Absturz wenn Dialog mehr als einmal aktualisiert wurde
+
+2024.2.0.4 **18.01.2024**
+> fix: [#9483](../issues/9483) ÖAMTC Wien: Sperre durch Selbstbediener, wenn dieser nicht speichern kann
+
+2024.2.0.3 **11.01.2024**
+> Cockpit App 0.0.198
+>> neu: <code>app://open.bfx.alex.employee.cockpit</code> öffnet App
+
+2024.2.0.2 **11.01.2024**
+> ALEX App 1.0.158 + Cockpit App 0.0.196
+>> neu: QueryBSONRequest verbessert Performance von Apps (z.B.: Dauer Login)
+>> fix: [#9475](../issues/9475) QueryBSONRequest: Neue Apps mit altem Server hätte Probleme gemacht
+>> fix: [#8040](../issues/8040) <code>PropertyTypePath</code> geändert auf <code>Ref< IPropertyType ></code> um mögliche Serveranfragen wegen vorzeitigem auflösen der Referenz zu sparen
+
+
+2024.2.0.1 **08.01.2024**
+> fix: [#9458](../issues/9458) Linz, BHS - Hämatologie - Bedarf erhöhen
+> fix: [#9441](../issues/9441) Tagesaufgabe löschen durch erneutes Eintragen
+
+2024.2.0.0 **08.01.2024**
+> Release
+
+2024.1.99.24 **05.01.2024**
+> fix: [#9464](../issues/9464) Absturz Login von SmartPlanPrint Link
+
+2024.1.99.23 **05.01.2024**
+> try fix: [#9408](../issues/9408) ÖAMTC Wien: 2 Mal Ausfall WebUI
+
+2024.1.99.22 **20.12.2023**
+> fix: [#9416](../issues/9416) ÖAMTC Wien: Anträge Genehmigungsverfahren nicht bearbeitbar
+
+2024.1.99.21 **19.12.2023**  `merge` 2023.24.0.6
+
+2024.1.99.20 **19.12.2023**  `merge` 2023.24.0.5
+
+2024.1.99.19 **14.12.2023**
+> fix: [#9405](../issues/9405) <code>Bfx.Alex.SmartPlanPrint.Model</code>-Daemon hat CPU unnötig belastet
+
+2024.1.99.18 **14.12.2023**
+> fix: [#9374](../issues/9374) Retry Mechanismus für Deploy wenn AWS-Upload fehlschlägt
+
+2024.1.99.17 **13.12.2023**
+> fix: [#9335](../issues/9335) Linz BHS: Hämatologie: Refresh Problem monatsübergreifend
+
+2024.1.99.16 **13.12.2023**
+> fix: [#9399](../issues/9399) BHS Linz: Besetzung neu aufbauen nötig
+
+2024.1.99.15 **13.12.2023**
+> fix: [#9381](../issues/9381) Öamtc Wien: Fehlermeldung beim Speichern bei User Nitsch durch direktes Genehmigen
+
+2024.1.99.14 **12.12.2023**  `merge` 2023.24.0.4
+
+2024.1.99.13 **12.12.2023**
+> fix Auto tests stabilize
+
+2024.1.99.12 **11.12.2023**
+> fix: [#9393](../issues/9393) DoAccountToWageTypeExpress coro Problem
+> fix: [#9365](../issues/9365) Hanusch: Exporteinstellung für Konto-Report 
+
+2024.1.99.11 **11.12.2023**
+> fix Linux build
+
+2024.1.99.10 **11.12.2023**
+> fix: [#9140](../issues/9140) Aufgabenplanung - Aufgaben sollen sich gegenseitig ausschließen
+
+2024.1.99.9 **11.12.2023**  `merge` 2023.24.0.3
+
+2024.1.99.8 **07.12.2023**
+> fix: [#9379](../issues/9379) at.gr.gdpollham: Selfservice Stempeluhr aus Systemmenü stürzt ab
+
+2024.1.99.7 **07.12.2023**
+> fix: [#9375](../issues/9375) Absturz Auswertung Zeitkontostand Monat / Kontoreport
+> fix: [#9377](../issues/9377) at.jo.aufm: DoPlanPeriodWageAccountingInfo Absturz Coroutine
+
+2024.1.99.6 **06.12.2023**  `merge` 2023.24.0.2
+
+2024.1.99.5 **06.12.2023**
+> fix WASM build
+
+2024.1.99.4 **06.12.2023**
+> fix: [#9365](../issues/9365) Hanusch: Exporteinstellung für Konto-Report
+
+2024.1.99.3 **06.12.2023**  `merge` 2023.24.0.1
+
+2024.1.99.2 **05.12.2023**
+> fix: [#9349](../issues/9349) Leseberechtigung auf Dienst/Aufgabe (Linz, BHS)
+
+2024.1.99.1 **04.12.2023**
+> fix: [#9318](../issues/9318) ALEX Logo fehlt auf Stundennachweis
+
+2024.1.99.0 **04.12.2023**
+> Stabilisieren
+
+2024.1.90.47 **02.12.2023**
+> fix: [#9351](../issues/9351) Absturz nach Verwendung von kopiertem Tageszeitmodell QML
+
+2024.1.90.46 **01.12.2023**
+> intern: [#9352](../issues/9352) SFTP Backup Email von Loginserver an development
+
+2024.1.90.45 **30.11.2023**
+> neu: [#9228](../issues/9228) Hanusch Pflege: Arbeitszeitreduktion AZR
+
+2024.1.90.44 **28.11.2023**
+> fix: [#9328](../issues/9328) Planungscodesumme bei Wochensummenanzeige wurde behandelt wie der Montag der Woche
+
+2024.1.90.43 **28.11.2023**
+> fix zu: [#9285](../issues/9285#issuecomment-1829272518) Bedarf bearbeiten: "Heute kein Bedarf" funktioniert nicht mehr 
+
+2024.1.90.42 **27.11.2023**
+> fix: [#9144](../issues/9144) at.w.carolus: Problem bei Planung FB in Kombination mit Diensten
+
+2024.1.90.41 **23.11.2023**
+> fix: [#9326](../issues/9326) QML UI, Zeitgeist -> Dienstmuster Häufigkeiten Dialog mit OK schließen führte zu Absturz
+
+2024.1.90.40 **23.11.2023**  `merge` 2023.24.99.7
+
+2024.1.90.39 **23.11.2023**
+> neu: [#6184](../issues/6184) Hanusch Pflege: Feiertagsregelung
+
+2024.1.90.38 **23.11.2023**
+> fix: [#9324](../issues/9324) WebServer automatisches WASM Update entfernt + Standalone UI Web angepasst (Update für WASM App nicht mehr notwendig für normale Benutzer)
+
+2024.1.90.37 **22.11.2023**
+> fix auf static call RootObject::SelectGeneric 
+
+2024.1.90.36 **22.11.2023**  `merge` 2023.24.99.6
+
+2024.1.90.35 **22.11.2023**
+> fix zu: [#9295](../issues/9295) QML Web, Automatische Anmeldung über Link wurde nicht automatisch gestartet
+
+2024.1.90.34 **21.11.2023**
+> fix zu: [#9285](../issues/9285) Bedarf bearbeiten: "Heute kein Bedarf" funktioniert nicht mehr
+
+2024.1.90.33 **21.11.2023**
+> fix zu: [#8643](../issues/8643) <code>__3__DEPLOY_REMOTE</code> sollte danach funktionieren
+
+2024.1.90.32 **21.11.2023**
+> fix: [#9305](../issues/9305) Linz, BHS - Problem Aufgaben und Umkleidezeit
+
+2024.1.90.31 **20.11.2023**
+> fix: [#8505](../issues/8505) QML UI: Konto Berechnung
+
+2024.1.90.30 **20.11.2023**
+> neu: [#8643](../issues/8643) Vorbereitung für Remote Deploy inklusive WebAssembly Apps via Jenkins => <code>__3__DEPLOY_REMOTE</code>
+>> => <code>__2__DEPLOY_LOCAL</code> verhält sich wie <code>__2__DEPLOY</code>
+
+2024.1.90.29 **17.11.2023**
+> fix: [#8176](../issues/8176) Projektion der Aufgaben aus Status Planung ermöglichen
+
+2024.1.90.28 **17.11.2023**
+> fix: [#9215](../issues/9215) Neues WZM mit Kombination aus Dienst und Aufgabe lässt sich nicht eintragen
+
+2024.1.90.27 **17.11.2023**
+> fix: [#9295](../issues/9295) QML Web, iDienstplan/Genehmigungsverfahren Links funktionierten nicht
+
+2024.1.90.26 **17.11.2023**  `merge` 2023.24.99.5
+
+2024.1.90.25 **16.11.2023**  `merge` 2023.24.99.4
+
+2024.1.90.24 **16.11.2023**
+> fix: [#9247](../issues/9247) Neuer Request: QueryBSONRequest
+
+2024.1.90.23 **16.11.2023**
+> fix: [#9289](../issues/9289) Besetzungsreport -> <code>*</code> Stern beim Mitarbeiter wurde auch angezeigt wenn von zwei Aufgaben eine <code>Gelöscht</code> war
+
+2024.1.90.22 **16.11.2023**
+> neu: [#9297](../issues/9297) QML UI, OpenGL als Render Backend wird nicht mehr erzwungen
+
+2024.1.90.21 **16.11.2023**
+> fix: [#9307](../issues/9307) Stacksize wurde für Qt Windows Applikationen nicht vergrößert
+
+2024.1.90.20 **15.11.2023**
+> fix zu: [#9283](../issues/9283) DoDrawQt Referenz für Windows aktualisiert
+
+2024.1.90.19 **15.11.2023**
+> fix: [#9302](../issues/9302) CheckRefDBs --> unknown bsoncxx error code
+> fix: [#9301](../issues/9301) QML: Wochenzeitmodell mit Dialog erfassen - mit Tab weiterhüpfen
+
+2024.1.90.18 **15.11.2023**
+> neu: [#8604](../issues/8604) QML: Bei Doppelklick auf eine Config gleich den QML öffnen statt der alten Oberfläche
+
+2024.1.90.17 **15.11.2023**  `merge` 2023.24.99.3
+
+2024.1.90.16 **14.11.2023**
+> neu: [#8613](../issues/8613) QML: Wochenzeitmodell Batch erfassen / Muster über Dialog eingeben
+
+2024.1.90.15 **14.11.2023**
+> neu: [#9026](../issues/9026) neue allgemein verfügbare Sonderabrechnung "Planungscode Ausfallstunden"
+
+2024.1.90.14 **13.11.2023**
+> fix: [#9040](../issues/9040) St. Johann PFLEGE: TÜ Bewertung unklar
+
+2024.1.90.13 **10.11.2023**
+> fix: [#9287](../issues/9287) QML UI, Plan Export hatte keinen Screenshot inkludiert
+
+2024.1.90.12 **09.11.2023**
+> fix zu [#8896](../issues/8896) Zeitgeist: Neuer Parameter: Tage frei nach Tagdiensten
+
+2024.1.90.11 **09.11.2023**
+> fix: [#9127](../issues/9127) QML UI, Dienstplan Tagesansicht -> Selektion war falsch positioniert
+> fix: [#9284](../issues/9284) QML UI, Dienstplan Tagesansicht -> Eintragen von PlanSymbol am Tag funktionierte nicht wenn Zeitbereich markiert war
+> fix: [#9291](../issues/9291) QML UI, Dienstplan Tagesansicht -> Selektion wurde nicht korrekt aktualisiert wenn zwischen Zeitbereich und Tag gewechselt wurde
+> fix: [#9292](../issues/9292) QML UI, Dienstplan Tagesansicht -> Erste Zeiteinheit konnte nicht korrekt selektiert werden
+
+2024.1.90.10 **09.11.2023**
+> neu: [#9139](../issues/9139) Aufgaben im Besetzungsreport - Farbe durchgehend
+
+2024.1.90.9 **08.11.2023**
+> neu: [#9283](../issues/9283) QML UI, Rahmenfarbe "Vertikalbalken" (Aufgaben) auf grau geändert
+
+2024.1.90.8 **08.11.2023**
+> fix: [#9277](../issues/9277) QML UI, Dienstplan -> Summen wurden nicht immer korrekt aktualisiert
+
+2024.1.90.7 **08.11.2023**
+> fix: [#9279](../issues/9279) QML UI, Selektierung blieb erhalten nachdem etwas über ein Werkzeug im Dienstplan/Jahresplan eingetragen wurde
+> fix: [#9282](../issues/9282) QML UI, Absturz mit aufgenommenen Werkzeug behoben wenn ein Dienstplan geöffnet wurde
+
+2024.1.90.6 **07.11.2023**
+> fix: [#9280](../issues/9280) QML Windows, Abfrage Version aktualisieren -> Nein -> z.B. Dienstplan konnte nicht geöffnet werden
+
+2024.1.90.5 **07.11.2023**
+> fix: [#8501](../issues/8501) QML Client, Terminal deaktiviert
+
+2024.1.90.4 **07.11.2023**
+> neu: [#9189](../issues/9189) Vinzenzgruppe - Erweiterung Webservice Bezeichnungen
+
+2024.1.90.3 **07.11.2023**  `merge` 2023.24.99.2
+
+2024.1.90.2 **06.11.2023**  `merge` 2023.24.99.1
+> fix: [#9273](../issues/9273) Protokollierung für zugewiesene Objekte aktiviert
+
+2024.1.90.1 **06.11.2023**
+> fix: [#9040](../issues/9040) St. Johann PFLEGE: TÜ Bewertung unklar
+
+2024.1.90.0 **06.11.2023**
 > Init
