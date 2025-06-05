@@ -40,7 +40,7 @@ First Header  | Second Header | Third Header
 ----
 
 2025.13.99.5 **04.06.2025**
-> neu [#11516]([100]11516) ÖAMTC Wien: Selbstbediener Stempeluhr
+> neu [#11516]([100]) ÖAMTC Wien: Selbstbediener Stempeluhr
 
 2025.13.99.4 **04.06.2025** `merge` 2025.12.0.3
 
