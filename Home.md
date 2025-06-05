@@ -1,3 +1,5 @@
+[a relative link](/issues/#1)
+
 markdown-playground
 ===================
 First Header  | Second Header | Third Header
