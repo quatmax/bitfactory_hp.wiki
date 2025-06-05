@@ -1,6 +1,6 @@
 ## stabil
 ### [2024.24](../milestone/112) Zeitgeist Plan
-
+---
 2024.24.0.1 **05.12.2024**
 > fix [#10933](../issues/10933) Absturz: Adlerapotheke "Dienstzeit halbieren"
 
