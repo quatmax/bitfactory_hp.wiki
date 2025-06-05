@@ -23,7 +23,7 @@
 ----
 
 2025.13.99.5 **04.06.2025**
-> neu [#11516](../issues/1) ÖAMTC Wien: Selbstbediener Stempeluhr
+> neu ../issues/1 ÖAMTC Wien: Selbstbediener Stempeluhr
 
 2025.13.99.4 **04.06.2025** `merge` 2025.12.0.3
 
