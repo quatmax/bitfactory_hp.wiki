@@ -1,5 +1,3 @@
-{NO_TOC}
-
 ## stabil
 ### [2024.24](../milestone/112) Zeitgeist Plan
 ---
